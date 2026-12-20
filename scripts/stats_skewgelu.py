@@ -100,14 +100,17 @@ def cnn():
             v = P[act].dropna()
             if act != "gelu" and "gelu" in P:
                 pair = P[[act, "gelu"]].dropna(); p = stats.ttest_rel(pair[act], pair["gelu"]).pvalue if len(pair) > 1 else np.nan
-                delta = (pair[act] - pair["gelu"]).mean(); n = len(pair)
+                diff = pair[act] - pair["gelu"]; delta = diff.mean(); n = len(pair)
+                half = stats.t.ppf(0.975, n - 1) * diff.std(ddof=1) / np.sqrt(n) if n > 1 else np.nan   # 95% CI of the paired difference
+                ci_lo, ci_hi = delta - half, delta + half
             else:
-                p, delta, n = np.nan, 0.0, len(v)
-            rows.append(dict(dataset=ds, activation=act, label=pretty_name(act), n=len(v), mean=v.mean(), sd=v.std(ddof=1), delta_vs_gelu=delta, n_paired=n, p=p))
+                p, delta, n, ci_lo, ci_hi = np.nan, 0.0, len(v), np.nan, np.nan
+            rows.append(dict(dataset=ds, activation=act, label=pretty_name(act), n=len(v), mean=v.mean(), sd=v.std(ddof=1), delta_vs_gelu=delta, ci95_lo=ci_lo, ci95_hi=ci_hi, n_paired=n, p=p))
     t = pd.DataFrame(rows); m = t.p.notna(); t.loc[m, "p_holm"] = holm(t.loc[m, "p"]); t["sig"] = np.where(m & (t.p_holm < 0.05), "*", "")
     t.to_csv(os.path.join(TAB, "table5_cnn.csv"), index=False)
     for r in t.itertuples():
-        say("    %-10s %-30s n=%2d  %6.2f +/- %4.2f  delta %+5.2f pp  p %-7s Holm %-7s %s" % (r.dataset, r.label, r.n, r.mean, r.sd, r.delta_vs_gelu, fmt_p(r.p), fmt_p(r.p_holm), r.sig))
+        ci = "95%% CI [%+.2f, %+.2f]" % (r.ci95_lo, r.ci95_hi) if not np.isnan(r.ci95_lo) else "95% CI -"
+        say("    %-10s %-30s n=%2d  %6.2f +/- %4.2f  delta %+5.2f pp  %-22s p %-7s Holm %-7s %s" % (r.dataset, r.label, r.n, r.mean, r.sd, r.delta_vs_gelu, ci, fmt_p(r.p), fmt_p(r.p_holm), r.sig))
     ah = load("results_cnn", "alpha_history.csv")
     if ah is not None and len(ah):
         last = ah[ah.epoch == ah.epoch.max()]
@@ -118,12 +121,12 @@ def cnn():
         plt.rcParams.update({"font.family": "serif", "font.size": 9, "savefig.dpi": 600, "pdf.fonttype": 42, "axes.spines.top": False, "axes.spines.right": False})
         for ds in ah.dataset.unique():
             d = ah[ah.dataset == ds]; tr = d.groupby(["layer", "epoch"])["alpha"].median().unstack("layer")
-            fig, ax = plt.subplots(figsize=(3.6, 2.5))
+            fig, ax = plt.subplots(figsize=(4.4, 2.5))
             palette = ["#1f3b73", "#2a7f62", "#7b4ea3", "#b5651d", "#00707a", "#5c5c5c", "#a01c1c"]
             for i, layer in enumerate(tr.columns):
                 ax.plot(tr.index + 1, tr[layer], color=palette[i % len(palette)], lw=1.6 if i == len(tr.columns) - 1 else 1.0, label="layer %d" % layer)
             ax.axhline(0, color="#777777", lw=0.5, ls=":"); ax.set_xlabel("epoch"); ax.set_ylabel(r"$\alpha$ (median over seeds)"); ax.set_title("learnable skewness, %s" % ("CIFAR-100" if ds == "cifar100" else ds), fontsize=9)
-            ax.legend(fontsize=6, frameon=False, ncol=2); fig.tight_layout()
+            ax.legend(fontsize=6, frameon=False, ncol=1, loc="center left", bbox_to_anchor=(1.02, 0.5)); fig.tight_layout()   # legend outside the axes so that no curve crosses it
             fig.savefig(os.path.join(FIG, "fig5_alpha_trajectory_%s.png" % ds), bbox_inches="tight"); fig.savefig(os.path.join(FIG, "fig5_alpha_trajectory_%s.pdf" % ds), bbox_inches="tight"); plt.close(fig)
             say("  figure written: figures/fig5_alpha_trajectory_%s.png" % ds)
 

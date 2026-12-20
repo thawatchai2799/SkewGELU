@@ -78,12 +78,14 @@ TABLE 4  depth sweep: test accuracy (mean +/- sd) and squared-gradient-norm rati
     L=200  SkewGELU alpha = 1       init own       sigma_w^2 2.481  n=5  acc 0.1000 +/- 0.0000   grad ratio measured 1.66e+19  predicted 2.37e+12
 ==========================================================================================
 TABLE 5  compact CNN: test accuracy (%), paired t-test against GELU matched by seed, Holm within the table
-    cifar100   GELU (alpha = 0)               n=10   64.37 +/- 0.38  delta +0.00 pp  p -       Holm -       
-    cifar100   SkewGELU alpha = -1            n=10   63.86 +/- 0.40  delta -0.50 pp  p 0.013   Holm 0.025   *
-    cifar100   SkewGELU alpha = 1             n=10   63.37 +/- 0.34  delta -1.00 pp  p <0.001  Holm <0.001  *
-    cifar100   SkewGELU (learnable alpha, init 0) n=10   64.43 +/- 0.46  delta +0.06 pp  p 0.574   Holm 0.574   
+    cifar100   GELU (alpha = 0)               n=10   64.37 +/- 0.38  delta +0.00 pp  95% CI -               p -       Holm -       
+    cifar100   SkewGELU alpha = -1            n=10   63.86 +/- 0.40  delta -0.50 pp  95% CI [-0.87, -0.14]  p 0.013   Holm 0.025   *
+    cifar100   SkewGELU alpha = 1             n=10   63.37 +/- 0.34  delta -1.00 pp  95% CI [-1.31, -0.69]  p <0.001  Holm <0.001  *
+    cifar100   SkewGELU (learnable alpha, init 0) n=10   64.43 +/- 0.46  delta +0.06 pp  95% CI [-0.18, +0.31]  p 0.574   Holm 0.574   
   learnable alpha, final value per layer (median over seeds):
     layer         1     2      3      4      5      6      7
     dataset                                                 
     cifar100 -1.445 -0.11  0.529  0.571  0.661  1.194 -2.955
   figure written: figures/fig5_alpha_trajectory_cifar100.png
+
+report written to <results>/stats_skewgelu_output.txt

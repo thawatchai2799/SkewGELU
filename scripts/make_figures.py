@@ -1,6 +1,7 @@
 """make_figures.py -- Figures 1-3 of the SkewGELU manuscript (data-free).  usage: python make_figures.py [outdir]"""
 import os, sys
 import numpy as np, matplotlib
+MINUS = "\u2212"   # unicode minus for legend labels
 matplotlib.use("Agg"); import matplotlib.pyplot as plt
 from scipy import stats, integrate, optimize
 from scipy.special import owens_t as T
@@ -15,7 +16,7 @@ def save(fig,n):
 x=np.linspace(-4,3,1401)
 fig,ax=plt.subplots(1,2,figsize=(7.2,2.5))
 for a in (-2,-1,0,1,2):
-    lab={-2:r"$\alpha$ = -2",-1:r"$\alpha$ = -1 (gate $2\Phi-\Phi^2$)",0:r"$\alpha$ = 0 (GELU)",1:r"$\alpha$ = 1 (gate $\Phi^2$)",2:r"$\alpha$ = 2"}[a]
+    lab={-2:"$\\alpha$ = \u22122",-1:"$\\alpha$ = \u22121 (gate $2\\Phi-\\Phi^2$)",0:r"$\alpha$ = 0 (GELU)",1:r"$\alpha$ = 1 (gate $\Phi^2$)",2:r"$\alpha$ = 2"}[a]
     ax[0].plot(x,f(x,a),color=cols[a],lw=1.1,label=lab); ax[1].plot(x,fp(x,a),color=cols[a],lw=1.1)
 ax[0].plot(x,np.maximum(x,0),color=GREY,lw=0.8,ls="--",label="ReLU")
 ax[0].set_title(r"(a) SkewGELU$_\alpha$(x)",fontsize=9); ax[1].set_title("(b) first derivative",fontsize=9)
@@ -25,7 +26,7 @@ ax[0].legend(fontsize=6.5,frameon=False,loc="upper left"); fig.tight_layout(w_pa
 fig,ax=plt.subplots(1,2,figsize=(7.2,2.5))
 for a in (-1,0,1):
     odd=0.5*(f(x,a)-f(-x,a)); even=0.5*(f(x,a)+f(-x,a))
-    ax[0].plot(x,odd-0.5*x,color=cols[a],lw=1.1,label=r"$\alpha$ = %d"%a); ax[1].plot(x,even,color=cols[a],lw=1.1,label=r"$\alpha$ = %d"%a)
+    ax[0].plot(x,odd-0.5*x,color=cols[a],lw=1.1,label=r"$\alpha$ = %s"%str(a).replace("-",MINUS)); ax[1].plot(x,even,color=cols[a],lw=1.1,label=r"$\alpha$ = %s"%str(a).replace("-",MINUS))
 ax[0].set_title(r"(a) odd part minus $\frac{1}{2}x$  (= $-2xT(x,\alpha)$)",fontsize=9); ax[1].set_title("(b) even part",fontsize=9)
 for a_ in ax: a_.set_xlabel("x"); a_.axhline(0,color=GREY,lw=0.4); a_.axvline(0,color=GREY,lw=0.4)
 ax[0].legend(fontsize=7,frameon=False); ax[1].legend(fontsize=7,frameon=False); fig.tight_layout(w_pad=1.2); save(fig,"fig2_odd_even")
