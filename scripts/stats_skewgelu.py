@@ -1,0 +1,140 @@
+"""
+stats_skewgelu.py -- tables and figures of the experimental section from the raw results
+
+  usage:  python stats_skewgelu.py [results_root]      (default ../results, where run_all.py writes)
+  reads   results_meanfield/ (Section 5.1), results_cnn/ (5.2, 5.4), results_depth/ (5.3)
+  writes  stats_skewgelu_output.txt, tables/table3_layer_stats.csv, table4_depth.csv, table5_cnn.csv,
+          table5_alpha_final.csv, meanfield_crossings.csv (copied), figures/fig5_alpha_trajectory.png
+  Paired t-tests against GELU matched by seed, Holm-Bonferroni within the table.
+"""
+import os, sys, shutil
+import numpy as np
+import pandas as pd
+from scipy import stats
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from skewgelu import pretty_name
+
+R = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results"))
+TAB, FIG = os.path.join(R, "tables"), os.path.join(R, "figures")
+os.makedirs(TAB, exist_ok=True); os.makedirs(FIG, exist_ok=True)
+OUT = []
+
+
+def say(s=""):
+    print(s); OUT.append(s)
+
+
+def holm(p):
+    p = np.asarray(p, float); m = len(p); order = np.argsort(p); adj = np.empty(m); run = 0.0
+    for k, i in enumerate(order):
+        run = max(run, (m - k) * p[i]); adj[i] = min(run, 1.0)
+    return adj
+
+
+def fmt_p(p):
+    return "-" if (p is None or np.isnan(p)) else ("<0.001" if p < 0.001 else "%.3f" % p)
+
+
+def load(sub, name):
+    p = os.path.join(R, sub, name); return pd.read_csv(p) if os.path.exists(p) else None
+
+
+def meanfield():
+    df = load("results_meanfield", "meanfield_crossings.csv")
+    if df is None:
+        say("(Section 5.1: no results yet)"); return
+    say("=" * 90); say("SECTION 5.1  mean-field predictions on random networks (layer-1 gain, q = 1)")
+    for r in df.itertuples():
+        say("  alpha = %5.2f : measured crossing sigma_w^2 = %.3f  predicted 1/g_alpha(1) = %.3f  max rel. err. (layer 1) %.3f  mean rel. err. (layers 1-10) %.3f  mean activation %.4f"
+            % (r.alpha, r.crossing_sigma_w2_measured, r.predicted_1_over_g, r.max_rel_err_layer1, r.mean_rel_err_10layers, r.act_mean))
+    shutil.copy(os.path.join(R, "results_meanfield", "meanfield_crossings.csv"), os.path.join(TAB, "meanfield_crossings.csv"))
+    for f in ("fig4_meanfield.png", "fig4_meanfield.pdf"):
+        p = os.path.join(R, "results_meanfield", f)
+        if os.path.exists(p): shutil.copy(p, os.path.join(FIG, f))
+
+
+def layer_stats():
+    st = load("results_cnn", "activation_stats.csv")
+    if st is None:
+        say("(Section 5.2: no results yet)"); return
+    say("=" * 90); say("TABLE 3  per-layer statistics on the trained compact CNN (mean over seeds): pre-activation mean / variance / skewness, mean activation, mean derivative")
+    g = st.groupby(["dataset", "activation", "layer"]).agg(preact_mean=("preact_mean", "mean"), preact_var=("preact_var", "mean"), preact_skew=("preact_skew", "mean"),
+                                                            act_mean=("act_mean", "mean"), act_mean_sd=("act_mean", "std"), deriv_mean=("deriv_mean", "mean"), n=("seed", "count")).reset_index()
+    g["label"] = g.activation.map(pretty_name)
+    g.to_csv(os.path.join(TAB, "table3_layer_stats.csv"), index=False)
+    for ds in g.dataset.unique():
+        say("  %s" % ds)
+        for r in g[g.dataset == ds].itertuples():
+            say("    %-28s layer %d  n=%2d  preact mean %+.3f var %.3f skew %+.3f   act mean %.4f (sd %.4f)   deriv mean %.4f"
+                % (r.label, r.layer, r.n, r.preact_mean, r.preact_var, r.preact_skew, r.act_mean, r.act_mean_sd, r.deriv_mean))
+        # Theorem 3 / 7 contrast: spread of act_mean and deriv_mean across activations, per layer
+        piv_a = g[g.dataset == ds].pivot(index="layer", columns="activation", values="act_mean")
+        piv_d = g[g.dataset == ds].pivot(index="layer", columns="activation", values="deriv_mean")
+        say("    spread across activations, max over layers: mean activation %.4f ; mean derivative %.4f"
+            % ((piv_a.max(axis=1) - piv_a.min(axis=1)).max(), (piv_d.max(axis=1) - piv_d.min(axis=1)).max()))
+
+
+def depth():
+    df = load("results_depth", "raw_results.csv")
+    if df is None:
+        say("(Section 5.3: no results yet)"); return
+    say("=" * 90); say("TABLE 4  depth sweep: test accuracy (mean +/- sd) and squared-gradient-norm ratio first/last layer at initialisation (median measured, predicted)")
+    t = df.groupby(["depth", "activation", "init"]).agg(n=("seed", "count"), sigma_w2=("sigma_w2", "first"), acc_mean=("final_acc", "mean"), acc_sd=("final_acc", "std"),
+                                                         ratio_meas=("grad_ratio_init", "median"), ratio_pred=("grad_ratio_pred", "first")).reset_index()
+    t["label"] = t.activation.map(pretty_name); t.to_csv(os.path.join(TAB, "table4_depth.csv"), index=False)
+    for r in t.itertuples():
+        say("    L=%3d  %-24s init %-9s sigma_w^2 %.3f  n=%d  acc %.4f +/- %.4f   grad ratio measured %.3g  predicted %.3g"
+            % (r.depth, r.label, r.init, r.sigma_w2, r.n, r.acc_mean, r.acc_sd, r.ratio_meas, r.ratio_pred))
+
+
+def cnn():
+    df = load("results_cnn", "raw_results.csv")
+    if df is None:
+        say("(Section 5.4: no results yet)"); return
+    say("=" * 90); say("TABLE 5  compact CNN: test accuracy (%), paired t-test against GELU matched by seed, Holm within the table")
+    rows = []
+    for ds in df.dataset.unique():
+        d = df[df.dataset == ds]; P = d.pivot(index="seed", columns="activation", values="final_acc") * 100
+        for act in P.columns:
+            v = P[act].dropna()
+            if act != "gelu" and "gelu" in P:
+                pair = P[[act, "gelu"]].dropna(); p = stats.ttest_rel(pair[act], pair["gelu"]).pvalue if len(pair) > 1 else np.nan
+                delta = (pair[act] - pair["gelu"]).mean(); n = len(pair)
+            else:
+                p, delta, n = np.nan, 0.0, len(v)
+            rows.append(dict(dataset=ds, activation=act, label=pretty_name(act), n=len(v), mean=v.mean(), sd=v.std(ddof=1), delta_vs_gelu=delta, n_paired=n, p=p))
+    t = pd.DataFrame(rows); m = t.p.notna(); t.loc[m, "p_holm"] = holm(t.loc[m, "p"]); t["sig"] = np.where(m & (t.p_holm < 0.05), "*", "")
+    t.to_csv(os.path.join(TAB, "table5_cnn.csv"), index=False)
+    for r in t.itertuples():
+        say("    %-10s %-30s n=%2d  %6.2f +/- %4.2f  delta %+5.2f pp  p %-7s Holm %-7s %s" % (r.dataset, r.label, r.n, r.mean, r.sd, r.delta_vs_gelu, fmt_p(r.p), fmt_p(r.p_holm), r.sig))
+    ah = load("results_cnn", "alpha_history.csv")
+    if ah is not None and len(ah):
+        last = ah[ah.epoch == ah.epoch.max()]
+        med = last.groupby(["dataset", "layer"])["alpha"].median().unstack("layer")
+        med.to_csv(os.path.join(TAB, "table5_alpha_final.csv"))
+        say("  learnable alpha, final value per layer (median over seeds):"); say("    " + med.round(3).to_string().replace("\n", "\n    "))
+        import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
+        plt.rcParams.update({"font.family": "serif", "font.size": 9, "savefig.dpi": 600, "pdf.fonttype": 42, "axes.spines.top": False, "axes.spines.right": False})
+        for ds in ah.dataset.unique():
+            d = ah[ah.dataset == ds]; tr = d.groupby(["layer", "epoch"])["alpha"].median().unstack("layer")
+            fig, ax = plt.subplots(figsize=(3.6, 2.5))
+            palette = ["#1f3b73", "#2a7f62", "#7b4ea3", "#b5651d", "#00707a", "#5c5c5c", "#a01c1c"]
+            for i, layer in enumerate(tr.columns):
+                ax.plot(tr.index + 1, tr[layer], color=palette[i % len(palette)], lw=1.6 if i == len(tr.columns) - 1 else 1.0, label="layer %d" % layer)
+            ax.axhline(0, color="#777777", lw=0.5, ls=":"); ax.set_xlabel("epoch"); ax.set_ylabel(r"$\alpha$ (median over seeds)"); ax.set_title("learnable skewness, %s" % ("CIFAR-100" if ds == "cifar100" else ds), fontsize=9)
+            ax.legend(fontsize=6, frameon=False, ncol=2); fig.tight_layout()
+            fig.savefig(os.path.join(FIG, "fig5_alpha_trajectory_%s.png" % ds), bbox_inches="tight"); fig.savefig(os.path.join(FIG, "fig5_alpha_trajectory_%s.pdf" % ds), bbox_inches="tight"); plt.close(fig)
+            say("  figure written: figures/fig5_alpha_trajectory_%s.png" % ds)
+
+
+def main():
+    say("stats_skewgelu.py  results root: %s" % R)
+    meanfield(); layer_stats(); depth(); cnn()
+    with open(os.path.join(R, "stats_skewgelu_output.txt"), "w") as f:
+        f.write("\n".join(OUT) + "\n")
+    print("\nreport written to %s" % os.path.join(R, "stats_skewgelu_output.txt"))
+
+
+if __name__ == "__main__":
+    main()

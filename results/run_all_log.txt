@@ -1,0 +1,617 @@
+
+# 2026-12-19T09:06:53.858866
+# <path>\AppData\Local\Programs\Python\Python312\python.exe <path>\SkewGELU\scripts\verify_skewgelu.py
+Lemma 1
+  [ok] (a) T even in h, odd in a
+  [ok] (b) T(0,a) = arctan(a)/2pi
+  [ok] (c) 0 <= T <= min(a e^-h^2/2 /2pi, Phi(-|h|)/2) at a = 0.3
+  [ok] (c) 0 <= T <= min(a e^-h^2/2 /2pi, Phi(-|h|)/2) at a = 1
+  [ok] (c) 0 <= T <= min(a e^-h^2/2 /2pi, Phi(-|h|)/2) at a = 2.5
+  [ok] (c) T(h,inf) = Phi(-|h|)/2 (error <= 1/(2 pi a) at a = 1e6)
+  [ok] (d) dT/da
+  [ok] (e) T(h,1) = Phi(h)Phi(-h)/2
+  [ok] F_alpha equals the skew-normal CDF (scipy)
+  [ok] F_{-a}(x) = 1 - F_a(-x)
+  [ok] F_1 = Phi^2, F_{-1} = 2Phi - Phi^2
+Theorem 1
+  [ok] f'(0), f''(0), f'''(0) at alpha = -2  (0.85242 0.79788 -1.9099)
+  [ok] f'(0), f''(0), f'''(0) at alpha = -1  (0.75000 0.79788 -0.9549)
+  [ok] f'(0), f''(0), f'''(0) at alpha = 0  (0.50000 0.79788 0.0000)
+  [ok] f'(0), f''(0), f'''(0) at alpha = 1  (0.25000 0.79788 0.9549)
+  [ok] f'(0), f''(0), f'''(0) at alpha = 2  (0.14758 0.79788 1.9099)
+Theorem 2
+  [ok] uniform bound |f_a - f_inf| <= e^-1/2 (1/2 - arctan(a)/pi) at a = 50
+  [ok] uniform bound |f_a - f_inf| <= e^-1/2 (1/2 - arctan(a)/pi) at a = 500
+  [ok] 4 phi(0) = 2 sqrt(2/pi) = 1.5958
+Proposition 4
+  [ok] |f_a - GELU| <= min(0.1931 a, 0.1700) at a = 0.2  (sup = 0.0379)
+  [ok] |f_a - GELU| <= min(0.1931 a, 0.1700) at a = 0.5  (sup = 0.0862)
+  [ok] |f_a - GELU| <= min(0.1931 a, 0.1700) at a = 1  (sup = 0.1352)
+  [ok] |f_a - GELU| <= min(0.1931 a, 0.1700) at a = 2  (sup = 0.1649)
+  [ok] |f_a - GELU| <= min(0.1931 a, 0.1700) at a = 10  (sup = 0.1700)
+  [ok] max x Phi(-x) = 0.16997 at x = 0.75179  (0.16997 at 0.75179)
+  [ok] maximiser solves Phi(-x) = x phi(x)
+  [ok] e^-1/2 / pi = 0.19306
+  [ok] tail bounds at a = -2
+  [ok] tail bounds at a = 0.5
+  [ok] tail bounds at a = 3
+  [ok] sup|f'| = 1.1289 at alpha = 0  (1.1289)
+  [ok] sup|f'| = 1.2335 at alpha = 1  (1.2335)
+  [ok] sup|f'| = 1.0544 at alpha = -1  (1.0544)
+  [ok] sup|f'| = 1.2569 at alpha = 2  (1.2569)
+  [ok] sup|f'| -> 1.258 as alpha -> +inf  (1.2578)
+  [ok] sup|f'| -> 1 as alpha -> -inf
+  [ok] mirror relation f'_{-a}(x) = 1 - f'_a(-x)
+  [ok] mirror relation f_{-a}(x) = x + f_a(-x)
+Theorem 3
+  [ok] E[f_a(z)] independent of alpha and = s^2/sqrt(2pi(1+s^2)) at sigma = 0.5  (0.089206)
+  [ok] E[f_a(z)] independent of alpha and = s^2/sqrt(2pi(1+s^2)) at sigma = 1  (0.282095)
+  [ok] E[f_a(z)] independent of alpha and = s^2/sqrt(2pi(1+s^2)) at sigma = 2  (0.713650)
+  [ok] 1/(2 sqrt(pi)) = 0.28209
+Theorem 5
+  [ok] odd part = x/2 - 2 x T(x,a)
+  [ok] even part identical to GELU's for every alpha
+  [ok] L2 lower bound 4E[z^2 T^2] - 4(E[z^2 T])^2/sigma^2 > 0 at alpha = 1, sigma = 1  (0.00397)
+Theorem 6 and Table 1
+  [ok] dF/dalpha < 0 (checked on |x| < 5, where it is above rounding)
+  [ok] Table 1 row alpha = -2: x* = -0.777, d = 0.335
+  [ok]    minimiser solves F + 2 x phi Phi(a x) = 0
+  [ok] Table 1 row alpha = -1: x* = -0.818, d = 0.303
+  [ok]    minimiser solves F + 2 x phi Phi(a x) = 0
+  [ok]    depth decreasing in alpha
+  [ok] Table 1 row alpha = -0.5: x* = -0.821, d = 0.253
+  [ok]    minimiser solves F + 2 x phi Phi(a x) = 0
+  [ok]    depth decreasing in alpha
+  [ok] Table 1 row alpha = 0: x* = -0.752, d = 0.170
+  [ok]    minimiser solves F + 2 x phi Phi(a x) = 0
+  [ok]    depth decreasing in alpha
+  [ok] Table 1 row alpha = 0.5: x* = -0.600, d = 0.092
+  [ok]    minimiser solves F + 2 x phi Phi(a x) = 0
+  [ok]    depth decreasing in alpha
+  [ok] Table 1 row alpha = 1: x* = -0.452, d = 0.048
+  [ok]    minimiser solves F + 2 x phi Phi(a x) = 0
+  [ok]    depth decreasing in alpha
+  [ok] Table 1 row alpha = 2: x* = -0.278, d = 0.017
+  [ok]    minimiser solves F + 2 x phi Phi(a x) = 0
+  [ok]    depth decreasing in alpha
+  [ok] d(-inf) = 0.33994 at x = -0.75179
+Theorem 7 and Table 2
+  [ok] (a),(b) closed forms at sigma = 0.6, alpha = -2
+  [ok] (a),(b) closed forms at sigma = 0.6, alpha = -1
+  [ok] (a),(b) closed forms at sigma = 0.6, alpha = 0
+  [ok] (a),(b) closed forms at sigma = 0.6, alpha = 1
+  [ok] (a),(b) closed forms at sigma = 0.6, alpha = 2
+  [ok] (a),(b) closed forms at sigma = 1, alpha = -2
+  [ok] Table 2 row alpha = -2  (0.718 0.588 0.582 0.528 1.72 1.90)
+  [ok] (a),(b) closed forms at sigma = 1, alpha = -1
+  [ok] Table 2 row alpha = -1  (0.667 0.575 0.553 0.510 1.81 1.96)
+  [ok] (a),(b) closed forms at sigma = 1, alpha = 0
+  [ok] Table 2 row alpha = 0  (0.500 0.500 0.456 0.425 2.19 2.35)
+  [ok] (a),(b) closed forms at sigma = 1, alpha = 1
+  [ok] Table 2 row alpha = 1  (0.333 0.425 0.403 0.360 2.48 2.78)
+  [ok] (a),(b) closed forms at sigma = 1, alpha = 2
+  [ok] Table 2 row alpha = 2  (0.282 0.412 0.406 0.352 2.46 2.84)
+  [ok] (a),(b) closed forms at sigma = 1.7, alpha = -2
+  [ok] (a),(b) closed forms at sigma = 1.7, alpha = -1
+  [ok] (a),(b) closed forms at sigma = 1.7, alpha = 0
+  [ok] (a),(b) closed forms at sigma = 1.7, alpha = 1
+  [ok] (a),(b) closed forms at sigma = 1.7, alpha = 2
+  [ok] gain ratio 0.88 per layer, 0.88^200 ~ 1e-11
+  [ok] (d) small-sigma limit of E[f'^2] at alpha = -1
+  [ok] large-q limit 1/2 of g and v at alpha = -1  (0.502 0.500)
+  [ok] (d) small-sigma limit of E[f'^2] at alpha = 1
+  [ok] large-q limit 1/2 of g and v at alpha = 1  (0.502 0.500)
+  [ok] antiderivative in the proof of Theorem 7(a) (symbolic)
+Proposition 8 and Appendix A
+  [ok] df/dalpha closed form
+  [ok] bound e^-1/2/(pi(1+a^2)^3/2)
+  [ok] (A1) SkewGELU_1'
+  [ok] (A1) SkewGELU_1''
+  [ok] (A2) SkewGELU_{-1}'
+
+verify_skewgelu.py: all checks passed
+
+# 2026-12-19T09:06:57.869088
+# <path>\AppData\Local\Programs\Python\Python312\python.exe <path>\SkewGELU\scripts\skewgelu_meanfield.py --outdir <path>\SkewGELU\results\results_meanfield
+device = cuda | width 2000 depth 50 draws 20 | alphas [-2, -1, 0, 1, 2] | 40 values of sigma_w
+  alpha = -2 done (564 s)
+  alpha = -1 done (1102 s)
+  alpha = 0 done (1644 s)
+  alpha = 1 done (2194 s)
+  alpha = 2 done (2781 s)
+
+layer-1 gain (q = 1): measured vs predicted, and sigma_w^2 at which the measured gain crosses 1
+  alpha = -2.00 : max |meas/pred - 1| over sigma_w = 0.038 ; crossing sigma_w^2 = 1.702 (predicted 1/g = 1.719) ; mean activation at q=1: 0.2821 (pred 0.2823)
+  alpha = -1.00 : max |meas/pred - 1| over sigma_w = 0.024 ; crossing sigma_w^2 = 1.827 (predicted 1/g = 1.809) ; mean activation at q=1: 0.2820 (pred 0.2819)
+  alpha =  0.00 : max |meas/pred - 1| over sigma_w = 0.026 ; crossing sigma_w^2 = 2.196 (predicted 1/g = 2.194) ; mean activation at q=1: 0.2832 (pred 0.2822)
+  alpha =  1.00 : max |meas/pred - 1| over sigma_w = 0.032 ; crossing sigma_w^2 = 2.502 (predicted 1/g = 2.481) ; mean activation at q=1: 0.2824 (pred 0.2822)
+  alpha =  2.00 : max |meas/pred - 1| over sigma_w = 0.033 ; crossing sigma_w^2 = 2.459 (predicted 1/g = 2.464) ; mean activation at q=1: 0.2826 (pred 0.2822)
+
+wrote <path>\SkewGELU\results\results_meanfield
+
+# 2026-12-19T09:53:25.476911
+# <path>\AppData\Local\Programs\Python\Python312\python.exe <path>\SkewGELU\scripts\skewgelu_depth.py --outdir <path>\SkewGELU\results\results_depth --data-root <path>\SkewGELU\scripts\..\data --inits balanced gelu own --seeds 5
+device = cuda | outdir = <path>\SkewGELU\results\results_depth | started 2026-12-19 09:53:27
+Downloading https://cave.cs.toronto.edu/kriz/cifar-10-python.tar.gz to <path>\SkewGELU\scripts\..\data\cifar-10-python.tar.gz
+
+  0%|          | 0.00/170M [00:00<?, ?B/s]
+  0%|          | 32.8k/170M [00:00<23:01, 123kB/s]
+  0%|          | 65.5k/170M [00:00<22:44, 125kB/s]
+  0%|          | 98.3k/170M [00:00<22:52, 124kB/s]
+  0%|          | 229k/170M [00:01<10:30, 270kB/s] 
+  0%|          | 459k/170M [00:01<05:51, 484kB/s]
+  1%|          | 918k/170M [00:01<03:08, 897kB/s]
+  1%|          | 1.80M/170M [00:01<01:39, 1.69MB/s]
+  2%|?         | 2.85M/170M [00:02<01:08, 2.44MB/s]
+  2%|?         | 3.83M/170M [00:02<00:47, 3.52MB/s]
+  3%|?         | 4.95M/170M [00:02<00:38, 4.29MB/s]
+  3%|?         | 5.93M/170M [00:02<00:31, 5.29MB/s]
+  4%|?         | 7.27M/170M [00:02<00:23, 6.91MB/s]
+  5%|?         | 8.16M/170M [00:02<00:23, 6.97MB/s]
+  5%|?         | 9.37M/170M [00:02<00:19, 8.17MB/s]
+  6%|?         | 10.7M/170M [00:02<00:19, 8.34MB/s]
+  7%|?         | 12.1M/170M [00:03<00:16, 9.40MB/s]
+  8%|?         | 13.3M/170M [00:03<00:15, 10.1MB/s]
+  8%|?         | 14.4M/170M [00:03<00:15, 9.76MB/s]
+  9%|?         | 15.6M/170M [00:03<00:15, 10.1MB/s]
+ 10%|?         | 16.7M/170M [00:03<00:31, 4.83MB/s]
+ 12%|??        | 19.8M/170M [00:04<00:21, 7.07MB/s]
+ 12%|??        | 20.9M/170M [00:04<00:19, 7.64MB/s]
+ 13%|??        | 22.2M/170M [00:04<00:17, 8.51MB/s]
+ 14%|??        | 23.2M/170M [00:04<00:27, 5.33MB/s]
+ 16%|??        | 26.8M/170M [00:05<00:18, 7.77MB/s]
+ 16%|??        | 28.0M/170M [00:05<00:17, 8.31MB/s]
+ 17%|??        | 29.4M/170M [00:05<00:15, 9.10MB/s]
+ 18%|??        | 30.7M/170M [00:05<00:14, 9.70MB/s]
+ 19%|??        | 31.9M/170M [00:05<00:14, 9.25MB/s]
+ 20%|??        | 33.3M/170M [00:05<00:13, 10.0MB/s]
+ 20%|??        | 34.4M/170M [00:05<00:15, 9.03MB/s]
+ 21%|??        | 35.4M/170M [00:06<00:28, 4.79MB/s]
+Extracting <path>\SkewGELU\scripts\..\data\cifar-10-python.tar.gz to <path>\SkewGELU\scripts\..\data
+Files already downloaded and verified
+180 runs (0 done)
+[09:55:29] DONE L=20 skewgelu_-1 init=balanced (sigma_w^2=1.808) seed0: acc=0.5205 grad-ratio init 1.03 (pred 1) (50s)  1/180, left ~149m (est. Sat 12:25)
+[09:56:21] DONE L=20 skewgelu_-1 init=gelu (sigma_w^2=2.110) seed0: acc=0.5245 grad-ratio init 12.4 (pred 11.2) (51s)  2/180, left ~151m (est. Sat 12:27)
+[09:57:08] DONE L=20 skewgelu_-1 init=own (sigma_w^2=1.809) seed0: acc=0.5184 grad-ratio init 1.04 (pred 1.01) (47s)  3/180, left ~147m (est. Sat 12:24)
+[09:57:47] DONE L=20 gelu init=balanced (sigma_w^2=2.110) seed0: acc=0.5149 grad-ratio init 1.57 (pred 1) (39s)  4/180, left ~138m (est. Sat 12:16)
+[09:58:25] DONE L=20 gelu init=gelu (sigma_w^2=2.110) seed0: acc=0.5149 grad-ratio init 1.57 (pred 1) (38s)  5/180, left ~132m (est. Sat 12:10)
+[09:59:04] DONE L=20 gelu init=own (sigma_w^2=2.194) seed0: acc=0.5127 grad-ratio init 5.2 (pred 5.67) (38s)  6/180, left ~128m (est. Sat 12:07)
+[09:59:50] DONE L=20 skewgelu_1 init=balanced (sigma_w^2=2.269) seed0: acc=0.5018 grad-ratio init 11.5 (pred 1) (45s)  7/180, left ~128m (est. Sat 12:07)
+[10:00:33] DONE L=20 skewgelu_1 init=gelu (sigma_w^2=2.110) seed0: acc=0.4978 grad-ratio init 1.13 (pred 1.98e-09) (43s)  8/180, left ~127m (est. Sat 12:07)
+[10:01:18] DONE L=20 skewgelu_1 init=own (sigma_w^2=2.481) seed0: acc=0.4646 grad-ratio init 74 (pred 77.2) (44s)  9/180, left ~126m (est. Sat 12:07)
+[10:03:01] DONE L=50 skewgelu_-1 init=balanced (sigma_w^2=1.799) seed0: acc=0.4969 grad-ratio init 1.02 (pred 1) (103s)  10/180, left ~142m (est. Sat 12:25)
+[10:03:13] DONE L=50 skewgelu_-1 init=gelu (sigma_w^2=2.150) seed0: acc=0.1000 grad-ratio init 516 (pred 336) (11s)  11/180, left ~131m (est. Sat 12:14)
+[10:04:51] DONE L=50 skewgelu_-1 init=own (sigma_w^2=1.809) seed0: acc=0.4947 grad-ratio init 1.3 (pred 1.29) (97s)  12/180, left ~142m (est. Sat 12:27)
+[10:06:10] DONE L=50 gelu init=balanced (sigma_w^2=2.150) seed0: acc=0.1000 grad-ratio init 51.2 (pred 1) (79s)  13/180, left ~148m (est. Sat 12:34)
+[10:07:30] DONE L=50 gelu init=gelu (sigma_w^2=2.150) seed0: acc=0.1000 grad-ratio init 51.2 (pred 1) (80s)  14/180, left ~152m (est. Sat 12:40)
+[10:07:32] DONE L=50 gelu init=own (sigma_w^2=2.194) seed0: acc=0.1000 grad-ratio init 162 (pred 166) (1s)  15/180, left ~141m (est. Sat 12:29)
+[10:07:44] DONE L=50 skewgelu_1 init=balanced (sigma_w^2=2.292) seed0: acc=0.1000 grad-ratio init 1.78e+03 (pred 1) (12s)  16/180, left ~134m (est. Sat 12:21)
+[10:09:16] DONE L=50 skewgelu_1 init=gelu (sigma_w^2=2.150) seed0: acc=0.1000 grad-ratio init 76.1 (pred 1.98e-34) (92s)  17/180, left ~140m (est. Sat 12:29)
+[10:09:18] DONE L=50 skewgelu_1 init=own (sigma_w^2=2.481) seed0: acc=0.1000 grad-ratio init 6.56e+04 (pred 9.64e+04) (1s)  18/180, left ~131m (est. Sat 12:21)
+[10:12:32] DONE L=100 skewgelu_-1 init=balanced (sigma_w^2=1.794) seed0: acc=0.2695 grad-ratio init 0.811 (pred 1) (194s)  19/180, left ~151m (est. Sat 12:44)
+[10:12:55] DONE L=100 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed0: acc=0.1000 grad-ratio init 8.27e+04 (pred 2.07e+04) (22s)  20/180, left ~146m (est. Sat 12:39)
+[10:15:50] DONE L=100 skewgelu_-1 init=own (sigma_w^2=1.809) seed0: acc=0.1776 grad-ratio init 1.98 (pred 2.19) (174s)  21/180, left ~160m (est. Sat 12:56)
+[10:15:52] DONE L=100 gelu init=balanced (sigma_w^2=2.155) seed0: acc=0.1000 grad-ratio init 4.89e+03 (pred 1) (2s)  22/180, left ~152m (est. Sat 12:48)
+[10:15:55] DONE L=100 gelu init=gelu (sigma_w^2=2.155) seed0: acc=0.1000 grad-ratio init 4.89e+03 (pred 1) (2s)  23/180, left ~145m (est. Sat 12:41)
+[10:15:57] DONE L=100 gelu init=own (sigma_w^2=2.194) seed0: acc=0.1000 grad-ratio init 2e+04 (pred 4.42e+04) (2s)  24/180, left ~138m (est. Sat 12:34)
+[10:16:20] DONE L=100 skewgelu_1 init=balanced (sigma_w^2=2.292) seed0: acc=0.1000 grad-ratio init 1.36e+06 (pred 1) (23s)  25/180, left ~134m (est. Sat 12:30)
+[10:16:23] DONE L=100 skewgelu_1 init=gelu (sigma_w^2=2.155) seed0: acc=0.1000 grad-ratio init 2.9e+03 (pred 8.99e-78) (2s)  26/180, left ~128m (est. Sat 12:25)
+[10:16:25] DONE L=100 skewgelu_1 init=own (sigma_w^2=2.481) seed0: acc=0.1000 grad-ratio init 3.36e+09 (pred 4.59e+09) (2s)  27/180, left ~123m (est. Sat 12:19)
+[10:22:39] DONE L=200 skewgelu_-1 init=balanced (sigma_w^2=1.789) seed0: acc=0.1986 grad-ratio init 0.577 (pred 1) (373s)  28/180, left ~152m (est. Sat 12:54)
+[10:23:23] DONE L=200 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed0: acc=0.1000 grad-ratio init 2.02e+08 (pred 3.63e+07) (44s)  29/180, left ~149m (est. Sat 12:53)
+[10:23:29] DONE L=200 skewgelu_-1 init=own (sigma_w^2=1.809) seed0: acc=0.1000 grad-ratio init 4.44 (pred 7.39) (6s)  30/180, left ~144m (est. Sat 12:47)
+[10:23:34] DONE L=200 gelu init=balanced (sigma_w^2=2.155) seed0: acc=0.1000 grad-ratio init 4.68e+07 (pred 1) (4s)  31/180, left ~139m (est. Sat 12:42)
+[10:23:38] DONE L=200 gelu init=gelu (sigma_w^2=2.155) seed0: acc=0.1000 grad-ratio init 4.68e+07 (pred 1) (4s)  32/180, left ~134m (est. Sat 12:37)
+[10:23:43] DONE L=200 gelu init=own (sigma_w^2=2.194) seed0: acc=0.1000 grad-ratio init 7.82e+08 (pred 4.57e+08) (4s)  33/180, left ~129m (est. Sat 12:33)
+[10:24:27] DONE L=200 skewgelu_1 init=balanced (sigma_w^2=2.292) seed0: acc=0.1000 grad-ratio init 6.32e+12 (pred 1.01) (43s)  34/180, left ~127m (est. Sat 12:32)
+[10:24:31] DONE L=200 skewgelu_1 init=gelu (sigma_w^2=2.155) seed0: acc=0.1000 grad-ratio init 4.09e+07 (pred 7.83e-165) (4s)  35/180, left ~123m (est. Sat 12:28)
+[10:24:35] DONE L=200 skewgelu_1 init=own (sigma_w^2=2.481) seed0: acc=0.1000 grad-ratio init 1.96e+19 (pred 2.37e+12) (4s)  36/180, left ~119m (est. Sat 12:24)
+[10:25:23] DONE L=20 skewgelu_-1 init=balanced (sigma_w^2=1.808) seed1: acc=0.5251 grad-ratio init 0.976 (pred 1) (47s)  37/180, left ~118m (est. Sat 12:24)
+[10:26:07] DONE L=20 skewgelu_-1 init=gelu (sigma_w^2=2.110) seed1: acc=0.5121 grad-ratio init 13 (pred 11.2) (44s)  38/180, left ~117m (est. Sat 12:23)
+[10:26:51] DONE L=20 skewgelu_-1 init=own (sigma_w^2=1.809) seed1: acc=0.5180 grad-ratio init 0.987 (pred 1.01) (43s)  39/180, left ~116m (est. Sat 12:23)
+[10:27:29] DONE L=20 gelu init=balanced (sigma_w^2=2.110) seed1: acc=0.5143 grad-ratio init 2.6 (pred 1) (38s)  40/180, left ~114m (est. Sat 12:22)
+[10:28:09] DONE L=20 gelu init=gelu (sigma_w^2=2.110) seed1: acc=0.5143 grad-ratio init 2.6 (pred 1) (39s)  41/180, left ~113m (est. Sat 12:21)
+[10:28:51] DONE L=20 gelu init=own (sigma_w^2=2.194) seed1: acc=0.5128 grad-ratio init 7.32 (pred 5.67) (42s)  42/180, left ~112m (est. Sat 12:21)
+[10:29:35] DONE L=20 skewgelu_1 init=balanced (sigma_w^2=2.269) seed1: acc=0.4922 grad-ratio init 17.8 (pred 1) (43s)  43/180, left ~111m (est. Sat 12:20)
+[10:30:16] DONE L=20 skewgelu_1 init=gelu (sigma_w^2=2.110) seed1: acc=0.1000 grad-ratio init 2.59 (pred 1.98e-09) (41s)  44/180, left ~110m (est. Sat 12:20)
+[10:30:56] DONE L=20 skewgelu_1 init=own (sigma_w^2=2.481) seed1: acc=0.4523 grad-ratio init 94.6 (pred 77.2) (40s)  45/180, left ~108m (est. Sat 12:19)
+[10:32:34] DONE L=50 skewgelu_-1 init=balanced (sigma_w^2=1.799) seed1: acc=0.4820 grad-ratio init 1.08 (pred 1) (97s)  46/180, left ~110m (est. Sat 12:23)
+[10:32:35] DONE L=50 skewgelu_-1 init=gelu (sigma_w^2=2.150) seed1: acc=0.1000 grad-ratio init 382 (pred 336) (1s)  47/180, left ~107m (est. Sat 12:19)
+[10:34:14] DONE L=50 skewgelu_-1 init=own (sigma_w^2=1.809) seed1: acc=0.4853 grad-ratio init 1.42 (pred 1.29) (98s)  48/180, left ~108m (est. Sat 12:23)
+[10:35:34] DONE L=50 gelu init=balanced (sigma_w^2=2.150) seed1: acc=0.1000 grad-ratio init 34.9 (pred 1) (80s)  49/180, left ~109m (est. Sat 12:24)
+[10:36:58] DONE L=50 gelu init=gelu (sigma_w^2=2.150) seed1: acc=0.1000 grad-ratio init 34.9 (pred 1) (84s)  50/180, left ~110m (est. Sat 12:27)
+[10:37:00] DONE L=50 gelu init=own (sigma_w^2=2.194) seed1: acc=0.1000 grad-ratio init 127 (pred 166) (1s)  51/180, left ~107m (est. Sat 12:24)
+[10:37:01] DONE L=50 skewgelu_1 init=balanced (sigma_w^2=2.292) seed1: acc=0.1000 grad-ratio init 1.08e+03 (pred 1) (1s)  52/180, left ~104m (est. Sat 12:21)
+[10:38:31] DONE L=50 skewgelu_1 init=gelu (sigma_w^2=2.150) seed1: acc=0.1000 grad-ratio init 66.8 (pred 1.98e-34) (89s)  53/180, left ~105m (est. Sat 12:23)
+[10:38:32] DONE L=50 skewgelu_1 init=own (sigma_w^2=2.481) seed1: acc=0.1000 grad-ratio init 4.51e+04 (pred 9.64e+04) (1s)  54/180, left ~102m (est. Sat 12:20)
+[10:41:31] DONE L=100 skewgelu_-1 init=balanced (sigma_w^2=1.794) seed1: acc=0.2657 grad-ratio init 1.44 (pred 1) (178s)  55/180, left ~106m (est. Sat 12:28)
+[10:41:33] DONE L=100 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed1: acc=0.1000 grad-ratio init 4.3e+04 (pred 2.07e+04) (2s)  56/180, left ~103m (est. Sat 12:25)
+[10:41:37] DONE L=100 skewgelu_-1 init=own (sigma_w^2=1.809) seed1: acc=0.1000 grad-ratio init 3.21 (pred 2.19) (3s)  57/180, left ~101m (est. Sat 12:22)
+[10:41:39] DONE L=100 gelu init=balanced (sigma_w^2=2.155) seed1: acc=0.1000 grad-ratio init 7.4e+03 (pred 1) (2s)  58/180, left ~98m (est. Sat 12:20)
+[10:41:42] DONE L=100 gelu init=gelu (sigma_w^2=2.155) seed1: acc=0.1000 grad-ratio init 7.4e+03 (pred 1) (2s)  59/180, left ~96m (est. Sat 12:18)
+[10:41:45] DONE L=100 gelu init=own (sigma_w^2=2.194) seed1: acc=0.1000 grad-ratio init 3.2e+04 (pred 4.42e+04) (2s)  60/180, left ~94m (est. Sat 12:15)
+[10:41:47] DONE L=100 skewgelu_1 init=balanced (sigma_w^2=2.292) seed1: acc=0.1000 grad-ratio init 3.94e+06 (pred 1) (2s)  61/180, left ~91m (est. Sat 12:13)
+[10:41:50] DONE L=100 skewgelu_1 init=gelu (sigma_w^2=2.155) seed1: acc=0.1000 grad-ratio init 8.55e+03 (pred 8.99e-78) (2s)  62/180, left ~89m (est. Sat 12:11)
+[10:41:52] DONE L=100 skewgelu_1 init=own (sigma_w^2=2.481) seed1: acc=0.1000 grad-ratio init 7.22e+09 (pred 4.59e+09) (2s)  63/180, left ~87m (est. Sat 12:09)
+[10:47:32] DONE L=200 skewgelu_-1 init=balanced (sigma_w^2=1.789) seed1: acc=0.1891 grad-ratio init 0.638 (pred 1) (339s)  64/180, left ~95m (est. Sat 12:23)
+[10:47:37] DONE L=200 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed1: acc=0.1000 grad-ratio init 2.92e+07 (pred 3.63e+07) (5s)  65/180, left ~93m (est. Sat 12:21)
+[10:47:43] DONE L=200 skewgelu_-1 init=own (sigma_w^2=1.809) seed1: acc=0.1000 grad-ratio init 6.38 (pred 7.39) (6s)  66/180, left ~91m (est. Sat 12:19)
+[10:47:48] DONE L=200 gelu init=balanced (sigma_w^2=2.155) seed1: acc=0.1000 grad-ratio init 3.32e+06 (pred 1) (4s)  67/180, left ~89m (est. Sat 12:17)
+[10:47:53] DONE L=200 gelu init=gelu (sigma_w^2=2.155) seed1: acc=0.1000 grad-ratio init 3.32e+06 (pred 1) (4s)  68/180, left ~87m (est. Sat 12:15)
+[10:47:58] DONE L=200 gelu init=own (sigma_w^2=2.194) seed1: acc=0.1000 grad-ratio init 9.9e+07 (pred 4.57e+08) (4s)  69/180, left ~85m (est. Sat 12:13)
+[10:48:02] DONE L=200 skewgelu_1 init=balanced (sigma_w^2=2.292) seed1: acc=0.1000 grad-ratio init 3.36e+11 (pred 1.01) (4s)  70/180, left ~83m (est. Sat 12:11)
+[10:48:07] DONE L=200 skewgelu_1 init=gelu (sigma_w^2=2.155) seed1: acc=0.1000 grad-ratio init 1.17e+06 (pred 7.83e-165) (4s)  71/180, left ~82m (est. Sat 12:10)
+[10:48:12] DONE L=200 skewgelu_1 init=own (sigma_w^2=2.481) seed1: acc=0.1000 grad-ratio init 2e+18 (pred 2.37e+12) (4s)  72/180, left ~80m (est. Sat 12:08)
+[10:49:04] DONE L=20 skewgelu_-1 init=balanced (sigma_w^2=1.808) seed2: acc=0.5185 grad-ratio init 0.885 (pred 1) (52s)  73/180, left ~79m (est. Sat 12:08)
+[10:49:51] DONE L=20 skewgelu_-1 init=gelu (sigma_w^2=2.110) seed2: acc=0.5021 grad-ratio init 11.3 (pred 11.2) (46s)  74/180, left ~79m (est. Sat 12:08)
+[10:50:36] DONE L=20 skewgelu_-1 init=own (sigma_w^2=1.809) seed2: acc=0.5107 grad-ratio init 0.895 (pred 1.01) (45s)  75/180, left ~78m (est. Sat 12:08)
+[10:51:14] DONE L=20 gelu init=balanced (sigma_w^2=2.110) seed2: acc=0.5180 grad-ratio init 1.09 (pred 1) (38s)  76/180, left ~77m (est. Sat 12:08)
+[10:51:54] DONE L=20 gelu init=gelu (sigma_w^2=2.110) seed2: acc=0.5180 grad-ratio init 1.09 (pred 1) (39s)  77/180, left ~76m (est. Sat 12:08)
+[10:52:33] DONE L=20 gelu init=own (sigma_w^2=2.194) seed2: acc=0.4994 grad-ratio init 4.01 (pred 5.67) (40s)  78/180, left ~75m (est. Sat 12:08)
+[10:53:18] DONE L=20 skewgelu_1 init=balanced (sigma_w^2=2.269) seed2: acc=0.4842 grad-ratio init 11.4 (pred 1) (44s)  79/180, left ~74m (est. Sat 12:08)
+[10:54:00] DONE L=20 skewgelu_1 init=gelu (sigma_w^2=2.110) seed2: acc=0.4927 grad-ratio init 0.752 (pred 1.98e-09) (43s)  80/180, left ~74m (est. Sat 12:08)
+[10:54:43] DONE L=20 skewgelu_1 init=own (sigma_w^2=2.481) seed2: acc=0.4729 grad-ratio init 67.1 (pred 77.2) (42s)  81/180, left ~73m (est. Sat 12:08)
+[10:56:20] DONE L=50 skewgelu_-1 init=balanced (sigma_w^2=1.799) seed2: acc=0.4841 grad-ratio init 0.701 (pred 1) (96s)  82/180, left ~73m (est. Sat 12:10)
+[10:57:57] DONE L=50 skewgelu_-1 init=gelu (sigma_w^2=2.150) seed2: acc=0.2049 grad-ratio init 516 (pred 336) (97s)  83/180, left ~73m (est. Sat 12:11)
+[10:59:32] DONE L=50 skewgelu_-1 init=own (sigma_w^2=1.809) seed2: acc=0.4990 grad-ratio init 0.939 (pred 1.29) (94s)  84/180, left ~74m (est. Sat 12:13)
+[11:00:58] DONE L=50 gelu init=balanced (sigma_w^2=2.150) seed2: acc=0.3927 grad-ratio init 16.4 (pred 1) (86s)  85/180, left ~74m (est. Sat 12:15)
+[11:02:19] DONE L=50 gelu init=gelu (sigma_w^2=2.150) seed2: acc=0.3927 grad-ratio init 16.4 (pred 1) (80s)  86/180, left ~73m (est. Sat 12:16)
+[11:03:38] DONE L=50 gelu init=own (sigma_w^2=2.194) seed2: acc=0.3721 grad-ratio init 81.3 (pred 166) (79s)  87/180, left ~73m (est. Sat 12:17)
+[11:03:40] DONE L=50 skewgelu_1 init=balanced (sigma_w^2=2.292) seed2: acc=0.1000 grad-ratio init 864 (pred 1) (1s)  88/180, left ~72m (est. Sat 12:15)
+[11:05:15] DONE L=50 skewgelu_1 init=gelu (sigma_w^2=2.150) seed2: acc=0.1000 grad-ratio init 66.4 (pred 1.98e-34) (95s)  89/180, left ~72m (est. Sat 12:17)
+[11:05:16] DONE L=50 skewgelu_1 init=own (sigma_w^2=2.481) seed2: acc=0.1000 grad-ratio init 3.72e+04 (pred 9.64e+04) (1s)  90/180, left ~70m (est. Sat 12:15)
+[11:08:13] DONE L=100 skewgelu_-1 init=balanced (sigma_w^2=1.794) seed2: acc=0.2297 grad-ratio init 1.49 (pred 1) (176s)  91/180, left ~71m (est. Sat 12:20)
+[11:08:16] DONE L=100 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed2: acc=0.1000 grad-ratio init 3.91e+04 (pred 2.07e+04) (2s)  92/180, left ~70m (est. Sat 12:18)
+[11:08:20] DONE L=100 skewgelu_-1 init=own (sigma_w^2=1.809) seed2: acc=0.1000 grad-ratio init 3.28 (pred 2.19) (3s)  93/180, left ~68m (est. Sat 12:17)
+[11:08:22] DONE L=100 gelu init=balanced (sigma_w^2=2.155) seed2: acc=0.1000 grad-ratio init 8.98e+03 (pred 1) (2s)  94/180, left ~67m (est. Sat 12:15)
+[11:08:25] DONE L=100 gelu init=gelu (sigma_w^2=2.155) seed2: acc=0.1000 grad-ratio init 8.98e+03 (pred 1) (2s)  95/180, left ~66m (est. Sat 12:14)
+[11:08:27] DONE L=100 gelu init=own (sigma_w^2=2.194) seed2: acc=0.1000 grad-ratio init 5.08e+04 (pred 4.42e+04) (2s)  96/180, left ~64m (est. Sat 12:13)
+[11:08:30] DONE L=100 skewgelu_1 init=balanced (sigma_w^2=2.292) seed2: acc=0.1000 grad-ratio init 4.12e+06 (pred 1) (2s)  97/180, left ~63m (est. Sat 12:11)
+[11:08:33] DONE L=100 skewgelu_1 init=gelu (sigma_w^2=2.155) seed2: acc=0.1000 grad-ratio init 1.85e+04 (pred 8.99e-78) (2s)  98/180, left ~61m (est. Sat 12:10)
+[11:08:35] DONE L=100 skewgelu_1 init=own (sigma_w^2=2.481) seed2: acc=0.1000 grad-ratio init 6.34e+09 (pred 4.59e+09) (2s)  99/180, left ~60m (est. Sat 12:09)
+[11:08:44] DONE L=200 skewgelu_-1 init=balanced (sigma_w^2=1.789) seed2: acc=0.1000 grad-ratio init 1.05 (pred 1) (9s)  100/180, left ~59m (est. Sat 12:08)
+[11:08:49] DONE L=200 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed2: acc=0.1000 grad-ratio init 2.2e+07 (pred 3.63e+07) (5s)  101/180, left ~58m (est. Sat 12:06)
+[11:08:56] DONE L=200 skewgelu_-1 init=own (sigma_w^2=1.809) seed2: acc=0.1000 grad-ratio init 7.1 (pred 7.39) (6s)  102/180, left ~56m (est. Sat 12:05)
+[11:09:00] DONE L=200 gelu init=balanced (sigma_w^2=2.155) seed2: acc=0.1000 grad-ratio init 4.16e+06 (pred 1) (4s)  103/180, left ~55m (est. Sat 12:04)
+[11:09:05] DONE L=200 gelu init=gelu (sigma_w^2=2.155) seed2: acc=0.1000 grad-ratio init 4.16e+06 (pred 1) (4s)  104/180, left ~54m (est. Sat 12:03)
+[11:09:10] DONE L=200 gelu init=own (sigma_w^2=2.194) seed2: acc=0.1000 grad-ratio init 8.59e+07 (pred 4.57e+08) (4s)  105/180, left ~53m (est. Sat 12:02)
+[11:09:14] DONE L=200 skewgelu_1 init=balanced (sigma_w^2=2.292) seed2: acc=0.1000 grad-ratio init 4.16e+11 (pred 1.01) (4s)  106/180, left ~52m (est. Sat 12:01)
+[11:09:19] DONE L=200 skewgelu_1 init=gelu (sigma_w^2=2.155) seed2: acc=0.1000 grad-ratio init 3.81e+06 (pred 7.83e-165) (4s)  107/180, left ~50m (est. Sat 12:00)
+[11:09:24] DONE L=200 skewgelu_1 init=own (sigma_w^2=2.481) seed2: acc=0.1000 grad-ratio init 2.62e+18 (pred 2.37e+12) (4s)  108/180, left ~49m (est. Sat 11:59)
+[11:10:09] DONE L=20 skewgelu_-1 init=balanced (sigma_w^2=1.808) seed3: acc=0.5239 grad-ratio init 1.05 (pred 1) (45s)  109/180, left ~49m (est. Sat 11:59)
+[11:10:54] DONE L=20 skewgelu_-1 init=gelu (sigma_w^2=2.110) seed3: acc=0.5091 grad-ratio init 12.2 (pred 11.2) (45s)  110/180, left ~48m (est. Sat 11:59)
+[11:11:40] DONE L=20 skewgelu_-1 init=own (sigma_w^2=1.809) seed3: acc=0.5239 grad-ratio init 1.07 (pred 1.01) (45s)  111/180, left ~47m (est. Sat 11:59)
+[11:12:20] DONE L=20 gelu init=balanced (sigma_w^2=2.110) seed3: acc=0.5149 grad-ratio init 2.86 (pred 1) (40s)  112/180, left ~47m (est. Sat 11:59)
+[11:13:02] DONE L=20 gelu init=gelu (sigma_w^2=2.110) seed3: acc=0.5149 grad-ratio init 2.86 (pred 1) (41s)  113/180, left ~46m (est. Sat 11:59)
+[11:13:41] DONE L=20 gelu init=own (sigma_w^2=2.194) seed3: acc=0.5256 grad-ratio init 7.26 (pred 5.67) (39s)  114/180, left ~45m (est. Sat 11:59)
+[11:14:23] DONE L=20 skewgelu_1 init=balanced (sigma_w^2=2.269) seed3: acc=0.4993 grad-ratio init 16.7 (pred 1) (42s)  115/180, left ~45m (est. Sat 11:59)
+[11:15:06] DONE L=20 skewgelu_1 init=gelu (sigma_w^2=2.110) seed3: acc=0.4963 grad-ratio init 3.6 (pred 1.98e-09) (43s)  116/180, left ~44m (est. Sat 11:59)
+[11:15:50] DONE L=20 skewgelu_1 init=own (sigma_w^2=2.481) seed3: acc=0.4516 grad-ratio init 85.6 (pred 77.2) (43s)  117/180, left ~43m (est. Sat 11:59)
+[11:17:29] DONE L=50 skewgelu_-1 init=balanced (sigma_w^2=1.799) seed3: acc=0.4893 grad-ratio init 0.934 (pred 1) (99s)  118/180, left ~43m (est. Sat 12:01)
+[11:17:31] DONE L=50 skewgelu_-1 init=gelu (sigma_w^2=2.150) seed3: acc=0.1000 grad-ratio init 249 (pred 336) (1s)  119/180, left ~42m (est. Sat 11:59)
+[11:19:06] DONE L=50 skewgelu_-1 init=own (sigma_w^2=1.809) seed3: acc=0.4680 grad-ratio init 1.19 (pred 1.29) (95s)  120/180, left ~42m (est. Sat 12:01)
+[11:20:29] DONE L=50 gelu init=balanced (sigma_w^2=2.150) seed3: acc=0.2226 grad-ratio init 71.5 (pred 1) (82s)  121/180, left ~41m (est. Sat 12:02)
+[11:21:52] DONE L=50 gelu init=gelu (sigma_w^2=2.150) seed3: acc=0.2226 grad-ratio init 71.5 (pred 1) (83s)  122/180, left ~41m (est. Sat 12:03)
+[11:21:54] DONE L=50 gelu init=own (sigma_w^2=2.194) seed3: acc=0.1052 grad-ratio init 166 (pred 166) (1s)  123/180, left ~40m (est. Sat 12:02)
+[11:21:55] DONE L=50 skewgelu_1 init=balanced (sigma_w^2=2.292) seed3: acc=0.1000 grad-ratio init 1.92e+03 (pred 1) (1s)  124/180, left ~39m (est. Sat 12:01)
+[11:23:24] DONE L=50 skewgelu_1 init=gelu (sigma_w^2=2.150) seed3: acc=0.1000 grad-ratio init 109 (pred 1.98e-34) (89s)  125/180, left ~39m (est. Sat 12:02)
+[11:23:26] DONE L=50 skewgelu_1 init=own (sigma_w^2=2.481) seed3: acc=0.1000 grad-ratio init 6.38e+04 (pred 9.64e+04) (1s)  126/180, left ~38m (est. Sat 12:01)
+[11:26:25] DONE L=100 skewgelu_-1 init=balanced (sigma_w^2=1.794) seed3: acc=0.2828 grad-ratio init 0.811 (pred 1) (179s)  127/180, left ~38m (est. Sat 12:04)
+[11:26:28] DONE L=100 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed3: acc=0.1000 grad-ratio init 3.63e+04 (pred 2.07e+04) (2s)  128/180, left ~37m (est. Sat 12:03)
+[11:29:25] DONE L=100 skewgelu_-1 init=own (sigma_w^2=1.809) seed3: acc=0.3002 grad-ratio init 1.69 (pred 2.19) (177s)  129/180, left ~37m (est. Sat 12:06)
+[11:29:28] DONE L=100 gelu init=balanced (sigma_w^2=2.155) seed3: acc=0.1000 grad-ratio init 5.88e+03 (pred 1) (2s)  130/180, left ~36m (est. Sat 12:05)
+[11:29:30] DONE L=100 gelu init=gelu (sigma_w^2=2.155) seed3: acc=0.1000 grad-ratio init 5.88e+03 (pred 1) (2s)  131/180, left ~35m (est. Sat 12:04)
+[11:29:33] DONE L=100 gelu init=own (sigma_w^2=2.194) seed3: acc=0.1000 grad-ratio init 2.59e+04 (pred 4.42e+04) (2s)  132/180, left ~34m (est. Sat 12:04)
+[11:29:36] DONE L=100 skewgelu_1 init=balanced (sigma_w^2=2.292) seed3: acc=0.1000 grad-ratio init 2.2e+06 (pred 1) (2s)  133/180, left ~33m (est. Sat 12:03)
+[11:29:38] DONE L=100 skewgelu_1 init=gelu (sigma_w^2=2.155) seed3: acc=0.1000 grad-ratio init 7.32e+03 (pred 8.99e-78) (2s)  134/180, left ~32m (est. Sat 12:02)
+[11:29:41] DONE L=100 skewgelu_1 init=own (sigma_w^2=2.481) seed3: acc=0.1000 grad-ratio init 3.91e+09 (pred 4.59e+09) (2s)  135/180, left ~31m (est. Sat 12:01)
+[11:35:22] DONE L=200 skewgelu_-1 init=balanced (sigma_w^2=1.789) seed3: acc=0.2524 grad-ratio init 1.16 (pred 1) (341s)  136/180, left ~32m (est. Sat 12:07)
+[11:35:27] DONE L=200 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed3: acc=0.1000 grad-ratio init 9.34e+07 (pred 3.63e+07) (5s)  137/180, left ~31m (est. Sat 12:07)
+[11:35:33] DONE L=200 skewgelu_-1 init=own (sigma_w^2=1.809) seed3: acc=0.1000 grad-ratio init 7.48 (pred 7.39) (5s)  138/180, left ~30m (est. Sat 12:06)
+[11:35:38] DONE L=200 gelu init=balanced (sigma_w^2=2.155) seed3: acc=0.1000 grad-ratio init 1.95e+07 (pred 1) (4s)  139/180, left ~29m (est. Sat 12:05)
+[11:35:43] DONE L=200 gelu init=gelu (sigma_w^2=2.155) seed3: acc=0.1000 grad-ratio init 1.95e+07 (pred 1) (4s)  140/180, left ~28m (est. Sat 12:04)
+[11:35:47] DONE L=200 gelu init=own (sigma_w^2=2.194) seed3: acc=0.1000 grad-ratio init 4.49e+08 (pred 4.57e+08) (4s)  141/180, left ~27m (est. Sat 12:03)
+[11:35:52] DONE L=200 skewgelu_1 init=balanced (sigma_w^2=2.292) seed3: acc=0.1000 grad-ratio init 2.79e+12 (pred 1.01) (4s)  142/180, left ~27m (est. Sat 12:02)
+[11:35:57] DONE L=200 skewgelu_1 init=gelu (sigma_w^2=2.155) seed3: acc=0.1000 grad-ratio init 1.8e+07 (pred 7.83e-165) (4s)  143/180, left ~26m (est. Sat 12:02)
+[11:36:02] DONE L=200 skewgelu_1 init=own (sigma_w^2=2.481) seed3: acc=0.1000 grad-ratio init 1.85e+19 (pred 2.37e+12) (4s)  144/180, left ~25m (est. Sat 12:01)
+[11:36:52] DONE L=20 skewgelu_-1 init=balanced (sigma_w^2=1.808) seed4: acc=0.5184 grad-ratio init 1.1 (pred 1) (50s)  145/180, left ~24m (est. Sat 12:01)
+[11:37:38] DONE L=20 skewgelu_-1 init=gelu (sigma_w^2=2.110) seed4: acc=0.5062 grad-ratio init 14.1 (pred 11.2) (46s)  146/180, left ~23m (est. Sat 12:01)
+[11:38:23] DONE L=20 skewgelu_-1 init=own (sigma_w^2=1.809) seed4: acc=0.5274 grad-ratio init 1.11 (pred 1.01) (44s)  147/180, left ~23m (est. Sat 12:01)
+[11:39:02] DONE L=20 gelu init=balanced (sigma_w^2=2.110) seed4: acc=0.5210 grad-ratio init 1.77 (pred 1) (39s)  148/180, left ~22m (est. Sat 12:01)
+[11:39:41] DONE L=20 gelu init=gelu (sigma_w^2=2.110) seed4: acc=0.5210 grad-ratio init 1.77 (pred 1) (38s)  149/180, left ~21m (est. Sat 12:01)
+[11:40:23] DONE L=20 gelu init=own (sigma_w^2=2.194) seed4: acc=0.5119 grad-ratio init 5.43 (pred 5.67) (42s)  150/180, left ~21m (est. Sat 12:01)
+[11:41:05] DONE L=20 skewgelu_1 init=balanced (sigma_w^2=2.269) seed4: acc=0.4866 grad-ratio init 11.3 (pred 1) (41s)  151/180, left ~20m (est. Sat 12:01)
+[11:41:47] DONE L=20 skewgelu_1 init=gelu (sigma_w^2=2.110) seed4: acc=0.4957 grad-ratio init 1.73 (pred 1.98e-09) (42s)  152/180, left ~19m (est. Sat 12:01)
+[11:42:28] DONE L=20 skewgelu_1 init=own (sigma_w^2=2.481) seed4: acc=0.4284 grad-ratio init 76.2 (pred 77.2) (40s)  153/180, left ~19m (est. Sat 12:01)
+[11:44:03] DONE L=50 skewgelu_-1 init=balanced (sigma_w^2=1.799) seed4: acc=0.4899 grad-ratio init 0.864 (pred 1) (95s)  154/180, left ~18m (est. Sat 12:02)
+[11:44:05] DONE L=50 skewgelu_-1 init=gelu (sigma_w^2=2.150) seed4: acc=0.1000 grad-ratio init 552 (pred 336) (1s)  155/180, left ~17m (est. Sat 12:01)
+[11:45:42] DONE L=50 skewgelu_-1 init=own (sigma_w^2=1.809) seed4: acc=0.4702 grad-ratio init 1.09 (pred 1.29) (96s)  156/180, left ~17m (est. Sat 12:02)
+[11:47:02] DONE L=50 gelu init=balanced (sigma_w^2=2.150) seed4: acc=0.0999 grad-ratio init 54.8 (pred 1) (80s)  157/180, left ~16m (est. Sat 12:03)
+[11:48:23] DONE L=50 gelu init=gelu (sigma_w^2=2.150) seed4: acc=0.0999 grad-ratio init 54.8 (pred 1) (81s)  158/180, left ~15m (est. Sat 12:04)
+[11:49:46] DONE L=50 gelu init=own (sigma_w^2=2.194) seed4: acc=0.2827 grad-ratio init 182 (pred 166) (83s)  159/180, left ~15m (est. Sat 12:04)
+[11:49:48] DONE L=50 skewgelu_1 init=balanced (sigma_w^2=2.292) seed4: acc=0.1000 grad-ratio init 2.17e+03 (pred 1) (1s)  160/180, left ~14m (est. Sat 12:04)
+[11:51:17] DONE L=50 skewgelu_1 init=gelu (sigma_w^2=2.150) seed4: acc=0.1000 grad-ratio init 71.9 (pred 1.98e-34) (89s)  161/180, left ~13m (est. Sat 12:05)
+[11:51:18] DONE L=50 skewgelu_1 init=own (sigma_w^2=2.481) seed4: acc=0.1000 grad-ratio init 5.36e+04 (pred 9.64e+04) (1s)  162/180, left ~12m (est. Sat 12:04)
+[11:54:17] DONE L=100 skewgelu_-1 init=balanced (sigma_w^2=1.794) seed4: acc=0.2562 grad-ratio init 0.929 (pred 1) (178s)  163/180, left ~12m (est. Sat 12:06)
+[11:54:20] DONE L=100 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed4: acc=0.1000 grad-ratio init 2.67e+04 (pred 2.07e+04) (2s)  164/180, left ~11m (est. Sat 12:06)
+[11:57:19] DONE L=100 skewgelu_-1 init=own (sigma_w^2=1.809) seed4: acc=0.2665 grad-ratio init 1.93 (pred 2.19) (179s)  165/180, left ~11m (est. Sat 12:08)
+[11:57:22] DONE L=100 gelu init=balanced (sigma_w^2=2.155) seed4: acc=0.1000 grad-ratio init 5.38e+03 (pred 1) (2s)  166/180, left ~10m (est. Sat 12:07)
+[11:57:24] DONE L=100 gelu init=gelu (sigma_w^2=2.155) seed4: acc=0.1000 grad-ratio init 5.38e+03 (pred 1) (2s)  167/180, left ~9m (est. Sat 12:06)
+[11:57:27] DONE L=100 gelu init=own (sigma_w^2=2.194) seed4: acc=0.1000 grad-ratio init 1.39e+04 (pred 4.42e+04) (2s)  168/180, left ~8m (est. Sat 12:06)
+[11:57:29] DONE L=100 skewgelu_1 init=balanced (sigma_w^2=2.292) seed4: acc=0.1000 grad-ratio init 1.06e+06 (pred 1) (2s)  169/180, left ~7m (est. Sat 12:05)
+[11:57:32] DONE L=100 skewgelu_1 init=gelu (sigma_w^2=2.155) seed4: acc=0.1000 grad-ratio init 2.74e+03 (pred 8.99e-78) (2s)  170/180, left ~7m (est. Sat 12:04)
+[11:57:35] DONE L=100 skewgelu_1 init=own (sigma_w^2=2.481) seed4: acc=0.1000 grad-ratio init 9.66e+09 (pred 4.59e+09) (2s)  171/180, left ~6m (est. Sat 12:04)
+[12:03:19] DONE L=200 skewgelu_-1 init=balanced (sigma_w^2=1.789) seed4: acc=0.2162 grad-ratio init 0.604 (pred 1) (344s)  172/180, left ~5m (est. Sat 12:09)
+[12:03:24] DONE L=200 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed4: acc=0.1000 grad-ratio init 1.26e+08 (pred 3.63e+07) (5s)  173/180, left ~5m (est. Sat 12:08)
+[12:03:31] DONE L=200 skewgelu_-1 init=own (sigma_w^2=1.809) seed4: acc=0.1000 grad-ratio init 6.31 (pred 7.39) (6s)  174/180, left ~4m (est. Sat 12:07)
+[12:03:36] DONE L=200 gelu init=balanced (sigma_w^2=2.155) seed4: acc=0.1000 grad-ratio init 1.91e+07 (pred 1) (4s)  175/180, left ~3m (est. Sat 12:07)
+[12:03:40] DONE L=200 gelu init=gelu (sigma_w^2=2.155) seed4: acc=0.1000 grad-ratio init 1.91e+07 (pred 1) (4s)  176/180, left ~2m (est. Sat 12:06)
+[12:03:45] DONE L=200 gelu init=own (sigma_w^2=2.194) seed4: acc=0.1000 grad-ratio init 5.75e+08 (pred 4.57e+08) (4s)  177/180, left ~2m (est. Sat 12:05)
+[12:03:50] DONE L=200 skewgelu_1 init=balanced (sigma_w^2=2.292) seed4: acc=0.1000 grad-ratio init 2.96e+12 (pred 1.01) (4s)  178/180, left ~1m (est. Sat 12:05)
+[12:03:55] DONE L=200 skewgelu_1 init=gelu (sigma_w^2=2.155) seed4: acc=0.1000 grad-ratio init 3.69e+07 (pred 7.83e-165) (4s)  179/180, left ~0m (est. Sat 12:04)
+[12:03:59] DONE L=200 skewgelu_1 init=own (sigma_w^2=2.481) seed4: acc=0.1000 grad-ratio init 1.66e+19 (pred 2.37e+12) (4s)  180/180, left ~0m (est. Sat 12:03)
+
+ depth  activation     init  n  acc_mean  acc_std  grad_ratio_med  grad_ratio_pred
+    20        gelu balanced  5   0.51662 0.002846    1.768505e+00     1.000000e+00
+    20        gelu     gelu  5   0.51662 0.002846    1.768505e+00     1.000000e+00
+    20        gelu      own  5   0.51248 0.009270    5.431684e+00     5.669076e+00
+    20 skewgelu_-1 balanced  5   0.52128 0.003086    1.027870e+00     1.000000e+00
+    20 skewgelu_-1     gelu  5   0.51080 0.008502    1.240300e+01     1.121725e+01
+    20 skewgelu_-1      own  5   0.51968 0.006374    1.039311e+00     1.011548e+00
+    20  skewgelu_1 balanced  5   0.49282 0.007681    1.147865e+01     1.000000e+00
+    20  skewgelu_1     gelu  5   0.41650 0.176939    1.727207e+00     1.977349e-09
+    20  skewgelu_1      own  5   0.45396 0.016834    7.618164e+01     7.719583e+01
+    50        gelu balanced  5   0.18304 0.128672    5.121866e+01     1.000000e+00
+    50        gelu     gelu  5   0.18304 0.128672    5.121866e+01     1.000000e+00
+    50        gelu      own  5   0.19200 0.127598    1.620814e+02     1.659961e+02
+    50 skewgelu_-1 balanced  5   0.48844 0.005804    9.339966e-01     1.000000e+00
+    50 skewgelu_-1     gelu  5   0.12098 0.046913    5.158006e+02     3.364705e+02
+    50 skewgelu_-1      own  5   0.48344 0.014018    1.190224e+00     1.294063e+00
+    50  skewgelu_1 balanced  5   0.10000 0.000000    1.775079e+03     1.000000e+00
+    50  skewgelu_1     gelu  5   0.10000 0.000000    7.185003e+01     1.978468e-34
+    50  skewgelu_1      own  5   0.10000 0.000000    5.356883e+04     9.644785e+04
+   100        gelu balanced  5   0.10000 0.000000    5.882829e+03     1.000000e+00
+   100        gelu     gelu  5   0.10000 0.000000    5.882829e+03     1.000000e+00
+   100        gelu      own  5   0.10000 0.000000    2.589844e+04     4.415734e+04
+   100 skewgelu_-1 balanced  5   0.26078 0.019825    9.289908e-01     1.000000e+00
+   100 skewgelu_-1     gelu  5   0.10000 0.000000    3.909044e+04     2.068296e+04
+   100 skewgelu_-1      own  5   0.18886 0.092660    1.977028e+00     2.191164e+00
+   100  skewgelu_1 balanced  5   0.10000 0.000000    2.199753e+06     1.000000e+00
+   100  skewgelu_1     gelu  5   0.10000 0.000000    7.322925e+03     8.990142e-78
+   100  skewgelu_1      own  5   0.10000 0.000000    6.336598e+09     4.586431e+09
+   200        gelu balanced  5   0.10000 0.000000    1.914625e+07     1.000000e+00
+   200        gelu     gelu  5   0.10000 0.000000    1.914625e+07     1.000000e+00
+   200        gelu      own  5   0.10000 0.000000    4.490417e+08     4.567988e+08
+   200 skewgelu_-1 balanced  5   0.19126 0.056451    6.378092e-01     1.000000e+00
+   200 skewgelu_-1     gelu  5   0.10000 0.000000    9.338471e+07     3.631791e+07
+   200 skewgelu_-1      own  5   0.10000 0.000000    6.382473e+00     7.390480e+00
+   200  skewgelu_1 balanced  5   0.10000 0.000000    2.788438e+12     1.012088e+00
+   200  skewgelu_1     gelu  5   0.10000 0.000000    1.796355e+07    7.832494e-165
+   200  skewgelu_1      own  5   0.10000 0.000000    1.655250e+19     2.367231e+12
+
+# 2026-12-19T12:04:00.461629
+# <path>\AppData\Local\Programs\Python\Python312\python.exe <path>\SkewGELU\scripts\skewgelu_cnn.py --outdir <path>\SkewGELU\results\results_cnn --data-root <path>\SkewGELU\scripts\..\data
+device = cuda | outdir = <path>\SkewGELU\results\results_cnn | started 2026-12-19 12:04:17
+activations (4): gelu skewgelu_1 skewgelu_-1 skewgelu_learn
+Starting fresh: 40 runs to perform (about 10h 0m 0s at 15 min per run).
+Downloading https://cave.cs.toronto.edu/kriz/cifar-100-python.tar.gz to <path>\SkewGELU\scripts\..\data\cifar-100-python.tar.gz
+
+  0%|          | 0.00/169M [00:00<?, ?B/s]
+  0%|          | 32.8k/169M [00:00<44:13, 63.7kB/s]
+  0%|          | 98.3k/169M [00:00<20:13, 139kB/s] 
+  0%|          | 229k/169M [00:01<10:23, 271kB/s] 
+  0%|          | 459k/169M [00:01<05:54, 476kB/s]
+  1%|          | 918k/169M [00:01<03:09, 887kB/s]
+  1%|          | 1.84M/169M [00:01<01:38, 1.70MB/s]
+  2%|?         | 2.88M/169M [00:02<01:09, 2.40MB/s]
+  2%|?         | 3.18M/169M [00:02<01:24, 1.96MB/s]
+  3%|?         | 5.28M/169M [00:02<00:43, 3.76MB/s]
+  4%|?         | 6.52M/169M [00:02<00:33, 4.91MB/s]
+  4%|?         | 7.54M/169M [00:02<00:30, 5.27MB/s]
+  5%|?         | 8.65M/169M [00:03<00:25, 6.19MB/s]
+  6%|?         | 9.83M/169M [00:03<00:24, 6.51MB/s]
+  6%|?         | 10.9M/169M [00:03<00:22, 7.15MB/s]
+  7%|?         | 12.1M/169M [00:03<00:19, 8.05MB/s]
+  8%|?         | 13.0M/169M [00:03<00:19, 7.81MB/s]
+  8%|?         | 14.0M/169M [00:03<00:18, 8.17MB/s]
+  9%|?         | 14.9M/169M [00:03<00:18, 8.16MB/s]
+  9%|?         | 15.8M/169M [00:03<00:18, 8.30MB/s]
+ 10%|?         | 17.0M/169M [00:04<00:16, 8.99MB/s]
+ 11%|?         | 18.0M/169M [00:04<00:17, 8.87MB/s]
+ 11%|?         | 19.0M/169M [00:04<00:16, 8.98MB/s]
+ 12%|??        | 19.9M/169M [00:04<00:16, 8.84MB/s]
+ 12%|??        | 20.8M/169M [00:04<00:27, 5.47MB/s]
+ 14%|??        | 23.2M/169M [00:04<00:21, 6.79MB/s]
+ 14%|??        | 24.4M/169M [00:05<00:19, 7.57MB/s]
+ 15%|??        | 25.3M/169M [00:05<00:21, 6.82MB/s]
+ 16%|??        | 26.3M/169M [00:05<00:19, 7.26MB/s]
+ 16%|??        | 27.1M/169M [00:05<00:21, 6.63MB/s]
+ 17%|??        | 28.2M/169M [00:05<00:19, 7.29MB/s]
+ 17%|??        | 29.0M/169M [00:05<00:22, 6.35MB/s]
+ 18%|??        | 30.1M/169M [00:05<00:18, 7.37MB/s]
+ 18%|??        | 31.0M/169M [00:06<00:20, 6.62MB/s]
+ 19%|??        | 32.0M/169M [00:06<00:18, 7.30MB/s]
+ 19%|??        | 32.8M/169M [00:06<00:19, 7.00MB/s]
+ 20%|??        | 33.6M/169M [00:06<00:18, 7.17MB/s]
+ 20%|??        | 34.6M/169M [00:06<00:17, 7.73MB/s]
+ 21%|??        | 35.5M/169M [00:06<00:18, 7.07MB/s]
+Extracting <path>\SkewGELU\scripts\..\data\cifar-100-python.tar.gz to <path>\SkewGELU\scripts\..\data
+Files already downloaded and verified
+[2026-12-19 12:17:02] DONE cifar100/gelu/seed0: final=0.6462 best=0.6467 (took 12m 45s)  act-mean -0.025..0.504  deriv-mean 0.207..0.680
+    progress : 1/40 runs (2.5%)   time left: ~8h 16m 59s (est. finish Sat 2026-12-19 20:34)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-19 12:30:09] DONE cifar100/skewgelu_1/seed0: final=0.6396 best=0.6403 (took 13m 7s)  act-mean 0.067..0.527  deriv-mean 0.190..0.595
+    progress : 2/40 runs (5.0%)   time left: ~8h 11m 21s (est. finish Sat 2026-12-19 20:41)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-19 12:43:43] DONE cifar100/skewgelu_-1/seed0: final=0.6424 best=0.6424 (took 13m 34s)  act-mean -0.098..0.506  deriv-mean 0.240..0.728
+    progress : 3/40 runs (7.5%)   time left: ~8h 6m 16s (est. finish Sat 2026-12-19 20:49)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-19 14:26:52] DONE cifar100/skewgelu_learn/seed0: final=0.6446 best=0.6463 (took 1h 43m 9s)  alpha = -1.771 0.031 0.488 0.562 0.676 1.115 -3.142  act-mean 0.044..0.399  deriv-mean 0.153..0.745
+    progress : 4/40 runs (10.0%)   time left: ~21h 23m 8s (est. finish Sun 2026-12-20 11:49)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-19 14:39:05] DONE cifar100/gelu/seed1: final=0.6445 best=0.6447 (took 12m 13s)  act-mean -0.024..0.509  deriv-mean 0.207..0.648
+    progress : 5/40 runs (12.5%)   time left: ~18h 3m 33s (est. finish Sun 2026-12-20 08:42)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-19 14:52:14] DONE cifar100/skewgelu_1/seed1: final=0.6335 best=0.6356 (took 13m 9s)  act-mean 0.071..0.554  deriv-mean 0.196..0.593
+    progress : 6/40 runs (15.0%)   time left: ~15h 51m 38s (est. finish Sun 2026-12-20 06:43)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-19 15:06:05] DONE cifar100/skewgelu_-1/seed1: final=0.6402 best=0.6415 (took 13m 51s)  act-mean -0.101..0.499  deriv-mean 0.239..0.711
+    progress : 7/40 runs (17.5%)   time left: ~14h 17m 1s (est. finish Sun 2026-12-20 05:23)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-19 16:51:19] DONE cifar100/skewgelu_learn/seed1: final=0.6448 best=0.6462 (took 1h 45m 14s)  alpha = -1.370 -0.160 0.520 0.535 0.591 1.074 -2.715  act-mean 0.046..0.429  deriv-mean 0.159..0.702
+    progress : 8/40 runs (20.0%)   time left: ~19h 8m 7s (est. finish Sun 2026-12-20 11:59)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-19 17:05:31] DONE cifar100/gelu/seed2: final=0.6419 best=0.6444 (took 14m 12s)  act-mean -0.022..0.514  deriv-mean 0.208..0.627
+    progress : 9/40 runs (22.5%)   time left: ~17h 17m 34s (est. finish Sun 2026-12-20 10:23)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-19 17:18:45] DONE cifar100/skewgelu_1/seed2: final=0.6308 best=0.6327 (took 13m 14s)  act-mean 0.071..0.538  deriv-mean 0.197..0.542
+    progress : 10/40 runs (25.0%)   time left: ~15h 43m 23s (est. finish Sun 2026-12-20 09:02)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-19 17:32:27] DONE cifar100/skewgelu_-1/seed2: final=0.6381 best=0.6398 (took 13m 42s)  act-mean -0.097..0.508  deriv-mean 0.243..0.715
+    progress : 11/40 runs (27.5%)   time left: ~14h 25m 10s (est. finish Sun 2026-12-20 07:57)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-19 19:16:21] DONE cifar100/skewgelu_learn/seed2: final=0.6443 best=0.6461 (took 1h 43m 54s)  alpha = -1.464 -0.075 0.556 0.569 0.633 1.273 -2.645  act-mean 0.053..0.439  deriv-mean 0.160..0.686
+    progress : 12/40 runs (30.0%)   time left: ~16h 48m 8s (est. finish Sun 2026-12-20 12:04)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-19 19:29:05] DONE cifar100/gelu/seed3: final=0.6453 best=0.6474 (took 12m 44s)  act-mean -0.022..0.513  deriv-mean 0.207..0.663
+    progress : 13/40 runs (32.5%)   time left: ~15h 23m 48s (est. finish Sun 2026-12-20 10:52)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-19 19:42:18] DONE cifar100/skewgelu_1/seed3: final=0.6281 best=0.6281 (took 13m 13s)  act-mean 0.070..0.522  deriv-mean 0.194..0.622
+    progress : 14/40 runs (35.0%)   time left: ~14h 10m 36s (est. finish Sun 2026-12-20 09:52)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-19 19:55:57] DONE cifar100/skewgelu_-1/seed3: final=0.6420 best=0.6431 (took 13m 39s)  act-mean -0.097..0.502  deriv-mean 0.237..0.740
+    progress : 15/40 runs (37.5%)   time left: ~13h 6m 6s (est. finish Sun 2026-12-20 09:02)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-19 21:39:14] DONE cifar100/skewgelu_learn/seed3: final=0.6459 best=0.6470 (took 1h 43m 17s)  alpha = -1.578 -0.124 0.550 0.630 0.629 1.598 -2.951  act-mean 0.055..0.423  deriv-mean 0.152..0.729
+    progress : 16/40 runs (40.0%)   time left: ~14h 22m 25s (est. finish Sun 2026-12-20 12:01)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-19 21:51:30] DONE cifar100/gelu/seed4: final=0.6343 best=0.6355 (took 12m 16s)  act-mean -0.022..0.492  deriv-mean 0.211..0.667
+    progress : 17/40 runs (42.5%)   time left: ~13h 14m 28s (est. finish Sun 2026-12-20 11:05)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-19 22:04:35] DONE cifar100/skewgelu_1/seed4: final=0.6333 best=0.6355 (took 13m 5s)  act-mean 0.072..0.522  deriv-mean 0.192..0.622
+    progress : 18/40 runs (45.0%)   time left: ~12h 13m 41s (est. finish Sun 2026-12-20 10:18)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-19 22:18:08] DONE cifar100/skewgelu_-1/seed4: final=0.6393 best=0.6400 (took 13m 33s)  act-mean -0.097..0.488  deriv-mean 0.229..0.733
+    progress : 19/40 runs (47.5%)   time left: ~11h 18m 28s (est. finish Sun 2026-12-20 09:36)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-20 00:01:24] DONE cifar100/skewgelu_learn/seed4: final=0.6362 best=0.6373 (took 1h 43m 16s)  alpha = -1.698 -0.070 0.475 0.512 0.684 1.373 -3.102  act-mean 0.051..0.400  deriv-mean 0.153..0.735
+    progress : 20/40 runs (50.0%)   time left: ~11h 57m 7s (est. finish Sun 2026-12-20 11:58)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-20 00:13:54] DONE cifar100/gelu/seed5: final=0.6423 best=0.6432 (took 12m 30s)  act-mean -0.026..0.503  deriv-mean 0.203..0.664
+    progress : 21/40 runs (52.5%)   time left: ~11h 0m 7s (est. finish Sun 2026-12-20 11:14)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-20 00:27:20] DONE cifar100/skewgelu_1/seed5: final=0.6336 best=0.6341 (took 13m 26s)  act-mean 0.068..0.539  deriv-mean 0.191..0.601
+    progress : 22/40 runs (55.0%)   time left: ~10h 7m 57s (est. finish Sun 2026-12-20 10:35)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-20 00:41:08] DONE cifar100/skewgelu_-1/seed5: final=0.6339 best=0.6374 (took 13m 48s)  act-mean -0.098..0.493  deriv-mean 0.234..0.728
+    progress : 23/40 runs (57.5%)   time left: ~9h 19m 24s (est. finish Sun 2026-12-20 10:00)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-20 02:24:05] DONE cifar100/skewgelu_learn/seed5: final=0.6395 best=0.6417 (took 1h 42m 57s)  alpha = -1.408 -0.170 0.612 0.534 0.677 0.997 -3.033  act-mean 0.041..0.409  deriv-mean 0.154..0.710
+    progress : 24/40 runs (60.0%)   time left: ~9h 33m 11s (est. finish Sun 2026-12-20 11:57)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-20 02:36:07] DONE cifar100/gelu/seed6: final=0.6465 best=0.6465 (took 12m 2s)  act-mean -0.022..0.493  deriv-mean 0.210..0.606
+    progress : 25/40 runs (62.5%)   time left: ~8h 43m 6s (est. finish Sun 2026-12-20 11:19)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-20 02:49:03] DONE cifar100/skewgelu_1/seed6: final=0.6383 best=0.6383 (took 12m 56s)  act-mean 0.069..0.539  deriv-mean 0.194..0.523
+    progress : 26/40 runs (65.0%)   time left: ~7h 56m 25s (est. finish Sun 2026-12-20 10:45)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-20 03:02:31] DONE cifar100/skewgelu_-1/seed6: final=0.6427 best=0.6435 (took 13m 27s)  act-mean -0.097..0.509  deriv-mean 0.238..0.714
+    progress : 27/40 runs (67.5%)   time left: ~7h 12m 28s (est. finish Sun 2026-12-20 10:14)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-20 04:45:02] DONE cifar100/skewgelu_learn/seed6: final=0.6451 best=0.6451 (took 1h 42m 31s)  alpha = -1.335 -0.096 0.538 0.668 0.704 1.315 -2.959  act-mean 0.051..0.416  deriv-mean 0.154..0.670
+    progress : 28/40 runs (70.0%)   time left: ~7h 8m 53s (est. finish Sun 2026-12-20 11:53)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-20 04:57:03] DONE cifar100/gelu/seed7: final=0.6466 best=0.6472 (took 12m 2s)  act-mean -0.025..0.516  deriv-mean 0.205..0.650
+    progress : 29/40 runs (72.5%)   time left: ~6h 24m 9s (est. finish Sun 2026-12-20 11:21)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-20 05:09:59] DONE cifar100/skewgelu_1/seed7: final=0.6326 best=0.6333 (took 12m 56s)  act-mean 0.070..0.545  deriv-mean 0.196..0.552
+    progress : 30/40 runs (75.0%)   time left: ~5h 41m 54s (est. finish Sun 2026-12-20 10:51)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-20 05:23:25] DONE cifar100/skewgelu_-1/seed7: final=0.6311 best=0.6319 (took 13m 26s)  act-mean -0.101..0.505  deriv-mean 0.247..0.700
+    progress : 31/40 runs (77.5%)   time left: ~5h 1m 41s (est. finish Sun 2026-12-20 10:25)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-20 07:05:53] DONE cifar100/skewgelu_learn/seed7: final=0.6531 best=0.6539 (took 1h 42m 28s)  alpha = -1.503 -0.267 0.507 0.573 0.661 1.426 -3.066  act-mean 0.051..0.421  deriv-mean 0.152..0.706
+    progress : 32/40 runs (80.0%)   time left: ~4h 45m 24s (est. finish Sun 2026-12-20 11:51)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-20 07:17:54] DONE cifar100/gelu/seed8: final=0.6428 best=0.6428 (took 12m 1s)  act-mean -0.026..0.514  deriv-mean 0.203..0.646
+    progress : 33/40 runs (82.5%)   time left: ~4h 4m 42s (est. finish Sun 2026-12-20 11:22)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-20 07:30:51] DONE cifar100/skewgelu_1/seed8: final=0.6320 best=0.6334 (took 12m 56s)  act-mean 0.070..0.536  deriv-mean 0.197..0.597
+    progress : 34/40 runs (85.0%)   time left: ~3h 25m 52s (est. finish Sun 2026-12-20 10:56)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-20 07:44:17] DONE cifar100/skewgelu_-1/seed8: final=0.6350 best=0.6353 (took 13m 27s)  act-mean -0.099..0.493  deriv-mean 0.230..0.724
+    progress : 35/40 runs (87.5%)   time left: ~2h 48m 34s (est. finish Sun 2026-12-20 10:32)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-20 09:26:46] DONE cifar100/skewgelu_learn/seed8: final=0.6477 best=0.6480 (took 1h 42m 29s)  alpha = -1.425 -0.084 0.488 0.586 0.592 0.929 -2.766  act-mean 0.039..0.426  deriv-mean 0.156..0.717
+    progress : 36/40 runs (90.0%)   time left: ~2h 22m 30s (est. finish Sun 2026-12-20 11:49)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-20 09:38:47] DONE cifar100/gelu/seed9: final=0.6465 best=0.6495 (took 12m 1s)  act-mean -0.025..0.509  deriv-mean 0.207..0.638
+    progress : 37/40 runs (92.5%)   time left: ~1h 44m 58s (est. finish Sun 2026-12-20 11:23)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-20 09:51:43] DONE cifar100/skewgelu_1/seed9: final=0.6352 best=0.6372 (took 12m 56s)  act-mean 0.068..0.537  deriv-mean 0.191..0.554
+    progress : 38/40 runs (95.0%)   time left: ~1h 8m 49s (est. finish Sun 2026-12-20 11:00)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-20 10:05:09] DONE cifar100/skewgelu_-1/seed9: final=0.6417 best=0.6428 (took 13m 26s)  act-mean -0.099..0.497  deriv-mean 0.240..0.724
+    progress : 39/40 runs (97.5%)   time left: ~33m 52s (est. finish Sun 2026-12-20 10:39)
+Files already downloaded and verified
+Files already downloaded and verified
+[2026-12-20 11:48:13] DONE cifar100/skewgelu_learn/seed9: final=0.6420 best=0.6434 (took 1h 43m 4s)  alpha = -1.227 -0.247 0.566 0.637 0.662 0.789 -2.814  act-mean 0.035..0.424  deriv-mean 0.163..0.697
+    progress : 40/40 runs (100.0%)   time left: ~0s (est. finish Sun 2026-12-20 11:48)
+
+=== cifar100: test accuracy (%), mean +/- std over seeds ===
+    activation  mean  std  count
+skewgelu_learn 64.43 0.46     10
+          gelu 64.37 0.38     10
+   skewgelu_-1 63.86 0.40     10
+    skewgelu_1 63.37 0.34     10
+
+=== learnable alpha: final value per layer (median over seeds) ===
+dataset   activation      layer
+cifar100  skewgelu_learn  1       -1.445
+                          2       -0.110
+                          3        0.529
+                          4        0.571
+                          5        0.661
+                          6        1.194
+                          7       -2.955
+
+All done at 2026-12-20 11:48:13. Results in: <path>\SkewGELU\results\results_cnn/
+Files: checkpoint.jsonl, raw_results.csv, summary_<dataset>.csv, history_long.csv, activation_stats.csv, alpha_history.csv

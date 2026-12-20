@@ -1,0 +1,89 @@
+stats_skewgelu.py  results root: <results>
+==========================================================================================
+SECTION 5.1  mean-field predictions on random networks (layer-1 gain, q = 1)
+  alpha = -2.00 : measured crossing sigma_w^2 = 1.702  predicted 1/g_alpha(1) = 1.719  max rel. err. (layer 1) 0.038  mean rel. err. (layers 1-10) 0.035  mean activation 0.2821
+  alpha = -1.00 : measured crossing sigma_w^2 = 1.827  predicted 1/g_alpha(1) = 1.809  max rel. err. (layer 1) 0.024  mean rel. err. (layers 1-10) 0.035  mean activation 0.2820
+  alpha =  0.00 : measured crossing sigma_w^2 = 2.196  predicted 1/g_alpha(1) = 2.194  max rel. err. (layer 1) 0.026  mean rel. err. (layers 1-10) 0.038  mean activation 0.2832
+  alpha =  1.00 : measured crossing sigma_w^2 = 2.502  predicted 1/g_alpha(1) = 2.481  max rel. err. (layer 1) 0.032  mean rel. err. (layers 1-10) 0.044  mean activation 0.2824
+  alpha =  2.00 : measured crossing sigma_w^2 = 2.459  predicted 1/g_alpha(1) = 2.464  max rel. err. (layer 1) 0.033  mean rel. err. (layers 1-10) 0.049  mean activation 0.2826
+==========================================================================================
+TABLE 3  per-layer statistics on the trained compact CNN (mean over seeds): pre-activation mean / variance / skewness, mean activation, mean derivative
+  cifar100
+    GELU (alpha = 0)             layer 1  n=10  preact mean +0.333 var 0.980 skew +0.426   act mean 0.4394 (sd 0.0208)   deriv mean 0.6489
+    GELU (alpha = 0)             layer 2  n=10  preact mean +0.033 var 0.873 skew -0.749   act mean 0.2365 (sd 0.0130)   deriv mean 0.5447
+    GELU (alpha = 0)             layer 3  n=10  preact mean -0.012 var 0.911 skew -0.763   act mean 0.2390 (sd 0.0050)   deriv mean 0.5305
+    GELU (alpha = 0)             layer 4  n=10  preact mean -0.291 var 0.987 skew -0.073   act mean 0.1418 (sd 0.0052)   deriv mean 0.3759
+    GELU (alpha = 0)             layer 5  n=10  preact mean -0.376 var 1.091 skew -0.254   act mean 0.1297 (sd 0.0051)   deriv mean 0.3592
+    GELU (alpha = 0)             layer 6  n=10  preact mean -0.632 var 0.665 skew -0.212   act mean -0.0238 (sd 0.0017)   deriv mean 0.2070
+    GELU (alpha = 0)             layer 7  n=10  preact mean -2.167 var 11.793 skew +0.050   act mean 0.5067 (sd 0.0086)   deriv mean 0.2375
+    SkewGELU alpha = -1          layer 1  n=10  preact mean +0.224 var 0.835 skew +0.309   act mean 0.3640 (sd 0.0170)   deriv mean 0.7218
+    SkewGELU alpha = -1          layer 2  n=10  preact mean -0.122 var 0.846 skew -0.605   act mean 0.1483 (sd 0.0107)   deriv mean 0.5769
+    SkewGELU alpha = -1          layer 3  n=10  preact mean -0.085 var 0.927 skew -0.651   act mean 0.2103 (sd 0.0066)   deriv mean 0.5864
+    SkewGELU alpha = -1          layer 4  n=10  preact mean -0.365 var 0.996 skew -0.015   act mean 0.0899 (sd 0.0050)   deriv mean 0.4164
+    SkewGELU alpha = -1          layer 5  n=10  preact mean -0.424 var 1.167 skew -0.190   act mean 0.1042 (sd 0.0040)   deriv mean 0.4068
+    SkewGELU alpha = -1          layer 6  n=10  preact mean -0.666 var 0.628 skew -0.239   act mean -0.0985 (sd 0.0016)   deriv mean 0.2617
+    SkewGELU alpha = -1          layer 7  n=10  preact mean -2.253 var 12.280 skew +0.043   act mean 0.5001 (sd 0.0072)   deriv mean 0.2376
+    SkewGELU alpha = 1           layer 1  n=10  preact mean +0.376 var 1.002 skew +0.441   act mean 0.4431 (sd 0.0347)   deriv mean 0.5802
+    SkewGELU alpha = 1           layer 2  n=10  preact mean +0.166 var 0.866 skew -0.812   act mean 0.2843 (sd 0.0105)   deriv mean 0.5111
+    SkewGELU alpha = 1           layer 3  n=10  preact mean +0.080 var 0.880 skew -0.730   act mean 0.2643 (sd 0.0076)   deriv mean 0.4805
+    SkewGELU alpha = 1           layer 4  n=10  preact mean -0.150 var 0.968 skew -0.136   act mean 0.2043 (sd 0.0051)   deriv mean 0.3546
+    SkewGELU alpha = 1           layer 5  n=10  preact mean -0.268 var 1.005 skew -0.279   act mean 0.1692 (sd 0.0030)   deriv mean 0.3211
+    SkewGELU alpha = 1           layer 6  n=10  preact mean -0.493 var 0.763 skew -0.246   act mean 0.0695 (sd 0.0016)   deriv mean 0.1945
+    SkewGELU alpha = 1           layer 7  n=10  preact mean -2.713 var 15.009 skew +0.118   act mean 0.5358 (sd 0.0099)   deriv mean 0.2069
+    SkewGELU (learnable alpha, init 0) layer 1  n=10  preact mean +0.169 var 0.864 skew +0.328   act mean 0.3336 (sd 0.0202)   deriv mean 0.7096
+    SkewGELU (learnable alpha, init 0) layer 2  n=10  preact mean +0.010 var 0.861 skew -0.610   act mean 0.2254 (sd 0.0052)   deriv mean 0.5485
+    SkewGELU (learnable alpha, init 0) layer 3  n=10  preact mean +0.050 var 0.867 skew -0.730   act mean 0.2538 (sd 0.0051)   deriv mean 0.4945
+    SkewGELU (learnable alpha, init 0) layer 4  n=10  preact mean -0.181 var 0.969 skew -0.104   act mean 0.1911 (sd 0.0035)   deriv mean 0.3630
+    SkewGELU (learnable alpha, init 0) layer 5  n=10  preact mean -0.276 var 1.036 skew -0.271   act mean 0.1693 (sd 0.0032)   deriv mean 0.3371
+    SkewGELU (learnable alpha, init 0) layer 6  n=10  preact mean -0.545 var 0.658 skew -0.272   act mean 0.0464 (sd 0.0068)   deriv mean 0.1555
+    SkewGELU (learnable alpha, init 0) layer 7  n=10  preact mean -1.917 var 8.461 skew +0.326   act mean 0.4184 (sd 0.0127)   deriv mean 0.2152
+    spread across activations, max over layers: mean activation 0.1680 ; mean derivative 0.1416
+==========================================================================================
+TABLE 4  depth sweep: test accuracy (mean +/- sd) and squared-gradient-norm ratio first/last layer at initialisation (median measured, predicted)
+    L= 20  GELU (alpha = 0)         init balanced  sigma_w^2 2.110  n=5  acc 0.5166 +/- 0.0028   grad ratio measured 1.77  predicted 1
+    L= 20  GELU (alpha = 0)         init gelu      sigma_w^2 2.110  n=5  acc 0.5166 +/- 0.0028   grad ratio measured 1.77  predicted 1
+    L= 20  GELU (alpha = 0)         init own       sigma_w^2 2.194  n=5  acc 0.5125 +/- 0.0093   grad ratio measured 5.43  predicted 5.67
+    L= 20  SkewGELU alpha = -1      init balanced  sigma_w^2 1.808  n=5  acc 0.5213 +/- 0.0031   grad ratio measured 1.03  predicted 1
+    L= 20  SkewGELU alpha = -1      init gelu      sigma_w^2 2.110  n=5  acc 0.5108 +/- 0.0085   grad ratio measured 12.4  predicted 11.2
+    L= 20  SkewGELU alpha = -1      init own       sigma_w^2 1.809  n=5  acc 0.5197 +/- 0.0064   grad ratio measured 1.04  predicted 1.01
+    L= 20  SkewGELU alpha = 1       init balanced  sigma_w^2 2.269  n=5  acc 0.4928 +/- 0.0077   grad ratio measured 11.5  predicted 1
+    L= 20  SkewGELU alpha = 1       init gelu      sigma_w^2 2.110  n=5  acc 0.4165 +/- 0.1769   grad ratio measured 1.73  predicted 1.98e-09
+    L= 20  SkewGELU alpha = 1       init own       sigma_w^2 2.481  n=5  acc 0.4540 +/- 0.0168   grad ratio measured 76.2  predicted 77.2
+    L= 50  GELU (alpha = 0)         init balanced  sigma_w^2 2.150  n=5  acc 0.1830 +/- 0.1287   grad ratio measured 51.2  predicted 1
+    L= 50  GELU (alpha = 0)         init gelu      sigma_w^2 2.150  n=5  acc 0.1830 +/- 0.1287   grad ratio measured 51.2  predicted 1
+    L= 50  GELU (alpha = 0)         init own       sigma_w^2 2.194  n=5  acc 0.1920 +/- 0.1276   grad ratio measured 162  predicted 166
+    L= 50  SkewGELU alpha = -1      init balanced  sigma_w^2 1.799  n=5  acc 0.4884 +/- 0.0058   grad ratio measured 0.934  predicted 1
+    L= 50  SkewGELU alpha = -1      init gelu      sigma_w^2 2.150  n=5  acc 0.1210 +/- 0.0469   grad ratio measured 516  predicted 336
+    L= 50  SkewGELU alpha = -1      init own       sigma_w^2 1.809  n=5  acc 0.4834 +/- 0.0140   grad ratio measured 1.19  predicted 1.29
+    L= 50  SkewGELU alpha = 1       init balanced  sigma_w^2 2.292  n=5  acc 0.1000 +/- 0.0000   grad ratio measured 1.78e+03  predicted 1
+    L= 50  SkewGELU alpha = 1       init gelu      sigma_w^2 2.150  n=5  acc 0.1000 +/- 0.0000   grad ratio measured 71.9  predicted 1.98e-34
+    L= 50  SkewGELU alpha = 1       init own       sigma_w^2 2.481  n=5  acc 0.1000 +/- 0.0000   grad ratio measured 5.36e+04  predicted 9.64e+04
+    L=100  GELU (alpha = 0)         init balanced  sigma_w^2 2.155  n=5  acc 0.1000 +/- 0.0000   grad ratio measured 5.88e+03  predicted 1
+    L=100  GELU (alpha = 0)         init gelu      sigma_w^2 2.155  n=5  acc 0.1000 +/- 0.0000   grad ratio measured 5.88e+03  predicted 1
+    L=100  GELU (alpha = 0)         init own       sigma_w^2 2.194  n=5  acc 0.1000 +/- 0.0000   grad ratio measured 2.59e+04  predicted 4.42e+04
+    L=100  SkewGELU alpha = -1      init balanced  sigma_w^2 1.794  n=5  acc 0.2608 +/- 0.0198   grad ratio measured 0.929  predicted 1
+    L=100  SkewGELU alpha = -1      init gelu      sigma_w^2 2.155  n=5  acc 0.1000 +/- 0.0000   grad ratio measured 3.91e+04  predicted 2.07e+04
+    L=100  SkewGELU alpha = -1      init own       sigma_w^2 1.809  n=5  acc 0.1889 +/- 0.0927   grad ratio measured 1.98  predicted 2.19
+    L=100  SkewGELU alpha = 1       init balanced  sigma_w^2 2.292  n=5  acc 0.1000 +/- 0.0000   grad ratio measured 2.2e+06  predicted 1
+    L=100  SkewGELU alpha = 1       init gelu      sigma_w^2 2.155  n=5  acc 0.1000 +/- 0.0000   grad ratio measured 7.32e+03  predicted 8.99e-78
+    L=100  SkewGELU alpha = 1       init own       sigma_w^2 2.481  n=5  acc 0.1000 +/- 0.0000   grad ratio measured 6.34e+09  predicted 4.59e+09
+    L=200  GELU (alpha = 0)         init balanced  sigma_w^2 2.155  n=5  acc 0.1000 +/- 0.0000   grad ratio measured 1.91e+07  predicted 1
+    L=200  GELU (alpha = 0)         init gelu      sigma_w^2 2.155  n=5  acc 0.1000 +/- 0.0000   grad ratio measured 1.91e+07  predicted 1
+    L=200  GELU (alpha = 0)         init own       sigma_w^2 2.194  n=5  acc 0.1000 +/- 0.0000   grad ratio measured 4.49e+08  predicted 4.57e+08
+    L=200  SkewGELU alpha = -1      init balanced  sigma_w^2 1.789  n=5  acc 0.1913 +/- 0.0565   grad ratio measured 0.638  predicted 1
+    L=200  SkewGELU alpha = -1      init gelu      sigma_w^2 2.155  n=5  acc 0.1000 +/- 0.0000   grad ratio measured 9.34e+07  predicted 3.63e+07
+    L=200  SkewGELU alpha = -1      init own       sigma_w^2 1.809  n=5  acc 0.1000 +/- 0.0000   grad ratio measured 6.38  predicted 7.39
+    L=200  SkewGELU alpha = 1       init balanced  sigma_w^2 2.292  n=5  acc 0.1000 +/- 0.0000   grad ratio measured 2.79e+12  predicted 1.01
+    L=200  SkewGELU alpha = 1       init gelu      sigma_w^2 2.155  n=5  acc 0.1000 +/- 0.0000   grad ratio measured 1.8e+07  predicted 7.83e-165
+    L=200  SkewGELU alpha = 1       init own       sigma_w^2 2.481  n=5  acc 0.1000 +/- 0.0000   grad ratio measured 1.66e+19  predicted 2.37e+12
+==========================================================================================
+TABLE 5  compact CNN: test accuracy (%), paired t-test against GELU matched by seed, Holm within the table
+    cifar100   GELU (alpha = 0)               n=10   64.37 +/- 0.38  delta +0.00 pp  p -       Holm -       
+    cifar100   SkewGELU alpha = -1            n=10   63.86 +/- 0.40  delta -0.50 pp  p 0.013   Holm 0.025   *
+    cifar100   SkewGELU alpha = 1             n=10   63.37 +/- 0.34  delta -1.00 pp  p <0.001  Holm <0.001  *
+    cifar100   SkewGELU (learnable alpha, init 0) n=10   64.43 +/- 0.46  delta +0.06 pp  p 0.574   Holm 0.574   
+  learnable alpha, final value per layer (median over seeds):
+    layer         1     2      3      4      5      6      7
+    dataset                                                 
+    cifar100 -1.445 -0.11  0.529  0.571  0.661  1.194 -2.955
+  figure written: figures/fig5_alpha_trajectory_cifar100.png
