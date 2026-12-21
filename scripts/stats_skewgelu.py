@@ -60,7 +60,7 @@ def layer_stats():
     st = load("results_cnn", "activation_stats.csv")
     if st is None:
         say("(Section 5.2: no results yet)"); return
-    say("=" * 90); say("TABLE 3  per-layer statistics on the trained compact CNN (mean over seeds): pre-activation mean / variance / skewness, mean activation, mean derivative")
+    say("=" * 90); say("TABLE 4  per-layer statistics on the trained compact CNN (mean over seeds): pre-activation mean / variance / skewness, mean activation, mean derivative")
     g = st.groupby(["dataset", "activation", "layer"]).agg(preact_mean=("preact_mean", "mean"), preact_var=("preact_var", "mean"), preact_skew=("preact_skew", "mean"),
                                                             act_mean=("act_mean", "mean"), act_mean_sd=("act_mean", "std"), deriv_mean=("deriv_mean", "mean"), n=("seed", "count")).reset_index()
     g["label"] = g.activation.map(pretty_name)
@@ -70,7 +70,7 @@ def layer_stats():
         for r in g[g.dataset == ds].itertuples():
             say("    %-28s layer %d  n=%2d  preact mean %+.3f var %.3f skew %+.3f   act mean %.4f (sd %.4f)   deriv mean %.4f"
                 % (r.label, r.layer, r.n, r.preact_mean, r.preact_var, r.preact_skew, r.act_mean, r.act_mean_sd, r.deriv_mean))
-        # Theorem 3 / 7 contrast: spread of act_mean and deriv_mean across activations, per layer
+        # Theorem 5 / 8 contrast: spread of act_mean and deriv_mean across activations, per layer
         piv_a = g[g.dataset == ds].pivot(index="layer", columns="activation", values="act_mean")
         piv_d = g[g.dataset == ds].pivot(index="layer", columns="activation", values="deriv_mean")
         say("    spread across activations, max over layers: mean activation %.4f ; mean derivative %.4f"
@@ -81,7 +81,7 @@ def depth():
     df = load("results_depth", "raw_results.csv")
     if df is None:
         say("(Section 5.3: no results yet)"); return
-    say("=" * 90); say("TABLE 4  depth sweep: test accuracy (mean +/- sd) and squared-gradient-norm ratio first/last layer at initialisation (median measured, predicted)")
+    say("=" * 90); say("TABLE 5  depth sweep: test accuracy (mean +/- sd) and squared-gradient-norm ratio first/last layer at initialisation (median measured, predicted)")
     df = df.copy(); df["trained"] = (df.final_acc > 0.15).astype(int)          # a seed counts as trained if above 15% (chance is 10%)
     t = df.groupby(["depth", "activation", "init"]).agg(n=("seed", "count"), sigma_w2=("sigma_w2", "first"), acc_mean=("final_acc", "mean"), acc_sd=("final_acc", "std"),
                                                          ratio_meas=("grad_ratio_init", "median"), ratio_pred=("grad_ratio_pred", "first"),
@@ -92,7 +92,7 @@ def depth():
             % (r.depth, r.label, r.init, r.sigma_w2, r.n, r.acc_mean, r.acc_sd, r.n_trained, r.n, r.ratio_meas, r.ratio_pred))
     dg = load("results_depth_gauss", "raw_results.csv")
     if dg is not None:
-        say("=" * 90); say("TABLE 4b depth sweep with Gaussian inputs (no training): gradient-norm ratio at initialisation, median over seeds, next to the CIFAR-10 median and the prediction")
+        say("=" * 90); say("TABLE 5b depth sweep with Gaussian inputs (no training): gradient-norm ratio at initialisation, median over seeds, next to the CIFAR-10 median and the prediction")
         g = dg.groupby(["depth", "activation", "init"]).agg(n=("seed", "count"), sigma_w2=("sigma_w2", "first"), ratio_gauss=("grad_ratio_init", "median"),
                                                             ratio_pred=("grad_ratio_pred", "first")).reset_index()
         g = g.merge(t[["depth", "activation", "init", "ratio_meas"]].rename(columns={"ratio_meas": "ratio_cifar"}), on=["depth", "activation", "init"], how="left")
@@ -106,7 +106,7 @@ def cnn_plain():
     df = load("results_cnn_plain", "raw_results.csv")
     if df is None:
         say("(Section 5.5: no results yet)"); return
-    say("=" * 90); say("TABLE 6  plain CNN (no normalisation) on CIFAR-100: the predicted weight scale 1/g_alpha(1) against GELU's scale; test accuracy and gradient-norm ratio at initialisation")
+    say("=" * 90); say("TABLE 7  plain CNN (no normalisation) on CIFAR-100: the predicted weight scale 1/g_alpha(1) against GELU's scale; test accuracy and gradient-norm ratio at initialisation")
     df = df.copy(); df["cfg"] = df.activation + "/" + df.init
     t = df.groupby(["activation", "init"]).agg(n=("seed", "count"), sigma_w2=("sigma_w2", "first"), acc_mean=("final_acc", "mean"), acc_sd=("final_acc", "std"),
                                                  ratio_med=("grad_ratio_init", "median"), ratio_min=("grad_ratio_init", "min"), ratio_max=("grad_ratio_init", "max")).reset_index()
@@ -142,7 +142,7 @@ def cnn():
     df = load("results_cnn", "raw_results.csv")
     if df is None:
         say("(Section 5.4: no results yet)"); return
-    say("=" * 90); say("TABLE 5  compact CNN: test accuracy (%), paired t-test against GELU matched by seed, Holm within the table")
+    say("=" * 90); say("TABLE 6  compact CNN: test accuracy (%), paired t-test against GELU matched by seed, Holm within the table")
     rows = []
     for ds in df.dataset.unique():
         d = df[df.dataset == ds]; P = d.pivot(index="seed", columns="activation", values="final_acc") * 100

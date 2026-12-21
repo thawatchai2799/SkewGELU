@@ -7,7 +7,7 @@ SECTION 5.1  mean-field predictions on random networks (layer-1 gain, q = 1)
   alpha =  1.00 : measured crossing sigma_w^2 = 2.502  predicted 1/g_alpha(1) = 2.481  max rel. err. (layer 1) 0.032  mean rel. err. (layers 1-10) 0.044  mean activation 0.2824
   alpha =  2.00 : measured crossing sigma_w^2 = 2.459  predicted 1/g_alpha(1) = 2.464  max rel. err. (layer 1) 0.033  mean rel. err. (layers 1-10) 0.049  mean activation 0.2826
 ==========================================================================================
-TABLE 3  per-layer statistics on the trained compact CNN (mean over seeds): pre-activation mean / variance / skewness, mean activation, mean derivative
+TABLE 4  per-layer statistics on the trained compact CNN (mean over seeds): pre-activation mean / variance / skewness, mean activation, mean derivative
   cifar100
     GELU (alpha = 0)             layer 1  n=10  preact mean +0.333 var 0.980 skew +0.426   act mean 0.4394 (sd 0.0208)   deriv mean 0.6489
     GELU (alpha = 0)             layer 2  n=10  preact mean +0.033 var 0.873 skew -0.749   act mean 0.2365 (sd 0.0130)   deriv mean 0.5447
@@ -39,7 +39,7 @@ TABLE 3  per-layer statistics on the trained compact CNN (mean over seeds): pre-
     SkewGELU (learnable alpha, init 0) layer 7  n=10  preact mean -1.917 var 8.461 skew +0.326   act mean 0.4184 (sd 0.0127)   deriv mean 0.2152
     spread across activations, max over layers: mean activation 0.1680 ; mean derivative 0.1416
 ==========================================================================================
-TABLE 4  depth sweep: test accuracy (mean +/- sd) and squared-gradient-norm ratio first/last layer at initialisation (median measured, predicted)
+TABLE 5  depth sweep: test accuracy (mean +/- sd) and squared-gradient-norm ratio first/last layer at initialisation (median measured, predicted)
     L= 20  GELU (alpha = 0)         init balanced  sigma_w^2 2.110  n=10  acc 0.5194 +/- 0.0046  (trained 10/10)   grad ratio measured 2.13  predicted 1
     L= 20  GELU (alpha = 0)         init gelu      sigma_w^2 2.110  n=10  acc 0.5194 +/- 0.0046  (trained 10/10)   grad ratio measured 2.13  predicted 1
     L= 20  GELU (alpha = 0)         init own       sigma_w^2 2.194  n=10  acc 0.5159 +/- 0.0073  (trained 10/10)   grad ratio measured 5.94  predicted 5.67
@@ -89,7 +89,7 @@ TABLE 4  depth sweep: test accuracy (mean +/- sd) and squared-gradient-norm rati
     L=200  SkewGELU alpha = 1       init gelu      sigma_w^2 2.155  n=10  acc 0.1000 +/- 0.0000  (trained 0/10)   grad ratio measured 1.25e+07  predicted 7.83e-165
     L=200  SkewGELU alpha = 1       init own       sigma_w^2 2.481  n=10  acc 0.1000 +/- 0.0000  (trained 0/10)   grad ratio measured 7.91e+18  predicted 2.37e+12
 ==========================================================================================
-TABLE 4b depth sweep with Gaussian inputs (no training): gradient-norm ratio at initialisation, median over seeds, next to the CIFAR-10 median and the prediction
+TABLE 5b depth sweep with Gaussian inputs (no training): gradient-norm ratio at initialisation, median over seeds, next to the CIFAR-10 median and the prediction
     L= 20  GELU (alpha = 0)         init balanced  sigma_w^2 2.110  n=5  ratio Gaussian inputs 1.61   CIFAR-10 2.13   predicted 1
     L= 20  GELU (alpha = 0)         init gelu      sigma_w^2 2.110  n=5  ratio Gaussian inputs 1.61   CIFAR-10 2.13   predicted 1
     L= 20  GELU (alpha = 0)         init own       sigma_w^2 2.194  n=5  ratio Gaussian inputs 5.92   CIFAR-10 5.94   predicted 5.67
@@ -127,7 +127,7 @@ TABLE 4b depth sweep with Gaussian inputs (no training): gradient-norm ratio at 
     L=200  SkewGELU alpha = 1       init gelu      sigma_w^2 2.155  n=5  ratio Gaussian inputs 0   CIFAR-10 1.25e+07   predicted 7.83e-165
     L=200  SkewGELU alpha = 1       init own       sigma_w^2 2.481  n=5  ratio Gaussian inputs 1.59e+19   CIFAR-10 7.91e+18   predicted 2.37e+12
 ==========================================================================================
-TABLE 5  compact CNN: test accuracy (%), paired t-test against GELU matched by seed, Holm within the table
+TABLE 6  compact CNN: test accuracy (%), paired t-test against GELU matched by seed, Holm within the table
     cifar100   GELU (alpha = 0)               n=10   64.37 +/- 0.38  delta +0.00 pp  95% CI -               p -       Holm -       
     cifar100   SkewGELU alpha = -1            n=10   63.86 +/- 0.40  delta -0.50 pp  95% CI [-0.87, -0.14]  p 0.013   Holm 0.025   *
     cifar100   SkewGELU alpha = 1             n=10   63.37 +/- 0.34  delta -1.00 pp  95% CI [-1.31, -0.69]  p <0.001  Holm <0.001  *
@@ -138,7 +138,7 @@ TABLE 5  compact CNN: test accuracy (%), paired t-test against GELU matched by s
     cifar100 -1.445 -0.11  0.529  0.571  0.661  1.194 -2.955
   figure written: figures/fig5_alpha_trajectory_cifar100.png
 ==========================================================================================
-TABLE 6  plain CNN (no normalisation) on CIFAR-100: the predicted weight scale 1/g_alpha(1) against GELU's scale; test accuracy and gradient-norm ratio at initialisation
+TABLE 7  plain CNN (no normalisation) on CIFAR-100: the predicted weight scale 1/g_alpha(1) against GELU's scale; test accuracy and gradient-norm ratio at initialisation
     GELU (alpha = 0)         init gelu  sigma_w^2 2.194  n=5  acc 0.5657 +/- 0.0025   grad ratio median 2.55 (range 2.07-3.01)
     SkewGELU alpha = -1      init gelu  sigma_w^2 2.194  n=5  acc 0.5754 +/- 0.0043   grad ratio median 4.05 (range 3.67-4.82)
     SkewGELU alpha = -1      init own   sigma_w^2 1.809  n=5  acc 0.5973 +/- 0.0032   grad ratio median 1.43 (range 1.26-1.66)

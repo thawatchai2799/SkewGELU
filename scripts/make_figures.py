@@ -32,7 +32,7 @@ for a_ in ax: a_.set_xlabel("x"); a_.axhline(0,color=GREY,lw=0.4); a_.axvline(0,
 ax[0].legend(fontsize=7,frameon=False); ax[1].legend(fontsize=7,frameon=False); fig.tight_layout(w_pad=1.2); save(fig,"fig2_odd_even")
 al=np.linspace(-4,4,161); fp0=0.5-np.arctan(al)/np.pi; d=[]; xs=[]
 for a in al:
-    xstar=optimize.brentq(lambda x: fp(x,a), -8.0, -1e-9, xtol=1e-12); d.append(-f(xstar,a)); xs.append(xstar)   # unique root of f' on x < 0 (Theorem 6)
+    xstar=optimize.brentq(lambda x: fp(x,a), -8.0, -1e-9, xtol=1e-12); d.append(-f(xstar,a)); xs.append(xstar)   # unique root of f' on x < 0 (Theorem 7)
 def E(g,a): return integrate.quad(lambda z: g(z,a)*phi(z),-12,12,limit=200)[0]
 al2=np.linspace(-4,4,33); g1=[E(lambda z,a: fp(z,a)**2,a) for a in al2]; v1=[E(lambda z,a: f(z,a)**2,a) for a in al2]
 fig,ax=plt.subplots(1,2,figsize=(7.2,2.5))

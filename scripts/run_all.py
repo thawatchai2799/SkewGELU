@@ -3,7 +3,7 @@ run_all.py -- the whole SkewGELU experimental programme in one resumable command
 
   Stages, in order:
       1. verify_skewgelu.py      check of every formula and constant of the manuscript            (a minute)
-      2. skewgelu_meanfield.py   Section 5.1, random deep networks against Theorem 7              (minutes on a GPU)
+      2. skewgelu_meanfield.py   Section 5.1, random deep networks against Theorem 8              (minutes on a GPU)
       3. skewgelu_depth.py       Section 5.3, depth sweep with the mismatched / balanced scales   (hours)
       4. skewgelu_cnn.py         Sections 5.2 and 5.4, compact CNN on CIFAR-100, 10 seeds        (about 10-15 h)
   Every stage is resumable; re-running the command skips finished runs. Results go to ../results/results_<stage>/.

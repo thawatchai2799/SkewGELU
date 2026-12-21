@@ -7,7 +7,7 @@ skewgelu_cnn.py -- Sections 5.2 and 5.4: the compact CNN on CIFAR-100 with GELU,
   activation (balanced blocks); every run is checkpointed per epoch and per job; re-running the same command resumes.
 
   For every finished run the script records, on the test set and per activation layer (Section 5.2): mean,
-  variance and skewness of the pre-activations, the mean activation and the mean derivative (Theorems 3 and 7);
+  variance and skewness of the pre-activations, the mean activation and the mean derivative (Theorems 5 and 8);
   and for the learnable unit the value of alpha per layer after every epoch.
 
   Outputs in --outdir (default ./results_cnn): checkpoint.jsonl, raw_results.csv, history_long.csv,

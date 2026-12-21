@@ -1,11 +1,11 @@
 """
-skewgelu_meanfield.py -- Section 5.1: mean-field predictions (Theorem 7) against random deep networks
+skewgelu_meanfield.py -- Section 5.1: mean-field predictions (Theorem 8) against random deep networks
 
   Fully connected networks of width n (default 2000) and depth L (default 50), weights N(0, sigma_w^2 / n),
   biases N(0, sigma_b^2), input of variance 1. For every alpha and every sigma_w on a grid we measure, layer by
   layer, (i) the pre-activation variance q_l, (ii) the gain of a random perturbation pushed through the
   linearised layer, ||delta h_{l+1}||^2 / ||delta h_l||^2, (iii) the mean activation; and compare (ii) with the
-  prediction sigma_w^2 g_alpha(q_l) of Theorem 7, where g_alpha(q) = E[f'(sqrt(q) z)^2] is computed by
+  prediction sigma_w^2 g_alpha(q_l) of Theorem 8, where g_alpha(q) = E[f'(sqrt(q) z)^2] is computed by
   Gauss-Hermite quadrature from the closed forms (skewgelu.gauss_averages), and (i) with the variance map
   q_{l+1} = sigma_w^2 q_l v_alpha(q_l) + sigma_b^2.
 

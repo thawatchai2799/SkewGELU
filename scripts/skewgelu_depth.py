@@ -5,9 +5,9 @@ skewgelu_depth.py -- Section 5.3: depth sweep with the predicted (gradient-prese
   L in {20, 50, 100, 200} on CIFAR-10 with flattened, standardised inputs; weights N(0, sigma_w^2 / fan_in),
   biases 0; SGD with momentum 0.9, learning rate 1e-2, batch 128, a few epochs. For each alpha and depth the
   weight scale is either "balanced" -- the sigma_w^2 at which the mean-field prediction (variance map of
-  Theorem 7 iterated over the L layers, times the gains) gives a squared-gradient-norm ratio of exactly 1 between
+  Theorem 8 iterated over the L layers, times the gains) gives a squared-gradient-norm ratio of exactly 1 between
   the first and the last layer -- or "gelu", the balanced scale of GELU applied to the skewed unit (the mismatch a
-  practitioner makes by keeping GELU's initialisation). Note that the single-layer scale 1/g_alpha(1) of Table 2
+  practitioner makes by keeping GELU's initialisation). Note that the single-layer scale 1/g_alpha(1) of Table 3
   does not balance a deep network, because the pre-activation variance drifts with depth; "--inits own" tests it.
   Recorded per run: the ratio of the squared gradient norms with respect to the first and the last hidden
   pre-activation at initialisation (one batch), its mean-field prediction (product over layers of
@@ -157,7 +157,7 @@ def main():
         return bal_cache[key]
     def scale(act, init, L):
         alpha = parse_name(act)[1]
-        if init == "own": return 1.0 / g1(alpha)                 # gradient-preserving at q = 1 (Table 2)
+        if init == "own": return 1.0 / g1(alpha)                 # gradient-preserving at q = 1 (Table 3)
         if init == "balanced": return balanced(alpha, L)         # predicted ratio over the whole depth equal to 1
         if init == "gelu": return balanced(0.0, L)               # GELU's balanced scale applied to every activation
         return float(init)

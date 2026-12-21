@@ -135,7 +135,7 @@ def no_decay_param_ids(model):
 
 class ActivationStats:
     """Per activation layer, over the forward passes made inside the context: mean, variance and skewness of
-    the pre-activations z, mean of the activations f(z) and mean of f'(z) (autograd), for Theorems 3 and 7."""
+    the pre-activations z, mean of the activations f(z) and mean of f'(z) (autograd), for Theorems 5 and 8."""
 
     def __init__(self, model):
         self.model = model; self.mods = activation_modules(model); self.handles = []
@@ -197,7 +197,7 @@ def _selfcheck():
     # closed forms agree with the quadrature path
     for a in (1.0, -1.0, 0.0):
         assert (skew_normal_cdf(x, a) - skew_normal_cdf(x, torch.tensor(a, dtype=torch.float64))).abs().max() < 1e-9
-    # gradient in x (autograd) equals F + 2 x phi Phi(alpha x); gradient in alpha equals Proposition 8
+    # gradient in x (autograd) equals F + 2 x phi Phi(alpha x); gradient in alpha equals Proposition 9
     a = 0.7; xx = x.clone().requires_grad_(True); at = torch.tensor(a, dtype=torch.float64, requires_grad=True)
     y = xx * skew_normal_cdf(xx, at); gx, ga = torch.autograd.grad(y.sum(), (xx, at))
     xn = x.numpy(); fp_ref = stats.skewnorm.cdf(xn, a) + 2 * xn * stats.norm.pdf(xn) * stats.norm.cdf(a * xn)
@@ -207,7 +207,7 @@ def _selfcheck():
     # names
     assert parse_name("skewgelu_-1") == ("skewgelu", -1.0, False) and parse_name("skewgelu_learn") == ("skewgelu", 0.0, True)
     assert parse_name("skewgelu_learn_0.5") == ("skewgelu", 0.5, True) and parse_name("gelu") == ("skewgelu", 0.0, False)
-    # Gaussian averages against direct integration (Table 2 of the manuscript at q = 1)
+    # Gaussian averages against direct integration (Table 3 of the manuscript at q = 1)
     for a, (v_ref, g_ref) in {0.0: (0.42522, 0.45585), 1.0: (0.36000, 0.40311), -1.0: (0.50956, 0.55267)}.items():
         v, g = gauss_averages(a); assert abs(v - v_ref) < 2e-5 and abs(g - g_ref) < 2e-5, (a, v, g)
     # float32 forward/backward finite

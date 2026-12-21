@@ -36,7 +36,7 @@ class SkewGELUm1(nn.Module):         # alpha = -1
 `scripts/skewgelu.py` is the reference implementation used by every experiment: exact closed forms at
 alpha = 0, +1, -1, a 24-point Gauss-Legendre quadrature of Owen's T for any other alpha
 (differentiable in x and in alpha), a learnable alpha per layer, the per-layer statistics recorder
-of Section 5.2, and the Gaussian averages `gauss_averages(alpha, q)` of Theorem 7.
+of Section 5.2, and the Gaussian averages `gauss_averages(alpha, q)` of Theorem 8.
 
 Activation names accepted by every script: `gelu`, `relu`, `skewgelu_<alpha>` (e.g. `skewgelu_1`,
 `skewgelu_-1`, `skewgelu_0.5`), `skewgelu_learn` (learnable alpha initialised at 0), `skewgelu_learn_<alpha0>`.
@@ -90,6 +90,22 @@ the member alpha = -1/2 (10 seeds), and the plain CNN of Section 5.5 (5 configur
 30 epochs). Every stage is resumable
 (re-running the same command skips finished runs and continues an interrupted run from its last
 epoch); stages can be skipped (`--skip cnn`) or given extra arguments (`--cnn-args "--seeds 5"`).
+
+## Files and the manuscript
+
+| Manuscript | File |
+|---|---|
+| Figures 1-3 | `figures/fig1_units.*`, `fig2_odd_even.*`, `fig3_constants.*` (`scripts/make_figures.py`) |
+| Tables 2 and 3 | checked row by row by `scripts/verify_skewgelu.py` |
+| Figure 4 (Section 5.1) | `results/figures/fig4_meanfield.*`, `results/results_meanfield/` |
+| Table 4 (Section 5.2) | `results/tables/table3_layer_stats.csv` |
+| Table 5 (Section 5.3) | `results/tables/table4_depth.csv`; Gaussian-input runs: `table4_depth_gauss.csv` |
+| Table 6 and Figure 5 (Section 5.4) | `results/tables/table5_cnn.csv`, `table5_alpha_final.csv`, `results/figures/fig5_alpha_trajectory_cifar100.*` |
+| Table 7 (Section 5.5) | `results/tables/table6_cnn_plain.csv`, `table6_cnn_plain_tests.csv` |
+
+The CSV file names keep the numbering of an earlier draft; the headings of `results/stats_skewgelu_output.txt`
+follow the manuscript. The log `results/run_all_log.txt` is the log of the runs as they were made and prints the
+theorem and table numbers of that earlier draft.
 
 ## Related work
 
