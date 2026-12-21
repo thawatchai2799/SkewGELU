@@ -52,7 +52,7 @@ def main():
         S["depth"] = ["--depths", "3", "6", "--epochs", "1", "--seeds", "1", "--width", "64", "--fake-data", "256"]
         S["cnn"] = ["--preset", "quick", "--epochs", "1", "--seeds", "1", "--fake-data", "256"]
     else:
-        S["depth"] = ["--data-root", args.data_root]; S["cnn"] = ["--data-root", args.data_root]
+        S["depth"] = ["--data-root", args.data_root, "--inits", "balanced", "gelu", "own", "--seeds", "5"]; S["cnn"] = ["--data-root", args.data_root]
     t0 = time.time()
     for st in stages:
         cmd = [py, os.path.join(HERE, SCRIPT[st])]
