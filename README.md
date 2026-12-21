@@ -47,16 +47,19 @@ Activation names accepted by every script: `gelu`, `relu`, `skewgelu_<alpha>` (e
 scripts/
   skewgelu.py               the activation, name parsing, learnable alpha, statistics (python skewgelu.py runs a self-check)
   verify_skewgelu.py        numerical / symbolic check of every formula and constant of the manuscript
-  skewgelu_meanfield.py     Section 5.1: random deep networks against the mean-field predictions (Theorem 7)
+  skewgelu_meanfield.py     Section 5.1: random deep networks against the mean-field predictions (Theorem 8)
   skewgelu_depth.py         Section 5.3: depth sweep, mismatched versus balanced initialisation
   skewgelu_cnn.py           Sections 5.2 and 5.4: compact CNN on CIFAR-100 with per-layer statistics and paired tests
-  run_all.py             the whole programme in one resumable command
+  skewgelu_cnn_plain.py     Section 5.5: the compact CNN without BatchNorm, trained from the predicted weight scale
+  run_all.py                the main programme in one resumable command
+  run_extra.py              the additional runs (Gaussian-input depth check, seeds 5-9 and alpha = -1/2 of the
+                            depth sweep, plain CNN) in one resumable command with progress and ETA
   stats_skewgelu.py         tables and figures of Section 5 from results/
-  make_figures.py        the data-free figures of the manuscript (Figures 1-3)
+  make_figures.py           the data-free figures of the manuscript (Figures 1-3)
 figures/                 Figures 1-3 (PNG 600 dpi and PDF)
 results/                 raw per-seed results of every run of the paper (results_cnn, results_depth,
-                         results_meanfield), the tables and figures of Section 5 (tables/, figures/),
-                         stats_skewgelu_output.txt and the run log
+                         results_depth_gauss, results_cnn_plain, results_meanfield), the tables and
+                         figures of Section 5 (tables/, figures/), stats_skewgelu_output.txt and the run logs
 requirements.txt
 ```
 
@@ -73,13 +76,18 @@ then numpy, pandas, scipy, sympy, matplotlib: `pip install -r requirements.txt`.
 cd scripts
 python skewgelu.py                   # self-check (seconds)
 python run_all.py --smoke         # 3-minute CPU check of every stage with fake data
-python run_all.py                 # the full programme (about one GPU-day, see below)
+python run_all.py                 # the main programme (about 16 GPU-hours, see below)
+python run_extra.py               # the additional runs (about 10 GPU-hours)
 python stats_skewgelu.py             # tables and figures from ../results
+python skewgelu_meanfield.py --replot --outdir ../results/results_meanfield   # redraw Figure 4 from the saved CSVs
 ```
 
 `run_all.py` runs, in order, `verify` (a minute), `meanfield` (minutes on a GPU), `depth` (a few
-hours: 3 activations x 4 depths x 2 initialisations x 3 seeds) and `cnn` (about 10-15 hours:
-4 activations x 10 seeds x 50 epochs on one RTX 4050 Laptop GPU). Every stage is resumable
+hours: 3 activations x 4 depths x 3 initialisations x 5 seeds) and `cnn` (about 10-15 hours:
+4 activations x 10 seeds x 50 epochs on one RTX 4050 Laptop GPU). `run_extra.py` adds, in order,
+the depth sweep at initialisation with Gaussian inputs (5 seeds), seeds 5-9 of the depth sweep and
+the member alpha = -1/2 (10 seeds), and the plain CNN of Section 5.5 (5 configurations x 5 seeds x
+30 epochs). Every stage is resumable
 (re-running the same command skips finished runs and continues an interrupted run from its last
 epoch); stages can be skipped (`--skip cnn`) or given extra arguments (`--cnn-args "--seeds 5"`).
 

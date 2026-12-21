@@ -53,6 +53,32 @@ def run(alpha, sigma_w, sigma_b, n, L, draws, device, gen):
     return rows
 
 
+MINUS = "\u2212"   # typographic minus sign in the figure labels (the source stays ASCII)
+
+
+def plot_figure(summ, df, alphas, outdir):
+    """Figure 4 of the manuscript from the summary and per-layer tables (also used by --replot)."""
+    import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
+    plt.rcParams.update({"font.family": "serif", "font.size": 9, "savefig.dpi": 600, "pdf.fonttype": 42, "axes.spines.top": False, "axes.spines.right": False})
+    cols = {-2: "#1D9E75", -1: "#2E7D32", 0: "#534AB7", 1: "#BA7517", 2: "#C0392B"}
+    fig, ax = plt.subplots(1, 2, figsize=(7.2, 2.6))
+    for alpha in alphas:
+        s = summ[summ.alpha == alpha].sort_values("sigma_w"); c = cols.get(int(alpha), "k")
+        ax[0].plot(s.sigma_w ** 2, s.gain_pred, color=c, lw=1.0)
+        ax[0].errorbar(s.sigma_w ** 2, s.gain_meas, yerr=s.gain_meas_sd, color=c, ls="none", marker="o", ms=2.5, capsize=1.5,
+                       label=r"$\alpha$ = %s" % ("%g" % alpha).replace("-", MINUS))
+        d = df[(df.alpha == alpha) & (df.layer <= 10)]
+        ax[1].scatter(d.gain_pred, d.gain_meas, s=2, color=c, alpha=0.4)
+    ax[0].axhline(1, color="#777777", lw=0.5, ls=":"); ax[0].set_xlabel(r"$\sigma_w^2$"); ax[0].set_ylabel("per-layer gain at q = 1")
+    ax[0].set_title("(a) layer-1 gain: lines predicted, points measured", fontsize=9); ax[0].legend(fontsize=6.5, frameon=False)
+    lim = [0, max(2.0, float(df[df.layer <= 10].gain_pred.max()))]; ax[1].plot(lim, lim, color="#777777", lw=0.6)
+    ax[1].set_xlabel(r"predicted gain $\sigma_w^2\, g_\alpha(q_l)$"); ax[1].set_ylabel("measured gain")
+    ax[1].set_title("(b) layers 1\u201310, all " + r"$\sigma_w$", fontsize=9)
+    fig.tight_layout(w_pad=1.2)
+    fig.savefig(os.path.join(outdir, "fig4_meanfield.png"), bbox_inches="tight"); fig.savefig(os.path.join(outdir, "fig4_meanfield.pdf"), bbox_inches="tight")
+    plt.close(fig)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--alphas", nargs="+", type=float, default=[-2, -1, 0, 1, 2])
@@ -63,7 +89,11 @@ def main():
     ap.add_argument("--draws", type=int, default=20)
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--outdir", default="./results_meanfield")
+    ap.add_argument("--replot", action="store_true", help="redraw Figure 4 from the saved CSV files in --outdir, no GPU needed")
     args = ap.parse_args()
+    if args.replot:
+        summ = pd.read_csv(os.path.join(args.outdir, "meanfield_summary.csv")); df = pd.read_csv(os.path.join(args.outdir, "meanfield_layers.csv"))
+        plot_figure(summ, df, sorted(summ.alpha.unique()), args.outdir); print("redrew Figure 4 in", args.outdir); return
     device = "cuda" if torch.cuda.is_available() else "cpu"
     os.makedirs(args.outdir, exist_ok=True)
     gen = torch.Generator(device=device); gen.manual_seed(args.seed)
@@ -93,23 +123,7 @@ def main():
         out.append(dict(alpha=alpha, crossing_sigma_w2_measured=cross, predicted_1_over_g=1 / g1, max_rel_err_layer1=np.max(np.abs(s.gain_meas / s.gain_pred - 1)),
                         mean_rel_err_10layers=s.rel_err_10.mean(), act_mean=s.act_mean.mean()))
     pd.DataFrame(out).to_csv(os.path.join(args.outdir, "meanfield_crossings.csv"), index=False)
-    # figure
-    import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
-    plt.rcParams.update({"font.family": "serif", "font.size": 9, "savefig.dpi": 600, "pdf.fonttype": 42, "axes.spines.top": False, "axes.spines.right": False})
-    cols = {-2: "#1D9E75", -1: "#2E7D32", 0: "#534AB7", 1: "#BA7517", 2: "#C0392B"}
-    fig, ax = plt.subplots(1, 2, figsize=(7.2, 2.6))
-    for alpha in args.alphas:
-        s = summ[summ.alpha == alpha].sort_values("sigma_w"); c = cols.get(int(alpha), "k")
-        ax[0].plot(s.sigma_w ** 2, s.gain_pred, color=c, lw=1.0)
-        ax[0].errorbar(s.sigma_w ** 2, s.gain_meas, yerr=s.gain_meas_sd, color=c, ls="none", marker="o", ms=2.5, capsize=1.5, label=r"$\alpha$ = %g" % alpha)
-        d = df[(df.alpha == alpha) & (df.layer <= 10)]
-        ax[1].scatter(d.gain_pred, d.gain_meas, s=2, color=c, alpha=0.4)
-    ax[0].axhline(1, color="#777777", lw=0.5, ls=":"); ax[0].set_xlabel(r"$\sigma_w^2$"); ax[0].set_ylabel("per-layer gain at q = 1")
-    ax[0].set_title("(a) layer-1 gain: lines predicted, points measured", fontsize=9); ax[0].legend(fontsize=6.5, frameon=False)
-    lim = [0, max(2.0, float(df[df.layer <= 10].gain_pred.max()))]; ax[1].plot(lim, lim, color="#777777", lw=0.6)
-    ax[1].set_xlabel(r"predicted gain $\sigma_w^2\, g_\alpha(q_l)$"); ax[1].set_ylabel("measured gain"); ax[1].set_title(r"(b) layers 1-10, all $\sigma_w$", fontsize=9)
-    fig.tight_layout(w_pad=1.2)
-    fig.savefig(os.path.join(args.outdir, "fig4_meanfield.png"), bbox_inches="tight"); fig.savefig(os.path.join(args.outdir, "fig4_meanfield.pdf"), bbox_inches="tight")
+    plot_figure(summ, df, args.alphas, args.outdir)
     print("\nwrote", args.outdir)
 
 

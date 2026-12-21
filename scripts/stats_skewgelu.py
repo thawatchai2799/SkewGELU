@@ -2,9 +2,11 @@
 stats_skewgelu.py -- tables and figures of the experimental section from the raw results
 
   usage:  python stats_skewgelu.py [results_root]      (default ../results, where run_all.py writes)
-  reads   results_meanfield/ (Section 5.1), results_cnn/ (5.2, 5.4), results_depth/ (5.3)
-  writes  stats_skewgelu_output.txt, tables/table3_layer_stats.csv, table4_depth.csv, table5_cnn.csv,
-          table5_alpha_final.csv, meanfield_crossings.csv (copied), figures/fig5_alpha_trajectory.png
+  reads   results_meanfield/ (Section 5.1), results_cnn/ (5.2, 5.4), results_depth/ (5.3),
+          results_depth_gauss/ (5.3, Gaussian inputs, run_extra.py), results_cnn_plain/ (5.5, run_extra.py)
+  writes  stats_skewgelu_output.txt, tables/table3_layer_stats.csv, table4_depth.csv, table4_depth_gauss.csv,
+          table5_cnn.csv, table5_alpha_final.csv, table6_cnn_plain.csv, table6_cnn_plain_tests.csv,
+          meanfield_crossings.csv (copied), figures/fig5_alpha_trajectory.png
   Paired t-tests against GELU matched by seed, Holm-Bonferroni within the table.
 """
 import os, sys, shutil
@@ -80,12 +82,60 @@ def depth():
     if df is None:
         say("(Section 5.3: no results yet)"); return
     say("=" * 90); say("TABLE 4  depth sweep: test accuracy (mean +/- sd) and squared-gradient-norm ratio first/last layer at initialisation (median measured, predicted)")
+    df = df.copy(); df["trained"] = (df.final_acc > 0.15).astype(int)          # a seed counts as trained if above 15% (chance is 10%)
     t = df.groupby(["depth", "activation", "init"]).agg(n=("seed", "count"), sigma_w2=("sigma_w2", "first"), acc_mean=("final_acc", "mean"), acc_sd=("final_acc", "std"),
-                                                         ratio_meas=("grad_ratio_init", "median"), ratio_pred=("grad_ratio_pred", "first")).reset_index()
+                                                         ratio_meas=("grad_ratio_init", "median"), ratio_pred=("grad_ratio_pred", "first"),
+                                                         n_trained=("trained", "sum")).reset_index()
     t["label"] = t.activation.map(pretty_name); t.to_csv(os.path.join(TAB, "table4_depth.csv"), index=False)
     for r in t.itertuples():
-        say("    L=%3d  %-24s init %-9s sigma_w^2 %.3f  n=%d  acc %.4f +/- %.4f   grad ratio measured %.3g  predicted %.3g"
-            % (r.depth, r.label, r.init, r.sigma_w2, r.n, r.acc_mean, r.acc_sd, r.ratio_meas, r.ratio_pred))
+        say("    L=%3d  %-24s init %-9s sigma_w^2 %.3f  n=%d  acc %.4f +/- %.4f  (trained %d/%d)   grad ratio measured %.3g  predicted %.3g"
+            % (r.depth, r.label, r.init, r.sigma_w2, r.n, r.acc_mean, r.acc_sd, r.n_trained, r.n, r.ratio_meas, r.ratio_pred))
+    dg = load("results_depth_gauss", "raw_results.csv")
+    if dg is not None:
+        say("=" * 90); say("TABLE 4b depth sweep with Gaussian inputs (no training): gradient-norm ratio at initialisation, median over seeds, next to the CIFAR-10 median and the prediction")
+        g = dg.groupby(["depth", "activation", "init"]).agg(n=("seed", "count"), sigma_w2=("sigma_w2", "first"), ratio_gauss=("grad_ratio_init", "median"),
+                                                            ratio_pred=("grad_ratio_pred", "first")).reset_index()
+        g = g.merge(t[["depth", "activation", "init", "ratio_meas"]].rename(columns={"ratio_meas": "ratio_cifar"}), on=["depth", "activation", "init"], how="left")
+        g["label"] = g.activation.map(pretty_name); g.to_csv(os.path.join(TAB, "table4_depth_gauss.csv"), index=False)
+        for r in g.itertuples():
+            say("    L=%3d  %-24s init %-9s sigma_w^2 %.3f  n=%d  ratio Gaussian inputs %.3g   CIFAR-10 %.3g   predicted %.3g"
+                % (r.depth, r.label, r.init, r.sigma_w2, r.n, r.ratio_gauss, r.ratio_cifar if not np.isnan(r.ratio_cifar) else float("nan"), r.ratio_pred))
+
+
+def cnn_plain():
+    df = load("results_cnn_plain", "raw_results.csv")
+    if df is None:
+        say("(Section 5.5: no results yet)"); return
+    say("=" * 90); say("TABLE 6  plain CNN (no normalisation) on CIFAR-100: the predicted weight scale 1/g_alpha(1) against GELU's scale; test accuracy and gradient-norm ratio at initialisation")
+    df = df.copy(); df["cfg"] = df.activation + "/" + df.init
+    t = df.groupby(["activation", "init"]).agg(n=("seed", "count"), sigma_w2=("sigma_w2", "first"), acc_mean=("final_acc", "mean"), acc_sd=("final_acc", "std"),
+                                                 ratio_med=("grad_ratio_init", "median"), ratio_min=("grad_ratio_init", "min"), ratio_max=("grad_ratio_init", "max")).reset_index()
+    t["label"] = t.activation.map(pretty_name); t.to_csv(os.path.join(TAB, "table6_cnn_plain.csv"), index=False)
+    for r in t.itertuples():
+        say("    %-24s init %-5s sigma_w^2 %.3f  n=%d  acc %.4f +/- %.4f   grad ratio median %.2f (range %.2f-%.2f)"
+            % (r.label, r.init, r.sigma_w2, r.n, r.acc_mean, r.acc_sd, r.ratio_med, r.ratio_min, r.ratio_max))
+    P = df.pivot_table(index="seed", columns="cfg", values="final_acc", aggfunc="first") * 100
+    comps = [("skewgelu_-1/own", "skewgelu_-1/gelu", "SkewGELU_-1: predicted scale vs GELU's scale"),
+             ("skewgelu_1/own", "skewgelu_1/gelu", "SkewGELU_1: predicted scale vs GELU's scale"),
+             ("skewgelu_-1/own", "gelu/gelu", "SkewGELU_-1 at its predicted scale vs GELU"),
+             ("skewgelu_1/own", "gelu/gelu", "SkewGELU_1 at its predicted scale vs GELU"),
+             ("skewgelu_-1/gelu", "gelu/gelu", "SkewGELU_-1 at GELU's scale vs GELU"),
+             ("skewgelu_1/gelu", "gelu/gelu", "SkewGELU_1 at GELU's scale vs GELU")]
+    rows = []
+    for a, b, lab in comps:
+        if a not in P or b not in P:
+            continue
+        d = (P[a] - P[b]).dropna(); n = len(d)
+        if n < 2:
+            continue
+        tt = stats.ttest_rel(P.loc[d.index, a], P.loc[d.index, b]); hw = stats.t.ppf(0.975, n - 1) * d.std(ddof=1) / np.sqrt(n)
+        rows.append(dict(comparison=lab, a=a, b=b, n=n, delta_pp=d.mean(), ci_low=d.mean() - hw, ci_high=d.mean() + hw, p=tt.pvalue))
+    if rows:
+        c = pd.DataFrame(rows); c["p_holm"] = holm(c.p); c["sig"] = np.where(c.p_holm < 0.05, "*", "")
+        c.to_csv(os.path.join(TAB, "table6_cnn_plain_tests.csv"), index=False)
+        say("  paired t-tests by seed, Holm over the %d comparisons:" % len(c))
+        for r in c.itertuples():
+            say("    %-48s delta %+.2f pp  95%% CI [%+.2f, %+.2f]  p %s  Holm %s %s" % (r.comparison, r.delta_pp, r.ci_low, r.ci_high, fmt_p(r.p), fmt_p(r.p_holm), r.sig))
 
 
 def cnn():
@@ -133,7 +183,7 @@ def cnn():
 
 def main():
     say("stats_skewgelu.py  results root: %s" % R)
-    meanfield(); layer_stats(); depth(); cnn()
+    meanfield(); layer_stats(); depth(); cnn(); cnn_plain()
     with open(os.path.join(R, "stats_skewgelu_output.txt"), "w") as f:
         f.write("\n".join(OUT) + "\n")
     print("\nreport written to %s" % os.path.join(R, "stats_skewgelu_output.txt"))

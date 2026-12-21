@@ -1,0 +1,1294 @@
+
+# 2026-12-20T17:10:19.280408
+# C:\Users\DrTha\AppData\Local\Programs\Python\Python312\python.exe -u C:\Users\DrTha\SkewGELU\scripts\skewgelu_depth.py --outdir C:\Users\DrTha\SkewGELU\results\results_depth_gauss --epochs 0 --seeds 5 --activations skewgelu_-1 gelu skewgelu_1 --inits balanced gelu own --fake-data 2048
+device = cuda | outdir = C:\Users\DrTha\SkewGELU\results\results_depth_gauss | started 2026-12-20 17:10:22
+180 runs (0 done)
+[17:10:28] DONE L=20 skewgelu_-1 init=balanced (sigma_w^2=1.808) seed0: acc=nan grad-ratio init 1.08 (pred 1) (5s)  1/180, left ~16m (est. Sun 17:26)
+    OVERALL   0.2% of all 505 runs done | time left ~11h 38m | est. finish Mon 2026-12-21 04:48
+[17:10:32] DONE L=20 skewgelu_-1 init=gelu (sigma_w^2=2.110) seed0: acc=nan grad-ratio init 11.5 (pred 11.2) (4s)  2/180, left ~13m (est. Sun 17:24)
+    OVERALL   0.4% of all 505 runs done | time left ~11h 36m | est. finish Mon 2026-12-21 04:47
+[17:10:32] DONE L=20 skewgelu_-1 init=own (sigma_w^2=1.809) seed0: acc=nan grad-ratio init 1.09 (pred 1.01) (0s)  3/180, left ~9m (est. Sun 17:19)
+    OVERALL   0.6% of all 505 runs done | time left ~11h 32m | est. finish Mon 2026-12-21 04:42
+[17:10:32] DONE L=20 gelu init=balanced (sigma_w^2=2.110) seed0: acc=nan grad-ratio init 1.19 (pred 1) (0s)  4/180, left ~7m (est. Sun 17:17)
+    OVERALL   0.8% of all 505 runs done | time left ~11h 29m | est. finish Mon 2026-12-21 04:40
+[17:10:32] DONE L=20 gelu init=gelu (sigma_w^2=2.110) seed0: acc=nan grad-ratio init 1.19 (pred 1) (0s)  5/180, left ~5m (est. Sun 17:16)
+    OVERALL   1.0% of all 505 runs done | time left ~11h 28m | est. finish Mon 2026-12-21 04:39
+[17:10:32] DONE L=20 gelu init=own (sigma_w^2=2.194) seed0: acc=nan grad-ratio init 5.2 (pred 5.67) (0s)  6/180, left ~4m (est. Sun 17:15)
+    OVERALL   1.2% of all 505 runs done | time left ~11h 27m | est. finish Mon 2026-12-21 04:38
+[17:10:36] DONE L=20 skewgelu_1 init=balanced (sigma_w^2=2.269) seed0: acc=nan grad-ratio init 9.04 (pred 1) (4s)  7/180, left ~5m (est. Sun 17:16)
+    OVERALL   1.4% of all 505 runs done | time left ~11h 28m | est. finish Mon 2026-12-21 04:39
+[17:10:37] DONE L=20 skewgelu_1 init=gelu (sigma_w^2=2.110) seed0: acc=nan grad-ratio init 6.46e-05 (pred 1.98e-09) (0s)  8/180, left ~5m (est. Sun 17:15)
+    OVERALL   1.6% of all 505 runs done | time left ~11h 28m | est. finish Mon 2026-12-21 04:38
+[17:10:37] DONE L=20 skewgelu_1 init=own (sigma_w^2=2.481) seed0: acc=nan grad-ratio init 73.8 (pred 77.2) (0s)  9/180, left ~4m (est. Sun 17:15)
+    OVERALL   1.8% of all 505 runs done | time left ~11h 27m | est. finish Mon 2026-12-21 04:38
+[17:10:47] DONE L=50 skewgelu_-1 init=balanced (sigma_w^2=1.799) seed0: acc=nan grad-ratio init 0.975 (pred 1) (10s)  10/180, left ~7m (est. Sun 17:17)
+    OVERALL   2.0% of all 505 runs done | time left ~11h 29m | est. finish Mon 2026-12-21 04:40
+[17:10:58] DONE L=50 skewgelu_-1 init=gelu (sigma_w^2=2.150) seed0: acc=nan grad-ratio init 423 (pred 336) (10s)  11/180, left ~9m (est. Sun 17:20)
+    OVERALL   2.2% of all 505 runs done | time left ~11h 31m | est. finish Mon 2026-12-21 04:42
+[17:10:59] DONE L=50 skewgelu_-1 init=own (sigma_w^2=1.809) seed0: acc=nan grad-ratio init 1.29 (pred 1.29) (0s)  12/180, left ~8m (est. Sun 17:19)
+    OVERALL   2.4% of all 505 runs done | time left ~11h 31m | est. finish Mon 2026-12-21 04:42
+[17:10:59] DONE L=50 gelu init=balanced (sigma_w^2=2.150) seed0: acc=nan grad-ratio init 33 (pred 1) (0s)  13/180, left ~7m (est. Sun 17:18)
+    OVERALL   2.6% of all 505 runs done | time left ~11h 30m | est. finish Mon 2026-12-21 04:41
+[17:10:59] DONE L=50 gelu init=gelu (sigma_w^2=2.150) seed0: acc=nan grad-ratio init 33 (pred 1) (0s)  14/180, left ~7m (est. Sun 17:18)
+    OVERALL   2.8% of all 505 runs done | time left ~11h 29m | est. finish Mon 2026-12-21 04:40
+[17:10:59] DONE L=50 gelu init=own (sigma_w^2=2.194) seed0: acc=nan grad-ratio init 181 (pred 166) (0s)  15/180, left ~6m (est. Sun 17:17)
+    OVERALL   3.0% of all 505 runs done | time left ~11h 29m | est. finish Mon 2026-12-21 04:40
+[17:11:10] DONE L=50 skewgelu_1 init=balanced (sigma_w^2=2.292) seed0: acc=nan grad-ratio init 2.17e+03 (pred 1) (10s)  16/180, left ~8m (est. Sun 17:19)
+    OVERALL   3.2% of all 505 runs done | time left ~11h 30m | est. finish Mon 2026-12-21 04:41
+[17:11:10] DONE L=50 skewgelu_1 init=gelu (sigma_w^2=2.150) seed0: acc=nan grad-ratio init 2.23e-26 (pred 1.98e-34) (0s)  17/180, left ~7m (est. Sun 17:18)
+    OVERALL   3.4% of all 505 runs done | time left ~11h 30m | est. finish Mon 2026-12-21 04:41
+[17:11:11] DONE L=50 skewgelu_1 init=own (sigma_w^2=2.481) seed0: acc=nan grad-ratio init 5.89e+04 (pred 9.64e+04) (0s)  18/180, left ~7m (est. Sun 17:18)
+    OVERALL   3.6% of all 505 runs done | time left ~11h 29m | est. finish Mon 2026-12-21 04:40
+[17:11:31] DONE L=100 skewgelu_-1 init=balanced (sigma_w^2=1.794) seed0: acc=nan grad-ratio init 0.781 (pred 1) (20s)  19/180, left ~9m (est. Sun 17:21)
+    OVERALL   3.8% of all 505 runs done | time left ~11h 32m | est. finish Mon 2026-12-21 04:43
+[17:11:52] DONE L=100 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed0: acc=nan grad-ratio init 5.7e+04 (pred 2.07e+04) (20s)  20/180, left ~11m (est. Sun 17:23)
+    OVERALL   4.0% of all 505 runs done | time left ~11h 34m | est. finish Mon 2026-12-21 04:46
+[17:11:53] DONE L=100 skewgelu_-1 init=own (sigma_w^2=1.809) seed0: acc=nan grad-ratio init 1.58 (pred 2.19) (0s)  21/180, left ~11m (est. Sun 17:23)
+    OVERALL   4.2% of all 505 runs done | time left ~11h 33m | est. finish Mon 2026-12-21 04:45
+[17:11:53] DONE L=100 gelu init=balanced (sigma_w^2=2.155) seed0: acc=nan grad-ratio init 3.19e+03 (pred 1) (0s)  22/180, left ~10m (est. Sun 17:22)
+    OVERALL   4.4% of all 505 runs done | time left ~11h 33m | est. finish Mon 2026-12-21 04:45
+[17:11:54] DONE L=100 gelu init=gelu (sigma_w^2=2.155) seed0: acc=nan grad-ratio init 3.19e+03 (pred 1) (0s)  23/180, left ~10m (est. Sun 17:22)
+    OVERALL   4.6% of all 505 runs done | time left ~11h 32m | est. finish Mon 2026-12-21 04:44
+[17:11:54] DONE L=100 gelu init=own (sigma_w^2=2.194) seed0: acc=nan grad-ratio init 2.97e+04 (pred 4.42e+04) (0s)  24/180, left ~9m (est. Sun 17:21)
+    OVERALL   4.8% of all 505 runs done | time left ~11h 32m | est. finish Mon 2026-12-21 04:44
+[17:12:15] DONE L=100 skewgelu_1 init=balanced (sigma_w^2=2.292) seed0: acc=nan grad-ratio init 2.17e+06 (pred 1) (20s)  25/180, left ~11m (est. Sun 17:23)
+    OVERALL   5.0% of all 505 runs done | time left ~11h 33m | est. finish Mon 2026-12-21 04:46
+[17:12:16] DONE L=100 skewgelu_1 init=gelu (sigma_w^2=2.155) seed0: acc=nan grad-ratio init 0 (pred 8.99e-78) (0s)  26/180, left ~11m (est. Sun 17:23)
+    OVERALL   5.1% of all 505 runs done | time left ~11h 33m | est. finish Mon 2026-12-21 04:45
+[17:12:16] DONE L=100 skewgelu_1 init=own (sigma_w^2=2.481) seed0: acc=nan grad-ratio init 3.63e+09 (pred 4.59e+09) (0s)  27/180, left ~10m (est. Sun 17:23)
+    OVERALL   5.3% of all 505 runs done | time left ~11h 33m | est. finish Mon 2026-12-21 04:45
+[17:12:57] DONE L=200 skewgelu_-1 init=balanced (sigma_w^2=1.789) seed0: acc=nan grad-ratio init 0.571 (pred 1) (40s)  28/180, left ~13m (est. Sun 17:26)
+    OVERALL   5.5% of all 505 runs done | time left ~11h 36m | est. finish Mon 2026-12-21 04:49
+[17:13:37] DONE L=200 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed0: acc=nan grad-ratio init 1.28e+08 (pred 3.63e+07) (40s)  29/180, left ~16m (est. Sun 17:30)
+    OVERALL   5.7% of all 505 runs done | time left ~11h 39m | est. finish Mon 2026-12-21 04:52
+[17:13:38] DONE L=200 skewgelu_-1 init=own (sigma_w^2=1.809) seed0: acc=nan grad-ratio init 4.31 (pred 7.39) (1s)  30/180, left ~16m (est. Sun 17:29)
+    OVERALL   5.9% of all 505 runs done | time left ~11h 38m | est. finish Mon 2026-12-21 04:52
+[17:13:40] DONE L=200 gelu init=balanced (sigma_w^2=2.155) seed0: acc=nan grad-ratio init 5.08e+07 (pred 1) (1s)  31/180, left ~15m (est. Sun 17:29)
+    OVERALL   6.1% of all 505 runs done | time left ~11h 38m | est. finish Mon 2026-12-21 04:51
+[17:13:41] DONE L=200 gelu init=gelu (sigma_w^2=2.155) seed0: acc=nan grad-ratio init 5.08e+07 (pred 1) (1s)  32/180, left ~15m (est. Sun 17:28)
+    OVERALL   6.3% of all 505 runs done | time left ~11h 37m | est. finish Mon 2026-12-21 04:51
+[17:13:42] DONE L=200 gelu init=own (sigma_w^2=2.194) seed0: acc=nan grad-ratio init 2.07e+09 (pred 4.57e+08) (1s)  33/180, left ~14m (est. Sun 17:28)
+    OVERALL   6.5% of all 505 runs done | time left ~11h 37m | est. finish Mon 2026-12-21 04:50
+[17:14:23] DONE L=200 skewgelu_1 init=balanced (sigma_w^2=2.292) seed0: acc=nan grad-ratio init 6.04e+12 (pred 1.01) (40s)  34/180, left ~17m (est. Sun 17:31)
+    OVERALL   6.7% of all 505 runs done | time left ~11h 39m | est. finish Mon 2026-12-21 04:53
+[17:14:24] DONE L=200 skewgelu_1 init=gelu (sigma_w^2=2.155) seed0: acc=nan grad-ratio init 0 (pred 7.83e-165) (1s)  35/180, left ~16m (est. Sun 17:31)
+    OVERALL   6.9% of all 505 runs done | time left ~11h 39m | est. finish Mon 2026-12-21 04:53
+[17:14:25] DONE L=200 skewgelu_1 init=own (sigma_w^2=2.481) seed0: acc=nan grad-ratio init 2.04e+19 (pred 2.37e+12) (1s)  36/180, left ~16m (est. Sun 17:30)
+    OVERALL   7.1% of all 505 runs done | time left ~11h 38m | est. finish Mon 2026-12-21 04:53
+[17:14:25] DONE L=20 skewgelu_-1 init=balanced (sigma_w^2=1.808) seed1: acc=nan grad-ratio init 1.02 (pred 1) (0s)  37/180, left ~15m (est. Sun 17:30)
+    OVERALL   7.3% of all 505 runs done | time left ~11h 38m | est. finish Mon 2026-12-21 04:52
+[17:14:25] DONE L=20 skewgelu_-1 init=gelu (sigma_w^2=2.110) seed1: acc=nan grad-ratio init 12.4 (pred 11.2) (0s)  38/180, left ~15m (est. Sun 17:29)
+    OVERALL   7.5% of all 505 runs done | time left ~11h 37m | est. finish Mon 2026-12-21 04:52
+[17:14:25] DONE L=20 skewgelu_-1 init=own (sigma_w^2=1.809) seed1: acc=nan grad-ratio init 1.03 (pred 1.01) (0s)  39/180, left ~14m (est. Sun 17:29)
+    OVERALL   7.7% of all 505 runs done | time left ~11h 37m | est. finish Mon 2026-12-21 04:51
+[17:14:26] DONE L=20 gelu init=balanced (sigma_w^2=2.110) seed1: acc=nan grad-ratio init 2.36 (pred 1) (0s)  40/180, left ~14m (est. Sun 17:28)
+    OVERALL   7.9% of all 505 runs done | time left ~11h 36m | est. finish Mon 2026-12-21 04:51
+[17:14:26] DONE L=20 gelu init=gelu (sigma_w^2=2.110) seed1: acc=nan grad-ratio init 2.36 (pred 1) (0s)  41/180, left ~13m (est. Sun 17:28)
+    OVERALL   8.1% of all 505 runs done | time left ~11h 36m | est. finish Mon 2026-12-21 04:50
+[17:14:26] DONE L=20 gelu init=own (sigma_w^2=2.194) seed1: acc=nan grad-ratio init 8.17 (pred 5.67) (0s)  42/180, left ~13m (est. Sun 17:27)
+    OVERALL   8.3% of all 505 runs done | time left ~11h 35m | est. finish Mon 2026-12-21 04:50
+[17:14:26] DONE L=20 skewgelu_1 init=balanced (sigma_w^2=2.269) seed1: acc=nan grad-ratio init 14.4 (pred 1) (0s)  43/180, left ~12m (est. Sun 17:27)
+    OVERALL   8.5% of all 505 runs done | time left ~11h 35m | est. finish Mon 2026-12-21 04:49
+[17:14:26] DONE L=20 skewgelu_1 init=gelu (sigma_w^2=2.110) seed1: acc=nan grad-ratio init 0.145 (pred 1.98e-09) (0s)  44/180, left ~12m (est. Sun 17:26)
+    OVERALL   8.7% of all 505 runs done | time left ~11h 35m | est. finish Mon 2026-12-21 04:49
+[17:14:26] DONE L=20 skewgelu_1 init=own (sigma_w^2=2.481) seed1: acc=nan grad-ratio init 101 (pred 77.2) (0s)  45/180, left ~12m (est. Sun 17:26)
+    OVERALL   8.9% of all 505 runs done | time left ~11h 34m | est. finish Mon 2026-12-21 04:49
+[17:14:26] DONE L=50 skewgelu_-1 init=balanced (sigma_w^2=1.799) seed1: acc=nan grad-ratio init 0.997 (pred 1) (0s)  46/180, left ~11m (est. Sun 17:26)
+    OVERALL   9.1% of all 505 runs done | time left ~11h 34m | est. finish Mon 2026-12-21 04:48
+[17:14:27] DONE L=50 skewgelu_-1 init=gelu (sigma_w^2=2.150) seed1: acc=nan grad-ratio init 328 (pred 336) (0s)  47/180, left ~11m (est. Sun 17:25)
+    OVERALL   9.3% of all 505 runs done | time left ~11h 34m | est. finish Mon 2026-12-21 04:48
+[17:14:27] DONE L=50 skewgelu_-1 init=own (sigma_w^2=1.809) seed1: acc=nan grad-ratio init 1.32 (pred 1.29) (0s)  48/180, left ~11m (est. Sun 17:25)
+    OVERALL   9.5% of all 505 runs done | time left ~11h 33m | est. finish Mon 2026-12-21 04:48
+[17:14:27] DONE L=50 gelu init=balanced (sigma_w^2=2.150) seed1: acc=nan grad-ratio init 38.4 (pred 1) (0s)  49/180, left ~10m (est. Sun 17:25)
+    OVERALL   9.7% of all 505 runs done | time left ~11h 33m | est. finish Mon 2026-12-21 04:48
+[17:14:28] DONE L=50 gelu init=gelu (sigma_w^2=2.150) seed1: acc=nan grad-ratio init 38.4 (pred 1) (0s)  50/180, left ~10m (est. Sun 17:25)
+    OVERALL   9.9% of all 505 runs done | time left ~11h 33m | est. finish Mon 2026-12-21 04:47
+[17:14:28] DONE L=50 gelu init=own (sigma_w^2=2.194) seed1: acc=nan grad-ratio init 146 (pred 166) (0s)  51/180, left ~10m (est. Sun 17:24)
+    OVERALL  10.1% of all 505 runs done | time left ~11h 32m | est. finish Mon 2026-12-21 04:47
+[17:14:28] DONE L=50 skewgelu_1 init=balanced (sigma_w^2=2.292) seed1: acc=nan grad-ratio init 1.8e+03 (pred 1) (0s)  52/180, left ~10m (est. Sun 17:24)
+    OVERALL  10.3% of all 505 runs done | time left ~11h 32m | est. finish Mon 2026-12-21 04:47
+[17:14:29] DONE L=50 skewgelu_1 init=gelu (sigma_w^2=2.150) seed1: acc=nan grad-ratio init 4.28e-27 (pred 1.98e-34) (0s)  53/180, left ~9m (est. Sun 17:24)
+    OVERALL  10.5% of all 505 runs done | time left ~11h 32m | est. finish Mon 2026-12-21 04:46
+[17:14:29] DONE L=50 skewgelu_1 init=own (sigma_w^2=2.481) seed1: acc=nan grad-ratio init 5.57e+04 (pred 9.64e+04) (0s)  54/180, left ~9m (est. Sun 17:24)
+    OVERALL  10.7% of all 505 runs done | time left ~11h 32m | est. finish Mon 2026-12-21 04:46
+[17:14:30] DONE L=100 skewgelu_-1 init=balanced (sigma_w^2=1.794) seed1: acc=nan grad-ratio init 1.39 (pred 1) (0s)  55/180, left ~9m (est. Sun 17:23)
+    OVERALL  10.9% of all 505 runs done | time left ~11h 32m | est. finish Mon 2026-12-21 04:46
+[17:14:31] DONE L=100 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed1: acc=nan grad-ratio init 3.21e+04 (pred 2.07e+04) (0s)  56/180, left ~9m (est. Sun 17:23)
+    OVERALL  11.1% of all 505 runs done | time left ~11h 31m | est. finish Mon 2026-12-21 04:46
+[17:14:32] DONE L=100 skewgelu_-1 init=own (sigma_w^2=1.809) seed1: acc=nan grad-ratio init 3.21 (pred 2.19) (0s)  57/180, left ~8m (est. Sun 17:23)
+    OVERALL  11.3% of all 505 runs done | time left ~11h 31m | est. finish Mon 2026-12-21 04:46
+[17:14:32] DONE L=100 gelu init=balanced (sigma_w^2=2.155) seed1: acc=nan grad-ratio init 8.77e+03 (pred 1) (0s)  58/180, left ~8m (est. Sun 17:23)
+    OVERALL  11.5% of all 505 runs done | time left ~11h 31m | est. finish Mon 2026-12-21 04:45
+[17:14:33] DONE L=100 gelu init=gelu (sigma_w^2=2.155) seed1: acc=nan grad-ratio init 8.77e+03 (pred 1) (0s)  59/180, left ~8m (est. Sun 17:23)
+    OVERALL  11.7% of all 505 runs done | time left ~11h 31m | est. finish Mon 2026-12-21 04:45
+[17:14:33] DONE L=100 gelu init=own (sigma_w^2=2.194) seed1: acc=nan grad-ratio init 2.88e+04 (pred 4.42e+04) (0s)  60/180, left ~8m (est. Sun 17:22)
+    OVERALL  11.9% of all 505 runs done | time left ~11h 30m | est. finish Mon 2026-12-21 04:45
+[17:14:34] DONE L=100 skewgelu_1 init=balanced (sigma_w^2=2.292) seed1: acc=nan grad-ratio init 6.73e+06 (pred 1) (0s)  61/180, left ~8m (est. Sun 17:22)
+    OVERALL  12.1% of all 505 runs done | time left ~11h 30m | est. finish Mon 2026-12-21 04:45
+[17:14:35] DONE L=100 skewgelu_1 init=gelu (sigma_w^2=2.155) seed1: acc=nan grad-ratio init 0 (pred 8.99e-78) (0s)  62/180, left ~7m (est. Sun 17:22)
+    OVERALL  12.3% of all 505 runs done | time left ~11h 30m | est. finish Mon 2026-12-21 04:45
+[17:14:35] DONE L=100 skewgelu_1 init=own (sigma_w^2=2.481) seed1: acc=nan grad-ratio init 4.38e+09 (pred 4.59e+09) (0s)  63/180, left ~7m (est. Sun 17:22)
+    OVERALL  12.5% of all 505 runs done | time left ~11h 30m | est. finish Mon 2026-12-21 04:45
+[17:14:36] DONE L=200 skewgelu_-1 init=balanced (sigma_w^2=1.789) seed1: acc=nan grad-ratio init 0.688 (pred 1) (1s)  64/180, left ~7m (est. Sun 17:22)
+    OVERALL  12.7% of all 505 runs done | time left ~11h 30m | est. finish Mon 2026-12-21 04:44
+[17:14:38] DONE L=200 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed1: acc=nan grad-ratio init 2.12e+07 (pred 3.63e+07) (1s)  65/180, left ~7m (est. Sun 17:22)
+    OVERALL  12.9% of all 505 runs done | time left ~11h 30m | est. finish Mon 2026-12-21 04:44
+[17:14:39] DONE L=200 skewgelu_-1 init=own (sigma_w^2=1.809) seed1: acc=nan grad-ratio init 5.34 (pred 7.39) (1s)  66/180, left ~7m (est. Sun 17:22)
+    OVERALL  13.1% of all 505 runs done | time left ~11h 30m | est. finish Mon 2026-12-21 04:44
+[17:14:40] DONE L=200 gelu init=balanced (sigma_w^2=2.155) seed1: acc=nan grad-ratio init 2.73e+06 (pred 1) (1s)  67/180, left ~7m (est. Sun 17:21)
+    OVERALL  13.3% of all 505 runs done | time left ~11h 29m | est. finish Mon 2026-12-21 04:44
+[17:14:42] DONE L=200 gelu init=gelu (sigma_w^2=2.155) seed1: acc=nan grad-ratio init 2.73e+06 (pred 1) (1s)  68/180, left ~7m (est. Sun 17:21)
+    OVERALL  13.5% of all 505 runs done | time left ~11h 29m | est. finish Mon 2026-12-21 04:44
+[17:14:43] DONE L=200 gelu init=own (sigma_w^2=2.194) seed1: acc=nan grad-ratio init 9.26e+07 (pred 4.57e+08) (1s)  69/180, left ~6m (est. Sun 17:21)
+    OVERALL  13.7% of all 505 runs done | time left ~11h 29m | est. finish Mon 2026-12-21 04:44
+[17:14:44] DONE L=200 skewgelu_1 init=balanced (sigma_w^2=2.292) seed1: acc=nan grad-ratio init 3.52e+11 (pred 1.01) (1s)  70/180, left ~6m (est. Sun 17:21)
+    OVERALL  13.9% of all 505 runs done | time left ~11h 29m | est. finish Mon 2026-12-21 04:44
+[17:14:45] DONE L=200 skewgelu_1 init=gelu (sigma_w^2=2.155) seed1: acc=nan grad-ratio init 0 (pred 7.83e-165) (1s)  71/180, left ~6m (est. Sun 17:21)
+    OVERALL  14.1% of all 505 runs done | time left ~11h 29m | est. finish Mon 2026-12-21 04:44
+[17:14:46] DONE L=200 skewgelu_1 init=own (sigma_w^2=2.481) seed1: acc=nan grad-ratio init 1.49e+18 (pred 2.37e+12) (1s)  72/180, left ~6m (est. Sun 17:21)
+    OVERALL  14.3% of all 505 runs done | time left ~11h 29m | est. finish Mon 2026-12-21 04:44
+[17:14:46] DONE L=20 skewgelu_-1 init=balanced (sigma_w^2=1.808) seed2: acc=nan grad-ratio init 0.887 (pred 1) (0s)  73/180, left ~6m (est. Sun 17:21)
+    OVERALL  14.5% of all 505 runs done | time left ~11h 29m | est. finish Mon 2026-12-21 04:43
+[17:14:47] DONE L=20 skewgelu_-1 init=gelu (sigma_w^2=2.110) seed2: acc=nan grad-ratio init 9.74 (pred 11.2) (0s)  74/180, left ~6m (est. Sun 17:21)
+    OVERALL  14.7% of all 505 runs done | time left ~11h 29m | est. finish Mon 2026-12-21 04:43
+[17:14:47] DONE L=20 skewgelu_-1 init=own (sigma_w^2=1.809) seed2: acc=nan grad-ratio init 0.898 (pred 1.01) (0s)  75/180, left ~6m (est. Sun 17:20)
+    OVERALL  14.9% of all 505 runs done | time left ~11h 28m | est. finish Mon 2026-12-21 04:43
+[17:14:47] DONE L=20 gelu init=balanced (sigma_w^2=2.110) seed2: acc=nan grad-ratio init 0.657 (pred 1) (0s)  76/180, left ~6m (est. Sun 17:20)
+    OVERALL  15.0% of all 505 runs done | time left ~11h 28m | est. finish Mon 2026-12-21 04:43
+[17:14:47] DONE L=20 gelu init=gelu (sigma_w^2=2.110) seed2: acc=nan grad-ratio init 0.657 (pred 1) (0s)  77/180, left ~5m (est. Sun 17:20)
+    OVERALL  15.2% of all 505 runs done | time left ~11h 28m | est. finish Mon 2026-12-21 04:43
+[17:14:47] DONE L=20 gelu init=own (sigma_w^2=2.194) seed2: acc=nan grad-ratio init 3.96 (pred 5.67) (0s)  78/180, left ~5m (est. Sun 17:20)
+    OVERALL  15.4% of all 505 runs done | time left ~11h 28m | est. finish Mon 2026-12-21 04:43
+[17:14:47] DONE L=20 skewgelu_1 init=balanced (sigma_w^2=2.269) seed2: acc=nan grad-ratio init 7.09 (pred 1) (0s)  79/180, left ~5m (est. Sun 17:20)
+    OVERALL  15.6% of all 505 runs done | time left ~11h 28m | est. finish Mon 2026-12-21 04:43
+[17:14:47] DONE L=20 skewgelu_1 init=gelu (sigma_w^2=2.110) seed2: acc=nan grad-ratio init 8.61e-08 (pred 1.98e-09) (0s)  80/180, left ~5m (est. Sun 17:20)
+    OVERALL  15.8% of all 505 runs done | time left ~11h 28m | est. finish Mon 2026-12-21 04:43
+[17:14:47] DONE L=20 skewgelu_1 init=own (sigma_w^2=2.481) seed2: acc=nan grad-ratio init 62.1 (pred 77.2) (0s)  81/180, left ~5m (est. Sun 17:20)
+    OVERALL  16.0% of all 505 runs done | time left ~11h 28m | est. finish Mon 2026-12-21 04:42
+[17:14:48] DONE L=50 skewgelu_-1 init=balanced (sigma_w^2=1.799) seed2: acc=nan grad-ratio init 0.696 (pred 1) (0s)  82/180, left ~5m (est. Sun 17:20)
+    OVERALL  16.2% of all 505 runs done | time left ~11h 28m | est. finish Mon 2026-12-21 04:42
+[17:14:48] DONE L=50 skewgelu_-1 init=gelu (sigma_w^2=2.150) seed2: acc=nan grad-ratio init 387 (pred 336) (0s)  83/180, left ~5m (est. Sun 17:19)
+    OVERALL  16.4% of all 505 runs done | time left ~11h 27m | est. finish Mon 2026-12-21 04:42
+[17:14:48] DONE L=50 skewgelu_-1 init=own (sigma_w^2=1.809) seed2: acc=nan grad-ratio init 0.921 (pred 1.29) (0s)  84/180, left ~5m (est. Sun 17:19)
+    OVERALL  16.6% of all 505 runs done | time left ~11h 27m | est. finish Mon 2026-12-21 04:42
+[17:14:49] DONE L=50 gelu init=balanced (sigma_w^2=2.150) seed2: acc=nan grad-ratio init 7.25 (pred 1) (0s)  85/180, left ~4m (est. Sun 17:19)
+    OVERALL  16.8% of all 505 runs done | time left ~11h 27m | est. finish Mon 2026-12-21 04:42
+[17:14:49] DONE L=50 gelu init=gelu (sigma_w^2=2.150) seed2: acc=nan grad-ratio init 7.25 (pred 1) (0s)  86/180, left ~4m (est. Sun 17:19)
+    OVERALL  17.0% of all 505 runs done | time left ~11h 27m | est. finish Mon 2026-12-21 04:42
+[17:14:50] DONE L=50 gelu init=own (sigma_w^2=2.194) seed2: acc=nan grad-ratio init 119 (pred 166) (0s)  87/180, left ~4m (est. Sun 17:19)
+    OVERALL  17.2% of all 505 runs done | time left ~11h 27m | est. finish Mon 2026-12-21 04:42
+[17:14:50] DONE L=50 skewgelu_1 init=balanced (sigma_w^2=2.292) seed2: acc=nan grad-ratio init 1.96e+03 (pred 1) (0s)  88/180, left ~4m (est. Sun 17:19)
+    OVERALL  17.4% of all 505 runs done | time left ~11h 27m | est. finish Mon 2026-12-21 04:42
+[17:14:50] DONE L=50 skewgelu_1 init=gelu (sigma_w^2=2.150) seed2: acc=nan grad-ratio init 9.32e-28 (pred 1.98e-34) (0s)  89/180, left ~4m (est. Sun 17:19)
+    OVERALL  17.6% of all 505 runs done | time left ~11h 27m | est. finish Mon 2026-12-21 04:42
+[17:14:51] DONE L=50 skewgelu_1 init=own (sigma_w^2=2.481) seed2: acc=nan grad-ratio init 3.62e+04 (pred 9.64e+04) (0s)  90/180, left ~4m (est. Sun 17:19)
+    OVERALL  17.8% of all 505 runs done | time left ~11h 27m | est. finish Mon 2026-12-21 04:42
+[17:14:51] DONE L=100 skewgelu_-1 init=balanced (sigma_w^2=1.794) seed2: acc=nan grad-ratio init 1.36 (pred 1) (0s)  91/180, left ~4m (est. Sun 17:19)
+    OVERALL  18.0% of all 505 runs done | time left ~11h 27m | est. finish Mon 2026-12-21 04:42
+[17:14:52] DONE L=100 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed2: acc=nan grad-ratio init 3.22e+04 (pred 2.07e+04) (0s)  92/180, left ~4m (est. Sun 17:19)
+    OVERALL  18.2% of all 505 runs done | time left ~11h 27m | est. finish Mon 2026-12-21 04:42
+[17:14:53] DONE L=100 skewgelu_-1 init=own (sigma_w^2=1.809) seed2: acc=nan grad-ratio init 3.01 (pred 2.19) (0s)  93/180, left ~4m (est. Sun 17:19)
+    OVERALL  18.4% of all 505 runs done | time left ~11h 27m | est. finish Mon 2026-12-21 04:41
+[17:14:53] DONE L=100 gelu init=balanced (sigma_w^2=2.155) seed2: acc=nan grad-ratio init 1.77e+04 (pred 1) (0s)  94/180, left ~4m (est. Sun 17:19)
+    OVERALL  18.6% of all 505 runs done | time left ~11h 26m | est. finish Mon 2026-12-21 04:41
+[17:14:54] DONE L=100 gelu init=gelu (sigma_w^2=2.155) seed2: acc=nan grad-ratio init 1.77e+04 (pred 1) (0s)  95/180, left ~4m (est. Sun 17:18)
+    OVERALL  18.8% of all 505 runs done | time left ~11h 26m | est. finish Mon 2026-12-21 04:41
+[17:14:54] DONE L=100 gelu init=own (sigma_w^2=2.194) seed2: acc=nan grad-ratio init 4.65e+04 (pred 4.42e+04) (0s)  96/180, left ~3m (est. Sun 17:18)
+    OVERALL  19.0% of all 505 runs done | time left ~11h 26m | est. finish Mon 2026-12-21 04:41
+[17:14:55] DONE L=100 skewgelu_1 init=balanced (sigma_w^2=2.292) seed2: acc=nan grad-ratio init 5.02e+06 (pred 1) (0s)  97/180, left ~3m (est. Sun 17:18)
+    OVERALL  19.2% of all 505 runs done | time left ~11h 26m | est. finish Mon 2026-12-21 04:41
+[17:14:56] DONE L=100 skewgelu_1 init=gelu (sigma_w^2=2.155) seed2: acc=nan grad-ratio init 0 (pred 8.99e-78) (0s)  98/180, left ~3m (est. Sun 17:18)
+    OVERALL  19.4% of all 505 runs done | time left ~11h 26m | est. finish Mon 2026-12-21 04:41
+[17:14:57] DONE L=100 skewgelu_1 init=own (sigma_w^2=2.481) seed2: acc=nan grad-ratio init 5.23e+09 (pred 4.59e+09) (0s)  99/180, left ~3m (est. Sun 17:18)
+    OVERALL  19.6% of all 505 runs done | time left ~11h 26m | est. finish Mon 2026-12-21 04:41
+[17:14:58] DONE L=200 skewgelu_-1 init=balanced (sigma_w^2=1.789) seed2: acc=nan grad-ratio init 1.04 (pred 1) (1s)  100/180, left ~3m (est. Sun 17:18)
+    OVERALL  19.8% of all 505 runs done | time left ~11h 26m | est. finish Mon 2026-12-21 04:41
+[17:14:59] DONE L=200 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed2: acc=nan grad-ratio init 1.91e+07 (pred 3.63e+07) (1s)  101/180, left ~3m (est. Sun 17:18)
+    OVERALL  20.0% of all 505 runs done | time left ~11h 26m | est. finish Mon 2026-12-21 04:41
+[17:15:01] DONE L=200 skewgelu_-1 init=own (sigma_w^2=1.809) seed2: acc=nan grad-ratio init 5.86 (pred 7.39) (1s)  102/180, left ~3m (est. Sun 17:18)
+    OVERALL  20.2% of all 505 runs done | time left ~11h 26m | est. finish Mon 2026-12-21 04:41
+[17:15:02] DONE L=200 gelu init=balanced (sigma_w^2=2.155) seed2: acc=nan grad-ratio init 7.52e+06 (pred 1) (1s)  103/180, left ~3m (est. Sun 17:18)
+    OVERALL  20.4% of all 505 runs done | time left ~11h 26m | est. finish Mon 2026-12-21 04:41
+[17:15:03] DONE L=200 gelu init=gelu (sigma_w^2=2.155) seed2: acc=nan grad-ratio init 7.52e+06 (pred 1) (1s)  104/180, left ~3m (est. Sun 17:18)
+    OVERALL  20.6% of all 505 runs done | time left ~11h 26m | est. finish Mon 2026-12-21 04:41
+[17:15:04] DONE L=200 gelu init=own (sigma_w^2=2.194) seed2: acc=nan grad-ratio init 1.19e+08 (pred 4.57e+08) (1s)  105/180, left ~3m (est. Sun 17:18)
+    OVERALL  20.8% of all 505 runs done | time left ~11h 26m | est. finish Mon 2026-12-21 04:41
+[17:15:06] DONE L=200 skewgelu_1 init=balanced (sigma_w^2=2.292) seed2: acc=nan grad-ratio init 6.92e+11 (pred 1.01) (1s)  106/180, left ~3m (est. Sun 17:18)
+    OVERALL  21.0% of all 505 runs done | time left ~11h 26m | est. finish Mon 2026-12-21 04:41
+[17:15:07] DONE L=200 skewgelu_1 init=gelu (sigma_w^2=2.155) seed2: acc=nan grad-ratio init 4.48e+05 (pred 7.83e-165) (1s)  107/180, left ~3m (est. Sun 17:18)
+    OVERALL  21.2% of all 505 runs done | time left ~11h 26m | est. finish Mon 2026-12-21 04:41
+[17:15:08] DONE L=200 skewgelu_1 init=own (sigma_w^2=2.481) seed2: acc=nan grad-ratio init 2.64e+18 (pred 2.37e+12) (1s)  108/180, left ~3m (est. Sun 17:18)
+    OVERALL  21.4% of all 505 runs done | time left ~11h 26m | est. finish Mon 2026-12-21 04:41
+[17:15:08] DONE L=20 skewgelu_-1 init=balanced (sigma_w^2=1.808) seed3: acc=nan grad-ratio init 1.09 (pred 1) (0s)  109/180, left ~3m (est. Sun 17:18)
+    OVERALL  21.6% of all 505 runs done | time left ~11h 26m | est. finish Mon 2026-12-21 04:41
+[17:15:08] DONE L=20 skewgelu_-1 init=gelu (sigma_w^2=2.110) seed3: acc=nan grad-ratio init 11.2 (pred 11.2) (0s)  110/180, left ~3m (est. Sun 17:18)
+    OVERALL  21.8% of all 505 runs done | time left ~11h 25m | est. finish Mon 2026-12-21 04:41
+[17:15:08] DONE L=20 skewgelu_-1 init=own (sigma_w^2=1.809) seed3: acc=nan grad-ratio init 1.1 (pred 1.01) (0s)  111/180, left ~2m (est. Sun 17:18)
+    OVERALL  22.0% of all 505 runs done | time left ~11h 25m | est. finish Mon 2026-12-21 04:41
+[17:15:08] DONE L=20 gelu init=balanced (sigma_w^2=2.110) seed3: acc=nan grad-ratio init 3.51 (pred 1) (0s)  112/180, left ~2m (est. Sun 17:18)
+    OVERALL  22.2% of all 505 runs done | time left ~11h 25m | est. finish Mon 2026-12-21 04:40
+[17:15:08] DONE L=20 gelu init=gelu (sigma_w^2=2.110) seed3: acc=nan grad-ratio init 3.51 (pred 1) (0s)  113/180, left ~2m (est. Sun 17:17)
+    OVERALL  22.4% of all 505 runs done | time left ~11h 25m | est. finish Mon 2026-12-21 04:40
+[17:15:09] DONE L=20 gelu init=own (sigma_w^2=2.194) seed3: acc=nan grad-ratio init 8.94 (pred 5.67) (0s)  114/180, left ~2m (est. Sun 17:17)
+    OVERALL  22.6% of all 505 runs done | time left ~11h 25m | est. finish Mon 2026-12-21 04:40
+[17:15:09] DONE L=20 skewgelu_1 init=balanced (sigma_w^2=2.269) seed3: acc=nan grad-ratio init 17.3 (pred 1) (0s)  115/180, left ~2m (est. Sun 17:17)
+    OVERALL  22.8% of all 505 runs done | time left ~11h 25m | est. finish Mon 2026-12-21 04:40
+[17:15:09] DONE L=20 skewgelu_1 init=gelu (sigma_w^2=2.110) seed3: acc=nan grad-ratio init 1.18 (pred 1.98e-09) (0s)  116/180, left ~2m (est. Sun 17:17)
+    OVERALL  23.0% of all 505 runs done | time left ~11h 25m | est. finish Mon 2026-12-21 04:40
+[17:15:09] DONE L=20 skewgelu_1 init=own (sigma_w^2=2.481) seed3: acc=nan grad-ratio init 94.9 (pred 77.2) (0s)  117/180, left ~2m (est. Sun 17:17)
+    OVERALL  23.2% of all 505 runs done | time left ~11h 25m | est. finish Mon 2026-12-21 04:40
+[17:15:09] DONE L=50 skewgelu_-1 init=balanced (sigma_w^2=1.799) seed3: acc=nan grad-ratio init 0.826 (pred 1) (0s)  118/180, left ~2m (est. Sun 17:17)
+    OVERALL  23.4% of all 505 runs done | time left ~11h 25m | est. finish Mon 2026-12-21 04:40
+[17:15:10] DONE L=50 skewgelu_-1 init=gelu (sigma_w^2=2.150) seed3: acc=nan grad-ratio init 202 (pred 336) (0s)  119/180, left ~2m (est. Sun 17:17)
+    OVERALL  23.6% of all 505 runs done | time left ~11h 25m | est. finish Mon 2026-12-21 04:40
+[17:15:10] DONE L=50 skewgelu_-1 init=own (sigma_w^2=1.809) seed3: acc=nan grad-ratio init 1.04 (pred 1.29) (0s)  120/180, left ~2m (est. Sun 17:17)
+    OVERALL  23.8% of all 505 runs done | time left ~11h 25m | est. finish Mon 2026-12-21 04:40
+[17:15:10] DONE L=50 gelu init=balanced (sigma_w^2=2.150) seed3: acc=nan grad-ratio init 80.1 (pred 1) (0s)  121/180, left ~2m (est. Sun 17:17)
+    OVERALL  24.0% of all 505 runs done | time left ~11h 25m | est. finish Mon 2026-12-21 04:40
+[17:15:11] DONE L=50 gelu init=gelu (sigma_w^2=2.150) seed3: acc=nan grad-ratio init 80.1 (pred 1) (0s)  122/180, left ~2m (est. Sun 17:17)
+    OVERALL  24.2% of all 505 runs done | time left ~11h 25m | est. finish Mon 2026-12-21 04:40
+[17:15:11] DONE L=50 gelu init=own (sigma_w^2=2.194) seed3: acc=nan grad-ratio init 176 (pred 166) (0s)  123/180, left ~2m (est. Sun 17:17)
+    OVERALL  24.4% of all 505 runs done | time left ~11h 25m | est. finish Mon 2026-12-21 04:40
+[17:15:11] DONE L=50 skewgelu_1 init=balanced (sigma_w^2=2.292) seed3: acc=nan grad-ratio init 2.24e+03 (pred 1) (0s)  124/180, left ~2m (est. Sun 17:17)
+    OVERALL  24.6% of all 505 runs done | time left ~11h 25m | est. finish Mon 2026-12-21 04:40
+[17:15:12] DONE L=50 skewgelu_1 init=gelu (sigma_w^2=2.150) seed3: acc=nan grad-ratio init 51.3 (pred 1.98e-34) (0s)  125/180, left ~2m (est. Sun 17:17)
+    OVERALL  24.8% of all 505 runs done | time left ~11h 25m | est. finish Mon 2026-12-21 04:40
+[17:15:12] DONE L=50 skewgelu_1 init=own (sigma_w^2=2.481) seed3: acc=nan grad-ratio init 5.25e+04 (pred 9.64e+04) (0s)  126/180, left ~2m (est. Sun 17:17)
+    OVERALL  25.0% of all 505 runs done | time left ~11h 25m | est. finish Mon 2026-12-21 04:40
+[17:15:13] DONE L=100 skewgelu_-1 init=balanced (sigma_w^2=1.794) seed3: acc=nan grad-ratio init 0.807 (pred 1) (0s)  127/180, left ~2m (est. Sun 17:17)
+    OVERALL  25.1% of all 505 runs done | time left ~11h 25m | est. finish Mon 2026-12-21 04:40
+[17:15:14] DONE L=100 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed3: acc=nan grad-ratio init 3.2e+04 (pred 2.07e+04) (0s)  128/180, left ~1m (est. Sun 17:17)
+    OVERALL  25.3% of all 505 runs done | time left ~11h 25m | est. finish Mon 2026-12-21 04:40
+[17:15:14] DONE L=100 skewgelu_-1 init=own (sigma_w^2=1.809) seed3: acc=nan grad-ratio init 1.97 (pred 2.19) (0s)  129/180, left ~1m (est. Sun 17:17)
+    OVERALL  25.5% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:40
+[17:15:15] DONE L=100 gelu init=balanced (sigma_w^2=2.155) seed3: acc=nan grad-ratio init 7.53e+03 (pred 1) (0s)  130/180, left ~1m (est. Sun 17:17)
+    OVERALL  25.7% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:40
+[17:15:15] DONE L=100 gelu init=gelu (sigma_w^2=2.155) seed3: acc=nan grad-ratio init 7.53e+03 (pred 1) (0s)  131/180, left ~1m (est. Sun 17:17)
+    OVERALL  25.9% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:40
+[17:15:16] DONE L=100 gelu init=own (sigma_w^2=2.194) seed3: acc=nan grad-ratio init 2.76e+04 (pred 4.42e+04) (0s)  132/180, left ~1m (est. Sun 17:17)
+    OVERALL  26.1% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:40
+[17:15:17] DONE L=100 skewgelu_1 init=balanced (sigma_w^2=2.292) seed3: acc=nan grad-ratio init 2.08e+06 (pred 1) (0s)  133/180, left ~1m (est. Sun 17:17)
+    OVERALL  26.3% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:40
+[17:15:17] DONE L=100 skewgelu_1 init=gelu (sigma_w^2=2.155) seed3: acc=nan grad-ratio init 3.8e-38 (pred 8.99e-78) (0s)  134/180, left ~1m (est. Sun 17:16)
+    OVERALL  26.5% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:40
+[17:15:18] DONE L=100 skewgelu_1 init=own (sigma_w^2=2.481) seed3: acc=nan grad-ratio init 3.68e+09 (pred 4.59e+09) (0s)  135/180, left ~1m (est. Sun 17:16)
+    OVERALL  26.7% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:40
+[17:15:19] DONE L=200 skewgelu_-1 init=balanced (sigma_w^2=1.789) seed3: acc=nan grad-ratio init 1.1 (pred 1) (1s)  136/180, left ~1m (est. Sun 17:16)
+    OVERALL  26.9% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:39
+[17:15:21] DONE L=200 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed3: acc=nan grad-ratio init 9.16e+07 (pred 3.63e+07) (1s)  137/180, left ~1m (est. Sun 17:16)
+    OVERALL  27.1% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:39
+[17:15:22] DONE L=200 skewgelu_-1 init=own (sigma_w^2=1.809) seed3: acc=nan grad-ratio init 8.26 (pred 7.39) (1s)  138/180, left ~1m (est. Sun 17:16)
+    OVERALL  27.3% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:39
+[17:15:23] DONE L=200 gelu init=balanced (sigma_w^2=2.155) seed3: acc=nan grad-ratio init 1.97e+07 (pred 1) (1s)  139/180, left ~1m (est. Sun 17:16)
+    OVERALL  27.5% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:39
+[17:15:24] DONE L=200 gelu init=gelu (sigma_w^2=2.155) seed3: acc=nan grad-ratio init 1.97e+07 (pred 1) (1s)  140/180, left ~1m (est. Sun 17:16)
+    OVERALL  27.7% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:39
+[17:15:26] DONE L=200 gelu init=own (sigma_w^2=2.194) seed3: acc=nan grad-ratio init 4e+08 (pred 4.57e+08) (1s)  141/180, left ~1m (est. Sun 17:16)
+    OVERALL  27.9% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:39
+[17:15:27] DONE L=200 skewgelu_1 init=balanced (sigma_w^2=2.292) seed3: acc=nan grad-ratio init 4.33e+12 (pred 1.01) (1s)  142/180, left ~1m (est. Sun 17:16)
+    OVERALL  28.1% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:39
+[17:15:28] DONE L=200 skewgelu_1 init=gelu (sigma_w^2=2.155) seed3: acc=nan grad-ratio init 1.53e+06 (pred 7.83e-165) (1s)  143/180, left ~1m (est. Sun 17:16)
+    OVERALL  28.3% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:39
+[17:15:29] DONE L=200 skewgelu_1 init=own (sigma_w^2=2.481) seed3: acc=nan grad-ratio init 1.59e+19 (pred 2.37e+12) (0s)  144/180, left ~1m (est. Sun 17:16)
+    OVERALL  28.5% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:39
+[17:15:29] DONE L=20 skewgelu_-1 init=balanced (sigma_w^2=1.808) seed4: acc=nan grad-ratio init 1.08 (pred 1) (0s)  145/180, left ~1m (est. Sun 17:16)
+    OVERALL  28.7% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:39
+[17:15:29] DONE L=20 skewgelu_-1 init=gelu (sigma_w^2=2.110) seed4: acc=nan grad-ratio init 11.9 (pred 11.2) (0s)  146/180, left ~1m (est. Sun 17:16)
+    OVERALL  28.9% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:39
+[17:15:29] DONE L=20 skewgelu_-1 init=own (sigma_w^2=1.809) seed4: acc=nan grad-ratio init 1.09 (pred 1.01) (0s)  147/180, left ~1m (est. Sun 17:16)
+    OVERALL  29.1% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:39
+[17:15:29] DONE L=20 gelu init=balanced (sigma_w^2=2.110) seed4: acc=nan grad-ratio init 1.61 (pred 1) (0s)  148/180, left ~1m (est. Sun 17:16)
+    OVERALL  29.3% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:39
+[17:15:30] DONE L=20 gelu init=gelu (sigma_w^2=2.110) seed4: acc=nan grad-ratio init 1.61 (pred 1) (0s)  149/180, left ~1m (est. Sun 17:16)
+    OVERALL  29.5% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:39
+[17:15:30] DONE L=20 gelu init=own (sigma_w^2=2.194) seed4: acc=nan grad-ratio init 5.92 (pred 5.67) (0s)  150/180, left ~1m (est. Sun 17:16)
+    OVERALL  29.7% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:39
+[17:15:30] DONE L=20 skewgelu_1 init=balanced (sigma_w^2=2.269) seed4: acc=nan grad-ratio init 11.2 (pred 1) (0s)  151/180, left ~0m (est. Sun 17:16)
+    OVERALL  29.9% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:39
+[17:15:30] DONE L=20 skewgelu_1 init=gelu (sigma_w^2=2.110) seed4: acc=nan grad-ratio init 1.48e-06 (pred 1.98e-09) (0s)  152/180, left ~0m (est. Sun 17:16)
+    OVERALL  30.1% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:39
+[17:15:30] DONE L=20 skewgelu_1 init=own (sigma_w^2=2.481) seed4: acc=nan grad-ratio init 79.9 (pred 77.2) (0s)  153/180, left ~0m (est. Sun 17:16)
+    OVERALL  30.3% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:39
+[17:15:31] DONE L=50 skewgelu_-1 init=balanced (sigma_w^2=1.799) seed4: acc=nan grad-ratio init 0.837 (pred 1) (0s)  154/180, left ~0m (est. Sun 17:16)
+    OVERALL  30.5% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:39
+[17:15:31] DONE L=50 skewgelu_-1 init=gelu (sigma_w^2=2.150) seed4: acc=nan grad-ratio init 438 (pred 336) (0s)  155/180, left ~0m (est. Sun 17:16)
+    OVERALL  30.7% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:39
+[17:15:31] DONE L=50 skewgelu_-1 init=own (sigma_w^2=1.809) seed4: acc=nan grad-ratio init 1.09 (pred 1.29) (0s)  156/180, left ~0m (est. Sun 17:16)
+    OVERALL  30.9% of all 505 runs done | time left ~11h 23m | est. finish Mon 2026-12-21 04:39
+[17:15:32] DONE L=50 gelu init=balanced (sigma_w^2=2.150) seed4: acc=nan grad-ratio init 53.9 (pred 1) (0s)  157/180, left ~0m (est. Sun 17:16)
+    OVERALL  31.1% of all 505 runs done | time left ~11h 23m | est. finish Mon 2026-12-21 04:39
+[17:15:32] DONE L=50 gelu init=gelu (sigma_w^2=2.150) seed4: acc=nan grad-ratio init 53.9 (pred 1) (0s)  158/180, left ~0m (est. Sun 17:16)
+    OVERALL  31.3% of all 505 runs done | time left ~11h 23m | est. finish Mon 2026-12-21 04:39
+[17:15:32] DONE L=50 gelu init=own (sigma_w^2=2.194) seed4: acc=nan grad-ratio init 205 (pred 166) (0s)  159/180, left ~0m (est. Sun 17:16)
+    OVERALL  31.5% of all 505 runs done | time left ~11h 23m | est. finish Mon 2026-12-21 04:39
+[17:15:33] DONE L=50 skewgelu_1 init=balanced (sigma_w^2=2.292) seed4: acc=nan grad-ratio init 2.59e+03 (pred 1) (0s)  160/180, left ~0m (est. Sun 17:16)
+    OVERALL  31.7% of all 505 runs done | time left ~11h 23m | est. finish Mon 2026-12-21 04:39
+[17:15:33] DONE L=50 skewgelu_1 init=gelu (sigma_w^2=2.150) seed4: acc=nan grad-ratio init 1.49e-26 (pred 1.98e-34) (0s)  161/180, left ~0m (est. Sun 17:16)
+    OVERALL  31.9% of all 505 runs done | time left ~11h 23m | est. finish Mon 2026-12-21 04:39
+[17:15:34] DONE L=50 skewgelu_1 init=own (sigma_w^2=2.481) seed4: acc=nan grad-ratio init 5.8e+04 (pred 9.64e+04) (0s)  162/180, left ~0m (est. Sun 17:16)
+    OVERALL  32.1% of all 505 runs done | time left ~11h 23m | est. finish Mon 2026-12-21 04:39
+[17:15:34] DONE L=100 skewgelu_-1 init=balanced (sigma_w^2=1.794) seed4: acc=nan grad-ratio init 0.833 (pred 1) (0s)  163/180, left ~0m (est. Sun 17:16)
+    OVERALL  32.3% of all 505 runs done | time left ~11h 23m | est. finish Mon 2026-12-21 04:39
+[17:15:35] DONE L=100 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed4: acc=nan grad-ratio init 1.59e+04 (pred 2.07e+04) (0s)  164/180, left ~0m (est. Sun 17:16)
+    OVERALL  32.5% of all 505 runs done | time left ~11h 23m | est. finish Mon 2026-12-21 04:39
+[17:15:36] DONE L=100 skewgelu_-1 init=own (sigma_w^2=1.809) seed4: acc=nan grad-ratio init 1.76 (pred 2.19) (0s)  165/180, left ~0m (est. Sun 17:16)
+    OVERALL  32.7% of all 505 runs done | time left ~11h 23m | est. finish Mon 2026-12-21 04:39
+[17:15:36] DONE L=100 gelu init=balanced (sigma_w^2=2.155) seed4: acc=nan grad-ratio init 1.08e+04 (pred 1) (0s)  166/180, left ~0m (est. Sun 17:16)
+    OVERALL  32.9% of all 505 runs done | time left ~11h 23m | est. finish Mon 2026-12-21 04:39
+[17:15:37] DONE L=100 gelu init=gelu (sigma_w^2=2.155) seed4: acc=nan grad-ratio init 1.08e+04 (pred 1) (0s)  167/180, left ~0m (est. Sun 17:16)
+    OVERALL  33.1% of all 505 runs done | time left ~11h 23m | est. finish Mon 2026-12-21 04:39
+[17:15:37] DONE L=100 gelu init=own (sigma_w^2=2.194) seed4: acc=nan grad-ratio init 3.82e+04 (pred 4.42e+04) (0s)  168/180, left ~0m (est. Sun 17:16)
+    OVERALL  33.3% of all 505 runs done | time left ~11h 23m | est. finish Mon 2026-12-21 04:39
+[17:15:38] DONE L=100 skewgelu_1 init=balanced (sigma_w^2=2.292) seed4: acc=nan grad-ratio init 1.55e+06 (pred 1) (0s)  169/180, left ~0m (est. Sun 17:15)
+    OVERALL  33.5% of all 505 runs done | time left ~11h 23m | est. finish Mon 2026-12-21 04:39
+[17:15:39] DONE L=100 skewgelu_1 init=gelu (sigma_w^2=2.155) seed4: acc=nan grad-ratio init 0 (pred 8.99e-78) (0s)  170/180, left ~0m (est. Sun 17:15)
+    OVERALL  33.7% of all 505 runs done | time left ~11h 23m | est. finish Mon 2026-12-21 04:39
+[17:15:39] DONE L=100 skewgelu_1 init=own (sigma_w^2=2.481) seed4: acc=nan grad-ratio init 2.54e+09 (pred 4.59e+09) (0s)  171/180, left ~0m (est. Sun 17:15)
+    OVERALL  33.9% of all 505 runs done | time left ~11h 23m | est. finish Mon 2026-12-21 04:39
+[17:15:41] DONE L=200 skewgelu_-1 init=balanced (sigma_w^2=1.789) seed4: acc=nan grad-ratio init 0.669 (pred 1) (1s)  172/180, left ~0m (est. Sun 17:15)
+    OVERALL  34.1% of all 505 runs done | time left ~11h 23m | est. finish Mon 2026-12-21 04:39
+[17:15:42] DONE L=200 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed4: acc=nan grad-ratio init 7.77e+07 (pred 3.63e+07) (1s)  173/180, left ~0m (est. Sun 17:15)
+    OVERALL  34.3% of all 505 runs done | time left ~11h 23m | est. finish Mon 2026-12-21 04:39
+[17:15:43] DONE L=200 skewgelu_-1 init=own (sigma_w^2=1.809) seed4: acc=nan grad-ratio init 5.55 (pred 7.39) (1s)  174/180, left ~0m (est. Sun 17:15)
+    OVERALL  34.5% of all 505 runs done | time left ~11h 23m | est. finish Mon 2026-12-21 04:39
+[17:15:44] DONE L=200 gelu init=balanced (sigma_w^2=2.155) seed4: acc=nan grad-ratio init 6.21e+07 (pred 1) (1s)  175/180, left ~0m (est. Sun 17:15)
+    OVERALL  34.7% of all 505 runs done | time left ~11h 23m | est. finish Mon 2026-12-21 04:39
+[17:15:45] DONE L=200 gelu init=gelu (sigma_w^2=2.155) seed4: acc=nan grad-ratio init 6.21e+07 (pred 1) (1s)  176/180, left ~0m (est. Sun 17:15)
+    OVERALL  34.9% of all 505 runs done | time left ~11h 23m | est. finish Mon 2026-12-21 04:39
+[17:15:47] DONE L=200 gelu init=own (sigma_w^2=2.194) seed4: acc=nan grad-ratio init 6.14e+08 (pred 4.57e+08) (1s)  177/180, left ~0m (est. Sun 17:15)
+    OVERALL  35.0% of all 505 runs done | time left ~11h 23m | est. finish Mon 2026-12-21 04:39
+[17:15:48] DONE L=200 skewgelu_1 init=balanced (sigma_w^2=2.292) seed4: acc=nan grad-ratio init 3.89e+12 (pred 1.01) (1s)  178/180, left ~0m (est. Sun 17:15)
+    OVERALL  35.2% of all 505 runs done | time left ~11h 23m | est. finish Mon 2026-12-21 04:39
+[17:15:49] DONE L=200 skewgelu_1 init=gelu (sigma_w^2=2.155) seed4: acc=nan grad-ratio init 0 (pred 7.83e-165) (1s)  179/180, left ~0m (est. Sun 17:15)
+    OVERALL  35.4% of all 505 runs done | time left ~11h 23m | est. finish Mon 2026-12-21 04:39
+[17:15:50] DONE L=200 skewgelu_1 init=own (sigma_w^2=2.481) seed4: acc=nan grad-ratio init 2.31e+19 (pred 2.37e+12) (0s)  180/180, left ~0m (est. Sun 17:15)
+    OVERALL  35.6% of all 505 runs done | time left ~11h 23m | est. finish Mon 2026-12-21 04:39
+
+ depth  activation     init  n  acc_mean  acc_std  grad_ratio_med  grad_ratio_pred
+    20        gelu balanced  5       NaN      NaN    1.613011e+00     1.000000e+00
+    20        gelu     gelu  5       NaN      NaN    1.613011e+00     1.000000e+00
+    20        gelu      own  5       NaN      NaN    5.919119e+00     5.669076e+00
+    20 skewgelu_-1 balanced  5       NaN      NaN    1.076616e+00     1.000000e+00
+    20 skewgelu_-1     gelu  5       NaN      NaN    1.153594e+01     1.121725e+01
+    20 skewgelu_-1      own  5       NaN      NaN    1.088801e+00     1.011548e+00
+    20  skewgelu_1 balanced  5       NaN      NaN    1.122711e+01     1.000000e+00
+    20  skewgelu_1     gelu  5       NaN      NaN    6.463910e-05     1.977349e-09
+    20  skewgelu_1      own  5       NaN      NaN    7.990326e+01     7.719583e+01
+    50        gelu balanced  5       NaN      NaN    3.836040e+01     1.000000e+00
+    50        gelu     gelu  5       NaN      NaN    3.836040e+01     1.000000e+00
+    50        gelu      own  5       NaN      NaN    1.755788e+02     1.659961e+02
+    50 skewgelu_-1 balanced  5       NaN      NaN    8.370039e-01     1.000000e+00
+    50 skewgelu_-1     gelu  5       NaN      NaN    3.865260e+02     3.364705e+02
+    50 skewgelu_-1      own  5       NaN      NaN    1.094538e+00     1.294063e+00
+    50  skewgelu_1 balanced  5       NaN      NaN    2.171225e+03     1.000000e+00
+    50  skewgelu_1     gelu  5       NaN      NaN    1.491431e-26     1.978468e-34
+    50  skewgelu_1      own  5       NaN      NaN    5.569915e+04     9.644785e+04
+   100        gelu balanced  5       NaN      NaN    8.771027e+03     1.000000e+00
+   100        gelu     gelu  5       NaN      NaN    8.771027e+03     1.000000e+00
+   100        gelu      own  5       NaN      NaN    2.968023e+04     4.415734e+04
+   100 skewgelu_-1 balanced  5       NaN      NaN    8.325489e-01     1.000000e+00
+   100 skewgelu_-1     gelu  5       NaN      NaN    3.209041e+04     2.068296e+04
+   100 skewgelu_-1      own  5       NaN      NaN    1.972476e+00     2.191164e+00
+   100  skewgelu_1 balanced  5       NaN      NaN    2.167047e+06     1.000000e+00
+   100  skewgelu_1     gelu  5       NaN      NaN    0.000000e+00     8.990142e-78
+   100  skewgelu_1      own  5       NaN      NaN    3.677193e+09     4.586431e+09
+   200        gelu balanced  5       NaN      NaN    1.970050e+07     1.000000e+00
+   200        gelu     gelu  5       NaN      NaN    1.970050e+07     1.000000e+00
+   200        gelu      own  5       NaN      NaN    4.003346e+08     4.567988e+08
+   200 skewgelu_-1 balanced  5       NaN      NaN    6.876240e-01     1.000000e+00
+   200 skewgelu_-1     gelu  5       NaN      NaN    7.765723e+07     3.631791e+07
+   200 skewgelu_-1      own  5       NaN      NaN    5.552787e+00     7.390480e+00
+   200  skewgelu_1 balanced  5       NaN      NaN    3.891247e+12     1.012088e+00
+   200  skewgelu_1     gelu  5       NaN      NaN    0.000000e+00    7.832494e-165
+   200  skewgelu_1      own  5       NaN      NaN    1.589286e+19     2.367231e+12
+
+# 2026-12-20T17:15:51.138762
+# C:\Users\DrTha\AppData\Local\Programs\Python\Python312\python.exe -u C:\Users\DrTha\SkewGELU\scripts\skewgelu_depth.py --outdir C:\Users\DrTha\SkewGELU\results\results_depth --seeds 5 --seed-start 5 --activations skewgelu_-1 gelu skewgelu_1 --inits balanced gelu own --data-root C:\Users\DrTha\SkewGELU\scripts\..\data
+device = cuda | outdir = C:\Users\DrTha\SkewGELU\results\results_depth | started 2026-12-20 17:15:53
+Files already downloaded and verified
+Files already downloaded and verified
+180 runs (0 done)
+[17:16:48] DONE L=20 skewgelu_-1 init=balanced (sigma_w^2=1.808) seed5: acc=0.5144 grad-ratio init 0.996 (pred 1) (52s)  1/180, left ~128m (est. Sun 19:25)
+    OVERALL  35.8% of all 505 runs done | time left ~11h 57m | est. finish Mon 2026-12-21 05:14
+[17:17:38] DONE L=20 skewgelu_-1 init=gelu (sigma_w^2=2.110) seed5: acc=0.5242 grad-ratio init 11.2 (pred 11.2) (49s)  2/180, left ~128m (est. Sun 19:25)
+    OVERALL  36.0% of all 505 runs done | time left ~11h 49m | est. finish Mon 2026-12-21 05:06
+[17:18:25] DONE L=20 skewgelu_-1 init=own (sigma_w^2=1.809) seed5: acc=0.5263 grad-ratio init 1.01 (pred 1.01) (46s)  3/180, left ~127m (est. Sun 19:25)
+    OVERALL  36.2% of all 505 runs done | time left ~11h 40m | est. finish Mon 2026-12-21 04:59
+[17:19:05] DONE L=20 gelu init=balanced (sigma_w^2=2.110) seed5: acc=0.5281 grad-ratio init 1.82 (pred 1) (40s)  4/180, left ~126m (est. Sun 19:25)
+    OVERALL  36.4% of all 505 runs done | time left ~11h 28m | est. finish Mon 2026-12-21 04:48
+[17:19:45] DONE L=20 gelu init=gelu (sigma_w^2=2.110) seed5: acc=0.5281 grad-ratio init 1.82 (pred 1) (39s)  5/180, left ~125m (est. Sun 19:25)
+    OVERALL  36.6% of all 505 runs done | time left ~11h 20m | est. finish Mon 2026-12-21 04:40
+[17:20:24] DONE L=20 gelu init=own (sigma_w^2=2.194) seed5: acc=0.5204 grad-ratio init 5.12 (pred 5.67) (39s)  6/180, left ~125m (est. Sun 19:25)
+    OVERALL  36.8% of all 505 runs done | time left ~11h 14m | est. finish Mon 2026-12-21 04:35
+[17:21:12] DONE L=20 skewgelu_1 init=balanced (sigma_w^2=2.269) seed5: acc=0.4902 grad-ratio init 12.2 (pred 1) (48s)  7/180, left ~124m (est. Sun 19:25)
+    OVERALL  37.0% of all 505 runs done | time left ~11h 16m | est. finish Mon 2026-12-21 04:37
+[17:21:56] DONE L=20 skewgelu_1 init=gelu (sigma_w^2=2.110) seed5: acc=0.5018 grad-ratio init 1.17 (pred 1.98e-09) (43s)  8/180, left ~123m (est. Sun 19:25)
+    OVERALL  37.2% of all 505 runs done | time left ~11h 14m | est. finish Mon 2026-12-21 04:36
+[17:22:39] DONE L=20 skewgelu_1 init=own (sigma_w^2=2.481) seed5: acc=0.4888 grad-ratio init 72.3 (pred 77.2) (43s)  9/180, left ~123m (est. Sun 19:25)
+    OVERALL  37.4% of all 505 runs done | time left ~11h 13m | est. finish Mon 2026-12-21 04:36
+[17:24:25] DONE L=50 skewgelu_-1 init=balanced (sigma_w^2=1.799) seed5: acc=0.4865 grad-ratio init 0.958 (pred 1) (106s)  10/180, left ~123m (est. Sun 19:27)
+    OVERALL  37.6% of all 505 runs done | time left ~11h 42m | est. finish Mon 2026-12-21 05:06
+[17:24:37] DONE L=50 skewgelu_-1 init=gelu (sigma_w^2=2.150) seed5: acc=0.1000 grad-ratio init 622 (pred 336) (11s)  11/180, left ~122m (est. Sun 19:26)
+    OVERALL  37.8% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 04:48
+[17:26:14] DONE L=50 skewgelu_-1 init=own (sigma_w^2=1.809) seed5: acc=0.4810 grad-ratio init 1.25 (pred 1.29) (96s)  12/180, left ~122m (est. Sun 19:28)
+    OVERALL  38.0% of all 505 runs done | time left ~11h 43m | est. finish Mon 2026-12-21 05:09
+[17:27:35] DONE L=50 gelu init=balanced (sigma_w^2=2.150) seed5: acc=0.1000 grad-ratio init 105 (pred 1) (81s)  13/180, left ~122m (est. Sun 19:29)
+    OVERALL  38.2% of all 505 runs done | time left ~11h 53m | est. finish Mon 2026-12-21 05:20
+[17:28:57] DONE L=50 gelu init=gelu (sigma_w^2=2.150) seed5: acc=0.1000 grad-ratio init 105 (pred 1) (81s)  14/180, left ~121m (est. Sun 19:30)
+    OVERALL  38.4% of all 505 runs done | time left ~12h 01m | est. finish Mon 2026-12-21 05:30
+[17:28:59] DONE L=50 gelu init=own (sigma_w^2=2.194) seed5: acc=0.1000 grad-ratio init 283 (pred 166) (1s)  15/180, left ~120m (est. Sun 19:29)
+    OVERALL  38.6% of all 505 runs done | time left ~11h 43m | est. finish Mon 2026-12-21 05:12
+[17:29:11] DONE L=50 skewgelu_1 init=balanced (sigma_w^2=2.292) seed5: acc=0.1000 grad-ratio init 2.81e+03 (pred 1) (12s)  16/180, left ~119m (est. Sun 19:28)
+    OVERALL  38.8% of all 505 runs done | time left ~11h 31m | est. finish Mon 2026-12-21 05:00
+[17:30:42] DONE L=50 skewgelu_1 init=gelu (sigma_w^2=2.150) seed5: acc=0.1000 grad-ratio init 97.5 (pred 1.98e-34) (90s)  17/180, left ~119m (est. Sun 19:29)
+    OVERALL  39.0% of all 505 runs done | time left ~11h 41m | est. finish Mon 2026-12-21 05:12
+[17:30:43] DONE L=50 skewgelu_1 init=own (sigma_w^2=2.481) seed5: acc=0.1000 grad-ratio init 9.66e+04 (pred 9.64e+04) (1s)  18/180, left ~117m (est. Sun 19:28)
+    OVERALL  39.2% of all 505 runs done | time left ~11h 27m | est. finish Mon 2026-12-21 04:58
+[17:33:58] DONE L=100 skewgelu_-1 init=balanced (sigma_w^2=1.794) seed5: acc=0.2559 grad-ratio init 0.858 (pred 1) (195s)  19/180, left ~119m (est. Sun 19:33)
+    OVERALL  39.4% of all 505 runs done | time left ~12h 02m | est. finish Mon 2026-12-21 05:36
+[17:34:22] DONE L=100 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed5: acc=0.1000 grad-ratio init 1.08e+04 (pred 2.07e+04) (23s)  20/180, left ~118m (est. Sun 19:32)
+    OVERALL  39.6% of all 505 runs done | time left ~11h 54m | est. finish Mon 2026-12-21 05:28
+[17:37:18] DONE L=100 skewgelu_-1 init=own (sigma_w^2=1.809) seed5: acc=0.3321 grad-ratio init 1.84 (pred 2.19) (176s)  21/180, left ~119m (est. Sun 19:36)
+    OVERALL  39.8% of all 505 runs done | time left ~12h 19m | est. finish Mon 2026-12-21 05:57
+[17:37:20] DONE L=100 gelu init=balanced (sigma_w^2=2.155) seed5: acc=0.1000 grad-ratio init 1.83e+03 (pred 1) (2s)  22/180, left ~117m (est. Sun 19:35)
+    OVERALL  40.0% of all 505 runs done | time left ~12h 06m | est. finish Mon 2026-12-21 05:43
+[17:37:23] DONE L=100 gelu init=gelu (sigma_w^2=2.155) seed5: acc=0.1000 grad-ratio init 1.83e+03 (pred 1) (2s)  23/180, left ~116m (est. Sun 19:34)
+    OVERALL  40.2% of all 505 runs done | time left ~11h 54m | est. finish Mon 2026-12-21 05:31
+[17:37:25] DONE L=100 gelu init=own (sigma_w^2=2.194) seed5: acc=0.1000 grad-ratio init 9e+03 (pred 4.42e+04) (2s)  24/180, left ~115m (est. Sun 19:32)
+    OVERALL  40.4% of all 505 runs done | time left ~11h 43m | est. finish Mon 2026-12-21 05:20
+[17:37:48] DONE L=100 skewgelu_1 init=balanced (sigma_w^2=2.292) seed5: acc=0.1000 grad-ratio init 6.9e+05 (pred 1) (23s)  25/180, left ~114m (est. Sun 19:32)
+    OVERALL  40.6% of all 505 runs done | time left ~11h 36m | est. finish Mon 2026-12-21 05:14
+[17:37:51] DONE L=100 skewgelu_1 init=gelu (sigma_w^2=2.155) seed5: acc=0.1000 grad-ratio init 1.85e+03 (pred 8.99e-78) (2s)  26/180, left ~113m (est. Sun 19:30)
+    OVERALL  40.8% of all 505 runs done | time left ~11h 27m | est. finish Mon 2026-12-21 05:05
+[17:37:53] DONE L=100 skewgelu_1 init=own (sigma_w^2=2.481) seed5: acc=0.1000 grad-ratio init 8.9e+08 (pred 4.59e+09) (2s)  27/180, left ~111m (est. Sun 19:29)
+    OVERALL  41.0% of all 505 runs done | time left ~11h 18m | est. finish Mon 2026-12-21 04:56
+[17:44:10] DONE L=200 skewgelu_-1 init=balanced (sigma_w^2=1.789) seed5: acc=0.2698 grad-ratio init 0.898 (pred 1) (376s)  28/180, left ~115m (est. Sun 19:39)
+    OVERALL  41.2% of all 505 runs done | time left ~12h 10m | est. finish Mon 2026-12-21 05:54
+[17:44:54] DONE L=200 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed5: acc=0.1000 grad-ratio init 2.35e+07 (pred 3.63e+07) (44s)  29/180, left ~114m (est. Sun 19:39)
+    OVERALL  41.4% of all 505 runs done | time left ~12h 07m | est. finish Mon 2026-12-21 05:51
+[17:45:00] DONE L=200 skewgelu_-1 init=own (sigma_w^2=1.809) seed5: acc=0.1000 grad-ratio init 6.44 (pred 7.39) (6s)  30/180, left ~113m (est. Sun 19:38)
+    OVERALL  41.6% of all 505 runs done | time left ~11h 57m | est. finish Mon 2026-12-21 05:42
+[17:45:05] DONE L=200 gelu init=balanced (sigma_w^2=2.155) seed5: acc=0.1000 grad-ratio init 1.84e+06 (pred 1) (4s)  31/180, left ~111m (est. Sun 19:37)
+    OVERALL  41.8% of all 505 runs done | time left ~11h 49m | est. finish Mon 2026-12-21 05:34
+[17:45:09] DONE L=200 gelu init=gelu (sigma_w^2=2.155) seed5: acc=0.1000 grad-ratio init 1.84e+06 (pred 1) (4s)  32/180, left ~110m (est. Sun 19:35)
+    OVERALL  42.0% of all 505 runs done | time left ~11h 41m | est. finish Mon 2026-12-21 05:26
+[17:45:14] DONE L=200 gelu init=own (sigma_w^2=2.194) seed5: acc=0.1000 grad-ratio init 8.49e+07 (pred 4.57e+08) (4s)  33/180, left ~109m (est. Sun 19:34)
+    OVERALL  42.2% of all 505 runs done | time left ~11h 33m | est. finish Mon 2026-12-21 05:18
+[17:45:58] DONE L=200 skewgelu_1 init=balanced (sigma_w^2=2.292) seed5: acc=0.1000 grad-ratio init 9.98e+11 (pred 1.01) (44s)  34/180, left ~108m (est. Sun 19:34)
+    OVERALL  42.4% of all 505 runs done | time left ~11h 31m | est. finish Mon 2026-12-21 05:17
+[17:46:03] DONE L=200 skewgelu_1 init=gelu (sigma_w^2=2.155) seed5: acc=0.1000 grad-ratio init 2.91e+06 (pred 7.83e-165) (4s)  35/180, left ~107m (est. Sun 19:33)
+    OVERALL  42.6% of all 505 runs done | time left ~11h 24m | est. finish Mon 2026-12-21 05:10
+[17:46:07] DONE L=200 skewgelu_1 init=own (sigma_w^2=2.481) seed5: acc=0.1000 grad-ratio init 2.98e+18 (pred 2.37e+12) (4s)  36/180, left ~106m (est. Sun 19:32)
+    OVERALL  42.8% of all 505 runs done | time left ~11h 17m | est. finish Mon 2026-12-21 05:03
+[17:46:54] DONE L=20 skewgelu_-1 init=balanced (sigma_w^2=1.808) seed6: acc=0.5261 grad-ratio init 1.07 (pred 1) (46s)  37/180, left ~105m (est. Sun 19:32)
+    OVERALL  43.0% of all 505 runs done | time left ~11h 16m | est. finish Mon 2026-12-21 05:03
+[17:47:40] DONE L=20 skewgelu_-1 init=gelu (sigma_w^2=2.110) seed6: acc=0.5205 grad-ratio init 12.6 (pred 11.2) (46s)  38/180, left ~104m (est. Sun 19:32)
+    OVERALL  43.2% of all 505 runs done | time left ~11h 15m | est. finish Mon 2026-12-21 05:02
+[17:48:27] DONE L=20 skewgelu_-1 init=own (sigma_w^2=1.809) seed6: acc=0.5232 grad-ratio init 1.08 (pred 1.01) (46s)  39/180, left ~104m (est. Sun 19:32)
+    OVERALL  43.4% of all 505 runs done | time left ~11h 13m | est. finish Mon 2026-12-21 05:02
+[17:49:07] DONE L=20 gelu init=balanced (sigma_w^2=2.110) seed6: acc=0.5186 grad-ratio init 1.49 (pred 1) (39s)  40/180, left ~103m (est. Sun 19:32)
+    OVERALL  43.6% of all 505 runs done | time left ~11h 11m | est. finish Mon 2026-12-21 05:01
+[17:49:45] DONE L=20 gelu init=gelu (sigma_w^2=2.110) seed6: acc=0.5186 grad-ratio init 1.49 (pred 1) (38s)  41/180, left ~102m (est. Sun 19:32)
+    OVERALL  43.8% of all 505 runs done | time left ~11h 09m | est. finish Mon 2026-12-21 04:59
+[17:50:24] DONE L=20 gelu init=own (sigma_w^2=2.194) seed6: acc=0.5185 grad-ratio init 4.74 (pred 5.67) (39s)  42/180, left ~101m (est. Sun 19:32)
+    OVERALL  44.0% of all 505 runs done | time left ~11h 08m | est. finish Mon 2026-12-21 04:58
+[17:51:07] DONE L=20 skewgelu_1 init=balanced (sigma_w^2=2.269) seed6: acc=0.5063 grad-ratio init 12.6 (pred 1) (42s)  43/180, left ~101m (est. Sun 19:32)
+    OVERALL  44.2% of all 505 runs done | time left ~11h 06m | est. finish Mon 2026-12-21 04:57
+[17:51:51] DONE L=20 skewgelu_1 init=gelu (sigma_w^2=2.110) seed6: acc=0.5008 grad-ratio init 1.63 (pred 1.98e-09) (44s)  44/180, left ~100m (est. Sun 19:32)
+    OVERALL  44.4% of all 505 runs done | time left ~11h 05m | est. finish Mon 2026-12-21 04:57
+[17:52:36] DONE L=20 skewgelu_1 init=own (sigma_w^2=2.481) seed6: acc=0.4712 grad-ratio init 72.4 (pred 77.2) (44s)  45/180, left ~99m (est. Sun 19:32)
+    OVERALL  44.6% of all 505 runs done | time left ~11h 04m | est. finish Mon 2026-12-21 04:56
+[17:54:10] DONE L=50 skewgelu_-1 init=balanced (sigma_w^2=1.799) seed6: acc=0.4728 grad-ratio init 0.899 (pred 1) (94s)  46/180, left ~99m (est. Sun 19:33)
+    OVERALL  44.8% of all 505 runs done | time left ~11h 07m | est. finish Mon 2026-12-21 05:01
+[17:54:12] DONE L=50 skewgelu_-1 init=gelu (sigma_w^2=2.150) seed6: acc=0.1000 grad-ratio init 842 (pred 336) (1s)  47/180, left ~98m (est. Sun 19:32)
+    OVERALL  45.0% of all 505 runs done | time left ~11h 02m | est. finish Mon 2026-12-21 04:56
+[17:55:49] DONE L=50 skewgelu_-1 init=own (sigma_w^2=1.809) seed6: acc=0.4872 grad-ratio init 1.16 (pred 1.29) (97s)  48/180, left ~97m (est. Sun 19:33)
+    OVERALL  45.1% of all 505 runs done | time left ~11h 05m | est. finish Mon 2026-12-21 05:01
+[17:57:11] DONE L=50 gelu init=balanced (sigma_w^2=2.150) seed6: acc=0.1000 grad-ratio init 62.1 (pred 1) (82s)  49/180, left ~97m (est. Sun 19:34)
+    OVERALL  45.3% of all 505 runs done | time left ~11h 07m | est. finish Mon 2026-12-21 05:04
+[17:58:34] DONE L=50 gelu init=gelu (sigma_w^2=2.150) seed6: acc=0.1000 grad-ratio init 62.1 (pred 1) (82s)  50/180, left ~97m (est. Sun 19:35)
+    OVERALL  45.5% of all 505 runs done | time left ~11h 09m | est. finish Mon 2026-12-21 05:08
+[17:59:56] DONE L=50 gelu init=own (sigma_w^2=2.194) seed6: acc=0.2901 grad-ratio init 219 (pred 166) (82s)  51/180, left ~96m (est. Sun 19:36)
+    OVERALL  45.7% of all 505 runs done | time left ~11h 11m | est. finish Mon 2026-12-21 05:11
+[17:59:58] DONE L=50 skewgelu_1 init=balanced (sigma_w^2=2.292) seed6: acc=0.1000 grad-ratio init 2.43e+03 (pred 1) (1s)  52/180, left ~95m (est. Sun 19:35)
+    OVERALL  45.9% of all 505 runs done | time left ~11h 06m | est. finish Mon 2026-12-21 05:06
+[18:01:29] DONE L=50 skewgelu_1 init=gelu (sigma_w^2=2.150) seed6: acc=0.1000 grad-ratio init 115 (pred 1.98e-34) (91s)  53/180, left ~95m (est. Sun 19:36)
+    OVERALL  46.1% of all 505 runs done | time left ~11h 08m | est. finish Mon 2026-12-21 05:10
+[18:01:30] DONE L=50 skewgelu_1 init=own (sigma_w^2=2.481) seed6: acc=0.1000 grad-ratio init 7.64e+04 (pred 9.64e+04) (1s)  54/180, left ~94m (est. Sun 19:35)
+    OVERALL  46.3% of all 505 runs done | time left ~11h 04m | est. finish Mon 2026-12-21 05:05
+[18:01:35] DONE L=100 skewgelu_-1 init=balanced (sigma_w^2=1.794) seed6: acc=0.1000 grad-ratio init 1.03 (pred 1) (5s)  55/180, left ~93m (est. Sun 19:34)
+    OVERALL  46.5% of all 505 runs done | time left ~10h 59m | est. finish Mon 2026-12-21 05:01
+[18:01:38] DONE L=100 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed6: acc=0.1000 grad-ratio init 6e+04 (pred 2.07e+04) (2s)  56/180, left ~91m (est. Sun 19:33)
+    OVERALL  46.7% of all 505 runs done | time left ~10h 55m | est. finish Mon 2026-12-21 04:57
+[18:04:39] DONE L=100 skewgelu_-1 init=own (sigma_w^2=1.809) seed6: acc=0.2551 grad-ratio init 2.34 (pred 2.19) (180s)  57/180, left ~92m (est. Sun 19:37)
+    OVERALL  46.9% of all 505 runs done | time left ~11h 04m | est. finish Mon 2026-12-21 05:08
+[18:04:41] DONE L=100 gelu init=balanced (sigma_w^2=2.155) seed6: acc=0.1000 grad-ratio init 2.9e+03 (pred 1) (2s)  58/180, left ~91m (est. Sun 19:35)
+    OVERALL  47.1% of all 505 runs done | time left ~10h 59m | est. finish Mon 2026-12-21 05:04
+[18:04:44] DONE L=100 gelu init=gelu (sigma_w^2=2.155) seed6: acc=0.1000 grad-ratio init 2.9e+03 (pred 1) (2s)  59/180, left ~90m (est. Sun 19:34)
+    OVERALL  47.3% of all 505 runs done | time left ~10h 55m | est. finish Mon 2026-12-21 05:00
+[18:04:46] DONE L=100 gelu init=own (sigma_w^2=2.194) seed6: acc=0.1000 grad-ratio init 1.6e+04 (pred 4.42e+04) (2s)  60/180, left ~89m (est. Sun 19:33)
+    OVERALL  47.5% of all 505 runs done | time left ~10h 51m | est. finish Mon 2026-12-21 04:56
+[18:04:49] DONE L=100 skewgelu_1 init=balanced (sigma_w^2=2.292) seed6: acc=0.1000 grad-ratio init 2.14e+06 (pred 1) (2s)  61/180, left ~88m (est. Sun 19:32)
+    OVERALL  47.7% of all 505 runs done | time left ~10h 48m | est. finish Mon 2026-12-21 04:52
+[18:04:51] DONE L=100 skewgelu_1 init=gelu (sigma_w^2=2.155) seed6: acc=0.1000 grad-ratio init 3.24e+03 (pred 8.99e-78) (2s)  62/180, left ~86m (est. Sun 19:31)
+    OVERALL  47.9% of all 505 runs done | time left ~10h 44m | est. finish Mon 2026-12-21 04:49
+[18:04:54] DONE L=100 skewgelu_1 init=own (sigma_w^2=2.481) seed6: acc=0.1000 grad-ratio init 3.07e+09 (pred 4.59e+09) (2s)  63/180, left ~85m (est. Sun 19:30)
+    OVERALL  48.1% of all 505 runs done | time left ~10h 40m | est. finish Mon 2026-12-21 04:45
+[18:05:03] DONE L=200 skewgelu_-1 init=balanced (sigma_w^2=1.789) seed6: acc=0.1000 grad-ratio init 0.981 (pred 1) (9s)  64/180, left ~84m (est. Sun 19:29)
+    OVERALL  48.3% of all 505 runs done | time left ~10h 37m | est. finish Mon 2026-12-21 04:42
+[18:05:08] DONE L=200 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed6: acc=0.1000 grad-ratio init 6.94e+07 (pred 3.63e+07) (5s)  65/180, left ~83m (est. Sun 19:28)
+    OVERALL  48.5% of all 505 runs done | time left ~10h 34m | est. finish Mon 2026-12-21 04:39
+[18:05:15] DONE L=200 skewgelu_-1 init=own (sigma_w^2=1.809) seed6: acc=0.1000 grad-ratio init 6.74 (pred 7.39) (6s)  66/180, left ~82m (est. Sun 19:28)
+    OVERALL  48.7% of all 505 runs done | time left ~10h 31m | est. finish Mon 2026-12-21 04:36
+[18:05:19] DONE L=200 gelu init=balanced (sigma_w^2=2.155) seed6: acc=0.1000 grad-ratio init 9.11e+06 (pred 1) (4s)  67/180, left ~81m (est. Sun 19:27)
+    OVERALL  48.9% of all 505 runs done | time left ~10h 28m | est. finish Mon 2026-12-21 04:33
+[18:05:24] DONE L=200 gelu init=gelu (sigma_w^2=2.155) seed6: acc=0.1000 grad-ratio init 9.11e+06 (pred 1) (4s)  68/180, left ~80m (est. Sun 19:26)
+    OVERALL  49.1% of all 505 runs done | time left ~10h 25m | est. finish Mon 2026-12-21 04:30
+[18:05:29] DONE L=200 gelu init=own (sigma_w^2=2.194) seed6: acc=0.1000 grad-ratio init 3.31e+08 (pred 4.57e+08) (4s)  69/180, left ~79m (est. Sun 19:25)
+    OVERALL  49.3% of all 505 runs done | time left ~10h 22m | est. finish Mon 2026-12-21 04:27
+[18:05:34] DONE L=200 skewgelu_1 init=balanced (sigma_w^2=2.292) seed6: acc=0.1000 grad-ratio init 3.23e+12 (pred 1.01) (4s)  70/180, left ~78m (est. Sun 19:24)
+    OVERALL  49.5% of all 505 runs done | time left ~10h 19m | est. finish Mon 2026-12-21 04:25
+[18:05:39] DONE L=200 skewgelu_1 init=gelu (sigma_w^2=2.155) seed6: acc=0.1000 grad-ratio init 1.6e+07 (pred 7.83e-165) (4s)  71/180, left ~77m (est. Sun 19:23)
+    OVERALL  49.7% of all 505 runs done | time left ~10h 16m | est. finish Mon 2026-12-21 04:22
+[18:05:43] DONE L=200 skewgelu_1 init=own (sigma_w^2=2.481) seed6: acc=0.1000 grad-ratio init 7.86e+18 (pred 2.37e+12) (4s)  72/180, left ~76m (est. Sun 19:22)
+    OVERALL  49.9% of all 505 runs done | time left ~10h 14m | est. finish Mon 2026-12-21 04:19
+[18:06:29] DONE L=20 skewgelu_-1 init=balanced (sigma_w^2=1.808) seed7: acc=0.5267 grad-ratio init 1.11 (pred 1) (45s)  73/180, left ~76m (est. Sun 19:22)
+    OVERALL  50.1% of all 505 runs done | time left ~10h 13m | est. finish Mon 2026-12-21 04:20
+[18:07:15] DONE L=20 skewgelu_-1 init=gelu (sigma_w^2=2.110) seed7: acc=0.5202 grad-ratio init 10.8 (pred 11.2) (46s)  74/180, left ~75m (est. Sun 19:22)
+    OVERALL  50.3% of all 505 runs done | time left ~10h 13m | est. finish Mon 2026-12-21 04:20
+[18:08:02] DONE L=20 skewgelu_-1 init=own (sigma_w^2=1.809) seed7: acc=0.5248 grad-ratio init 1.13 (pred 1.01) (46s)  75/180, left ~74m (est. Sun 19:22)
+    OVERALL  50.5% of all 505 runs done | time left ~10h 12m | est. finish Mon 2026-12-21 04:20
+[18:08:42] DONE L=20 gelu init=balanced (sigma_w^2=2.110) seed7: acc=0.5173 grad-ratio init 2.44 (pred 1) (40s)  76/180, left ~73m (est. Sun 19:22)
+    OVERALL  50.7% of all 505 runs done | time left ~10h 12m | est. finish Mon 2026-12-21 04:20
+[18:09:23] DONE L=20 gelu init=gelu (sigma_w^2=2.110) seed7: acc=0.5173 grad-ratio init 2.44 (pred 1) (40s)  77/180, left ~73m (est. Sun 19:22)
+    OVERALL  50.9% of all 505 runs done | time left ~10h 11m | est. finish Mon 2026-12-21 04:20
+[18:10:04] DONE L=20 gelu init=own (sigma_w^2=2.194) seed7: acc=0.5185 grad-ratio init 6.45 (pred 5.67) (41s)  78/180, left ~72m (est. Sun 19:22)
+    OVERALL  51.1% of all 505 runs done | time left ~10h 10m | est. finish Mon 2026-12-21 04:20
+[18:10:46] DONE L=20 skewgelu_1 init=balanced (sigma_w^2=2.269) seed7: acc=0.4748 grad-ratio init 15.8 (pred 1) (42s)  79/180, left ~71m (est. Sun 19:22)
+    OVERALL  51.3% of all 505 runs done | time left ~10h 10m | est. finish Mon 2026-12-21 04:20
+[18:11:30] DONE L=20 skewgelu_1 init=gelu (sigma_w^2=2.110) seed7: acc=0.5055 grad-ratio init 2.74 (pred 1.98e-09) (43s)  80/180, left ~71m (est. Sun 19:22)
+    OVERALL  51.5% of all 505 runs done | time left ~10h 09m | est. finish Mon 2026-12-21 04:20
+[18:12:14] DONE L=20 skewgelu_1 init=own (sigma_w^2=2.481) seed7: acc=0.4122 grad-ratio init 84.2 (pred 77.2) (44s)  81/180, left ~70m (est. Sun 19:22)
+    OVERALL  51.7% of all 505 runs done | time left ~10h 08m | est. finish Mon 2026-12-21 04:21
+[18:13:51] DONE L=50 skewgelu_-1 init=balanced (sigma_w^2=1.799) seed7: acc=0.4721 grad-ratio init 1.18 (pred 1) (97s)  82/180, left ~70m (est. Sun 19:23)
+    OVERALL  51.9% of all 505 runs done | time left ~10h 10m | est. finish Mon 2026-12-21 04:24
+[18:13:53] DONE L=50 skewgelu_-1 init=gelu (sigma_w^2=2.150) seed7: acc=0.1000 grad-ratio init 649 (pred 336) (1s)  83/180, left ~69m (est. Sun 19:22)
+    OVERALL  52.1% of all 505 runs done | time left ~10h 08m | est. finish Mon 2026-12-21 04:22
+[18:15:29] DONE L=50 skewgelu_-1 init=own (sigma_w^2=1.809) seed7: acc=0.4628 grad-ratio init 1.53 (pred 1.29) (96s)  84/180, left ~68m (est. Sun 19:24)
+    OVERALL  52.3% of all 505 runs done | time left ~10h 09m | est. finish Mon 2026-12-21 04:25
+[18:16:52] DONE L=50 gelu init=balanced (sigma_w^2=2.150) seed7: acc=0.2949 grad-ratio init 16.1 (pred 1) (83s)  85/180, left ~68m (est. Sun 19:25)
+    OVERALL  52.5% of all 505 runs done | time left ~10h 10m | est. finish Mon 2026-12-21 04:27
+[18:18:13] DONE L=50 gelu init=gelu (sigma_w^2=2.150) seed7: acc=0.2949 grad-ratio init 16.1 (pred 1) (80s)  86/180, left ~67m (est. Sun 19:25)
+    OVERALL  52.7% of all 505 runs done | time left ~10h 11m | est. finish Mon 2026-12-21 04:29
+[18:19:36] DONE L=50 gelu init=own (sigma_w^2=2.194) seed7: acc=0.2418 grad-ratio init 63.6 (pred 166) (82s)  87/180, left ~67m (est. Sun 19:26)
+    OVERALL  52.9% of all 505 runs done | time left ~10h 12m | est. finish Mon 2026-12-21 04:32
+[18:19:37] DONE L=50 skewgelu_1 init=balanced (sigma_w^2=2.292) seed7: acc=0.1000 grad-ratio init 1.27e+03 (pred 1) (1s)  88/180, left ~66m (est. Sun 19:25)
+    OVERALL  53.1% of all 505 runs done | time left ~10h 10m | est. finish Mon 2026-12-21 04:29
+[18:21:09] DONE L=50 skewgelu_1 init=gelu (sigma_w^2=2.150) seed7: acc=0.1000 grad-ratio init 4.63e-08 (pred 1.98e-34) (91s)  89/180, left ~65m (est. Sun 19:26)
+    OVERALL  53.3% of all 505 runs done | time left ~10h 11m | est. finish Mon 2026-12-21 04:32
+[18:21:10] DONE L=50 skewgelu_1 init=own (sigma_w^2=2.481) seed7: acc=0.1000 grad-ratio init 4.44e+04 (pred 9.64e+04) (1s)  90/180, left ~64m (est. Sun 19:26)
+    OVERALL  53.5% of all 505 runs done | time left ~10h 08m | est. finish Mon 2026-12-21 04:30
+[18:21:15] DONE L=100 skewgelu_-1 init=balanced (sigma_w^2=1.794) seed7: acc=0.1000 grad-ratio init 0.935 (pred 1) (4s)  91/180, left ~63m (est. Sun 19:25)
+    OVERALL  53.7% of all 505 runs done | time left ~10h 06m | est. finish Mon 2026-12-21 04:27
+[18:21:17] DONE L=100 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed7: acc=0.1000 grad-ratio init 9.96e+04 (pred 2.07e+04) (2s)  92/180, left ~62m (est. Sun 19:24)
+    OVERALL  53.9% of all 505 runs done | time left ~10h 04m | est. finish Mon 2026-12-21 04:25
+[18:24:15] DONE L=100 skewgelu_-1 init=own (sigma_w^2=1.809) seed7: acc=0.3234 grad-ratio init 1.79 (pred 2.19) (177s)  93/180, left ~62m (est. Sun 19:27)
+    OVERALL  54.1% of all 505 runs done | time left ~10h 08m | est. finish Mon 2026-12-21 04:33
+[18:24:17] DONE L=100 gelu init=balanced (sigma_w^2=2.155) seed7: acc=0.1000 grad-ratio init 8.9e+03 (pred 1) (2s)  94/180, left ~62m (est. Sun 19:26)
+    OVERALL  54.3% of all 505 runs done | time left ~10h 06m | est. finish Mon 2026-12-21 04:30
+[18:24:20] DONE L=100 gelu init=gelu (sigma_w^2=2.155) seed7: acc=0.1000 grad-ratio init 8.9e+03 (pred 1) (2s)  95/180, left ~61m (est. Sun 19:25)
+    OVERALL  54.5% of all 505 runs done | time left ~10h 04m | est. finish Mon 2026-12-21 04:28
+[18:24:22] DONE L=100 gelu init=own (sigma_w^2=2.194) seed7: acc=0.1000 grad-ratio init 4.28e+04 (pred 4.42e+04) (2s)  96/180, left ~60m (est. Sun 19:24)
+    OVERALL  54.7% of all 505 runs done | time left ~10h 02m | est. finish Mon 2026-12-21 04:26
+[18:24:25] DONE L=100 skewgelu_1 init=balanced (sigma_w^2=2.292) seed7: acc=0.1000 grad-ratio init 3.72e+06 (pred 1) (2s)  97/180, left ~59m (est. Sun 19:23)
+    OVERALL  54.9% of all 505 runs done | time left ~10h 00m | est. finish Mon 2026-12-21 04:24
+[18:24:28] DONE L=100 skewgelu_1 init=gelu (sigma_w^2=2.155) seed7: acc=0.1000 grad-ratio init 7.14e+03 (pred 8.99e-78) (2s)  98/180, left ~58m (est. Sun 19:22)
+    OVERALL  55.0% of all 505 runs done | time left ~9h 57m | est. finish Mon 2026-12-21 04:22
+[18:24:30] DONE L=100 skewgelu_1 init=own (sigma_w^2=2.481) seed7: acc=0.1000 grad-ratio init 6.45e+09 (pred 4.59e+09) (2s)  99/180, left ~57m (est. Sun 19:21)
+    OVERALL  55.2% of all 505 runs done | time left ~9h 55m | est. finish Mon 2026-12-21 04:20
+[18:30:10] DONE L=200 skewgelu_-1 init=balanced (sigma_w^2=1.789) seed7: acc=0.1706 grad-ratio init 0.778 (pred 1) (339s)  100/180, left ~58m (est. Sun 19:28)
+    OVERALL  55.4% of all 505 runs done | time left ~10h 05m | est. finish Mon 2026-12-21 04:35
+[18:30:15] DONE L=200 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed7: acc=0.1000 grad-ratio init 1.23e+08 (pred 3.63e+07) (5s)  101/180, left ~57m (est. Sun 19:27)
+    OVERALL  55.6% of all 505 runs done | time left ~10h 03m | est. finish Mon 2026-12-21 04:33
+[18:35:57] DONE L=200 skewgelu_-1 init=own (sigma_w^2=1.809) seed7: acc=0.2335 grad-ratio init 7.32 (pred 7.39) (342s)  102/180, left ~57m (est. Sun 19:33)
+    OVERALL  55.8% of all 505 runs done | time left ~10h 12m | est. finish Mon 2026-12-21 04:48
+[18:36:02] DONE L=200 gelu init=balanced (sigma_w^2=2.155) seed7: acc=0.1000 grad-ratio init 4.85e+06 (pred 1) (4s)  103/180, left ~56m (est. Sun 19:33)
+    OVERALL  56.0% of all 505 runs done | time left ~10h 09m | est. finish Mon 2026-12-21 04:46
+[18:36:06] DONE L=200 gelu init=gelu (sigma_w^2=2.155) seed7: acc=0.1000 grad-ratio init 4.85e+06 (pred 1) (4s)  104/180, left ~56m (est. Sun 19:32)
+    OVERALL  56.2% of all 505 runs done | time left ~10h 07m | est. finish Mon 2026-12-21 04:43
+[18:36:11] DONE L=200 gelu init=own (sigma_w^2=2.194) seed7: acc=0.1000 grad-ratio init 1.34e+08 (pred 4.57e+08) (4s)  105/180, left ~55m (est. Sun 19:31)
+    OVERALL  56.4% of all 505 runs done | time left ~10h 05m | est. finish Mon 2026-12-21 04:42
+[18:36:16] DONE L=200 skewgelu_1 init=balanced (sigma_w^2=2.292) seed7: acc=0.1000 grad-ratio init 1.38e+12 (pred 1.01) (4s)  106/180, left ~54m (est. Sun 19:30)
+    OVERALL  56.6% of all 505 runs done | time left ~10h 03m | est. finish Mon 2026-12-21 04:40
+[18:36:21] DONE L=200 skewgelu_1 init=gelu (sigma_w^2=2.155) seed7: acc=0.1000 grad-ratio init 2.73e+06 (pred 7.83e-165) (4s)  107/180, left ~53m (est. Sun 19:29)
+    OVERALL  56.8% of all 505 runs done | time left ~10h 01m | est. finish Mon 2026-12-21 04:38
+[18:36:25] DONE L=200 skewgelu_1 init=own (sigma_w^2=2.481) seed7: acc=0.1000 grad-ratio init 3.93e+18 (pred 2.37e+12) (4s)  108/180, left ~52m (est. Sun 19:28)
+    OVERALL  57.0% of all 505 runs done | time left ~9h 59m | est. finish Mon 2026-12-21 04:36
+[18:37:10] DONE L=20 skewgelu_-1 init=balanced (sigma_w^2=1.808) seed8: acc=0.5242 grad-ratio init 1.04 (pred 1) (45s)  109/180, left ~51m (est. Sun 19:28)
+    OVERALL  57.2% of all 505 runs done | time left ~9h 59m | est. finish Mon 2026-12-21 04:36
+[18:37:56] DONE L=20 skewgelu_-1 init=gelu (sigma_w^2=2.110) seed8: acc=0.5185 grad-ratio init 13.1 (pred 11.2) (45s)  110/180, left ~51m (est. Sun 19:28)
+    OVERALL  57.4% of all 505 runs done | time left ~9h 58m | est. finish Mon 2026-12-21 04:36
+[18:38:40] DONE L=20 skewgelu_-1 init=own (sigma_w^2=1.809) seed8: acc=0.5291 grad-ratio init 1.05 (pred 1.01) (44s)  111/180, left ~50m (est. Sun 19:28)
+    OVERALL  57.6% of all 505 runs done | time left ~9h 57m | est. finish Mon 2026-12-21 04:36
+[18:39:20] DONE L=20 gelu init=balanced (sigma_w^2=2.110) seed8: acc=0.5247 grad-ratio init 3.03 (pred 1) (39s)  112/180, left ~49m (est. Sun 19:28)
+    OVERALL  57.8% of all 505 runs done | time left ~9h 56m | est. finish Mon 2026-12-21 04:36
+[18:40:00] DONE L=20 gelu init=gelu (sigma_w^2=2.110) seed8: acc=0.5247 grad-ratio init 3.03 (pred 1) (40s)  113/180, left ~48m (est. Sun 19:28)
+    OVERALL  58.0% of all 505 runs done | time left ~9h 55m | est. finish Mon 2026-12-21 04:35
+[18:40:40] DONE L=20 gelu init=own (sigma_w^2=2.194) seed8: acc=0.5166 grad-ratio init 7.67 (pred 5.67) (40s)  114/180, left ~48m (est. Sun 19:28)
+    OVERALL  58.2% of all 505 runs done | time left ~9h 55m | est. finish Mon 2026-12-21 04:35
+[18:41:23] DONE L=20 skewgelu_1 init=balanced (sigma_w^2=2.269) seed8: acc=0.4886 grad-ratio init 20.9 (pred 1) (43s)  115/180, left ~47m (est. Sun 19:28)
+    OVERALL  58.4% of all 505 runs done | time left ~9h 54m | est. finish Mon 2026-12-21 04:35
+[18:42:07] DONE L=20 skewgelu_1 init=gelu (sigma_w^2=2.110) seed8: acc=0.4853 grad-ratio init 2.71 (pred 1.98e-09) (43s)  116/180, left ~46m (est. Sun 19:28)
+    OVERALL  58.6% of all 505 runs done | time left ~9h 53m | est. finish Mon 2026-12-21 04:35
+[18:42:52] DONE L=20 skewgelu_1 init=own (sigma_w^2=2.481) seed8: acc=0.4411 grad-ratio init 93.5 (pred 77.2) (45s)  117/180, left ~45m (est. Sun 19:28)
+    OVERALL  58.8% of all 505 runs done | time left ~9h 52m | est. finish Mon 2026-12-21 04:35
+[18:44:29] DONE L=50 skewgelu_-1 init=balanced (sigma_w^2=1.799) seed8: acc=0.4868 grad-ratio init 1.01 (pred 1) (96s)  118/180, left ~45m (est. Sun 19:29)
+    OVERALL  59.0% of all 505 runs done | time left ~9h 53m | est. finish Mon 2026-12-21 04:37
+[18:44:30] DONE L=50 skewgelu_-1 init=gelu (sigma_w^2=2.150) seed8: acc=0.1000 grad-ratio init 435 (pred 336) (1s)  119/180, left ~44m (est. Sun 19:28)
+    OVERALL  59.2% of all 505 runs done | time left ~9h 51m | est. finish Mon 2026-12-21 04:36
+[18:46:10] DONE L=50 skewgelu_-1 init=own (sigma_w^2=1.809) seed8: acc=0.4857 grad-ratio init 1.31 (pred 1.29) (99s)  120/180, left ~43m (est. Sun 19:30)
+    OVERALL  59.4% of all 505 runs done | time left ~9h 52m | est. finish Mon 2026-12-21 04:38
+[18:47:34] DONE L=50 gelu init=balanced (sigma_w^2=2.150) seed8: acc=0.3254 grad-ratio init 73.2 (pred 1) (83s)  121/180, left ~43m (est. Sun 19:30)
+    OVERALL  59.6% of all 505 runs done | time left ~9h 52m | est. finish Mon 2026-12-21 04:40
+[18:48:55] DONE L=50 gelu init=gelu (sigma_w^2=2.150) seed8: acc=0.3254 grad-ratio init 73.2 (pred 1) (81s)  122/180, left ~42m (est. Sun 19:31)
+    OVERALL  59.8% of all 505 runs done | time left ~9h 52m | est. finish Mon 2026-12-21 04:41
+[18:48:57] DONE L=50 gelu init=own (sigma_w^2=2.194) seed8: acc=0.1000 grad-ratio init 203 (pred 166) (1s)  123/180, left ~41m (est. Sun 19:30)
+    OVERALL  60.0% of all 505 runs done | time left ~9h 50m | est. finish Mon 2026-12-21 04:39
+[18:48:58] DONE L=50 skewgelu_1 init=balanced (sigma_w^2=2.292) seed8: acc=0.1000 grad-ratio init 2.15e+03 (pred 1) (1s)  124/180, left ~40m (est. Sun 19:29)
+    OVERALL  60.2% of all 505 runs done | time left ~9h 48m | est. finish Mon 2026-12-21 04:37
+[18:50:30] DONE L=50 skewgelu_1 init=gelu (sigma_w^2=2.150) seed8: acc=0.1000 grad-ratio init 113 (pred 1.98e-34) (91s)  125/180, left ~40m (est. Sun 19:30)
+    OVERALL  60.4% of all 505 runs done | time left ~9h 49m | est. finish Mon 2026-12-21 04:39
+[18:50:31] DONE L=50 skewgelu_1 init=own (sigma_w^2=2.481) seed8: acc=0.1000 grad-ratio init 8.5e+04 (pred 9.64e+04) (1s)  126/180, left ~39m (est. Sun 19:30)
+    OVERALL  60.6% of all 505 runs done | time left ~9h 47m | est. finish Mon 2026-12-21 04:38
+[18:50:35] DONE L=100 skewgelu_-1 init=balanced (sigma_w^2=1.794) seed8: acc=0.1000 grad-ratio init 1.14 (pred 1) (3s)  127/180, left ~38m (est. Sun 19:29)
+    OVERALL  60.8% of all 505 runs done | time left ~9h 45m | est. finish Mon 2026-12-21 04:36
+[18:50:38] DONE L=100 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed8: acc=0.1000 grad-ratio init 2.05e+04 (pred 2.07e+04) (2s)  128/180, left ~37m (est. Sun 19:28)
+    OVERALL  61.0% of all 505 runs done | time left ~9h 44m | est. finish Mon 2026-12-21 04:34
+[18:53:34] DONE L=100 skewgelu_-1 init=own (sigma_w^2=1.809) seed8: acc=0.2764 grad-ratio init 2.22 (pred 2.19) (176s)  129/180, left ~37m (est. Sun 19:31)
+    OVERALL  61.2% of all 505 runs done | time left ~9h 46m | est. finish Mon 2026-12-21 04:39
+[18:53:36] DONE L=100 gelu init=balanced (sigma_w^2=2.155) seed8: acc=0.1000 grad-ratio init 3.03e+03 (pred 1) (2s)  130/180, left ~36m (est. Sun 19:30)
+    OVERALL  61.4% of all 505 runs done | time left ~9h 44m | est. finish Mon 2026-12-21 04:38
+[18:53:39] DONE L=100 gelu init=gelu (sigma_w^2=2.155) seed8: acc=0.1000 grad-ratio init 3.03e+03 (pred 1) (2s)  131/180, left ~35m (est. Sun 19:29)
+    OVERALL  61.6% of all 505 runs done | time left ~9h 43m | est. finish Mon 2026-12-21 04:36
+[18:53:42] DONE L=100 gelu init=own (sigma_w^2=2.194) seed8: acc=0.1000 grad-ratio init 1.63e+04 (pred 4.42e+04) (2s)  132/180, left ~34m (est. Sun 19:28)
+    OVERALL  61.8% of all 505 runs done | time left ~9h 41m | est. finish Mon 2026-12-21 04:35
+[18:53:44] DONE L=100 skewgelu_1 init=balanced (sigma_w^2=2.292) seed8: acc=0.1000 grad-ratio init 2.77e+06 (pred 1) (2s)  133/180, left ~34m (est. Sun 19:27)
+    OVERALL  62.0% of all 505 runs done | time left ~9h 39m | est. finish Mon 2026-12-21 04:33
+[18:53:47] DONE L=100 skewgelu_1 init=gelu (sigma_w^2=2.155) seed8: acc=0.1000 grad-ratio init 3.2e+03 (pred 8.99e-78) (2s)  134/180, left ~33m (est. Sun 19:27)
+    OVERALL  62.2% of all 505 runs done | time left ~9h 38m | est. finish Mon 2026-12-21 04:31
+[18:53:49] DONE L=100 skewgelu_1 init=own (sigma_w^2=2.481) seed8: acc=0.1000 grad-ratio init 3.18e+09 (pred 4.59e+09) (2s)  135/180, left ~32m (est. Sun 19:26)
+    OVERALL  62.4% of all 505 runs done | time left ~9h 36m | est. finish Mon 2026-12-21 04:30
+[18:59:27] DONE L=200 skewgelu_-1 init=balanced (sigma_w^2=1.789) seed8: acc=0.1000 grad-ratio init 0.802 (pred 1) (337s)  136/180, left ~32m (est. Sun 19:31)
+    OVERALL  62.6% of all 505 runs done | time left ~9h 41m | est. finish Mon 2026-12-21 04:41
+[18:59:32] DONE L=200 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed8: acc=0.1000 grad-ratio init 6.51e+07 (pred 3.63e+07) (5s)  137/180, left ~31m (est. Sun 19:31)
+    OVERALL  62.8% of all 505 runs done | time left ~9h 40m | est. finish Mon 2026-12-21 04:39
+[19:05:11] DONE L=200 skewgelu_-1 init=own (sigma_w^2=1.809) seed8: acc=0.2184 grad-ratio init 6.82 (pred 7.39) (338s)  138/180, left ~31m (est. Sun 19:36)
+    OVERALL  63.0% of all 505 runs done | time left ~9h 45m | est. finish Mon 2026-12-21 04:50
+[19:05:15] DONE L=200 gelu init=balanced (sigma_w^2=2.155) seed8: acc=0.1000 grad-ratio init 3.39e+07 (pred 1) (4s)  139/180, left ~30m (est. Sun 19:35)
+    OVERALL  63.2% of all 505 runs done | time left ~9h 43m | est. finish Mon 2026-12-21 04:48
+[19:05:20] DONE L=200 gelu init=gelu (sigma_w^2=2.155) seed8: acc=0.1000 grad-ratio init 3.39e+07 (pred 1) (4s)  140/180, left ~29m (est. Sun 19:35)
+    OVERALL  63.4% of all 505 runs done | time left ~9h 42m | est. finish Mon 2026-12-21 04:47
+[19:05:25] DONE L=200 gelu init=own (sigma_w^2=2.194) seed8: acc=0.1000 grad-ratio init 3.46e+08 (pred 4.57e+08) (4s)  141/180, left ~29m (est. Sun 19:34)
+    OVERALL  63.6% of all 505 runs done | time left ~9h 40m | est. finish Mon 2026-12-21 04:45
+[19:05:30] DONE L=200 skewgelu_1 init=balanced (sigma_w^2=2.292) seed8: acc=0.1000 grad-ratio init 2.4e+12 (pred 1.01) (4s)  142/180, left ~28m (est. Sun 19:33)
+    OVERALL  63.8% of all 505 runs done | time left ~9h 38m | est. finish Mon 2026-12-21 04:44
+[19:05:34] DONE L=200 skewgelu_1 init=gelu (sigma_w^2=2.155) seed8: acc=0.1000 grad-ratio init 9.11e+06 (pred 7.83e-165) (4s)  143/180, left ~27m (est. Sun 19:32)
+    OVERALL  64.0% of all 505 runs done | time left ~9h 37m | est. finish Mon 2026-12-21 04:43
+[19:05:39] DONE L=200 skewgelu_1 init=own (sigma_w^2=2.481) seed8: acc=0.1000 grad-ratio init 7.96e+18 (pred 2.37e+12) (4s)  144/180, left ~26m (est. Sun 19:32)
+    OVERALL  64.2% of all 505 runs done | time left ~9h 35m | est. finish Mon 2026-12-21 04:41
+[19:06:25] DONE L=20 skewgelu_-1 init=balanced (sigma_w^2=1.808) seed9: acc=0.5291 grad-ratio init 1.02 (pred 1) (46s)  145/180, left ~25m (est. Sun 19:32)
+    OVERALL  64.4% of all 505 runs done | time left ~9h 35m | est. finish Mon 2026-12-21 04:41
+[19:07:11] DONE L=20 skewgelu_-1 init=gelu (sigma_w^2=2.110) seed9: acc=0.5154 grad-ratio init 12.6 (pred 11.2) (45s)  146/180, left ~25m (est. Sun 19:32)
+    OVERALL  64.6% of all 505 runs done | time left ~9h 34m | est. finish Mon 2026-12-21 04:41
+[19:07:58] DONE L=20 skewgelu_-1 init=own (sigma_w^2=1.809) seed9: acc=0.5246 grad-ratio init 1.03 (pred 1.01) (46s)  147/180, left ~24m (est. Sun 19:32)
+    OVERALL  64.8% of all 505 runs done | time left ~9h 33m | est. finish Mon 2026-12-21 04:41
+[19:08:37] DONE L=20 gelu init=balanced (sigma_w^2=2.110) seed9: acc=0.5225 grad-ratio init 2.61 (pred 1) (39s)  148/180, left ~23m (est. Sun 19:32)
+    OVERALL  65.0% of all 505 runs done | time left ~9h 32m | est. finish Mon 2026-12-21 04:41
+[19:09:17] DONE L=20 gelu init=gelu (sigma_w^2=2.110) seed9: acc=0.5225 grad-ratio init 2.61 (pred 1) (39s)  149/180, left ~22m (est. Sun 19:32)
+    OVERALL  65.1% of all 505 runs done | time left ~9h 31m | est. finish Mon 2026-12-21 04:41
+[19:09:56] DONE L=20 gelu init=own (sigma_w^2=2.194) seed9: acc=0.5229 grad-ratio init 6.72 (pred 5.67) (39s)  150/180, left ~22m (est. Sun 19:32)
+    OVERALL  65.3% of all 505 runs done | time left ~9h 31m | est. finish Mon 2026-12-21 04:41
+[19:10:40] DONE L=20 skewgelu_1 init=balanced (sigma_w^2=2.269) seed9: acc=0.1000 grad-ratio init 16.4 (pred 1) (43s)  151/180, left ~21m (est. Sun 19:32)
+    OVERALL  65.5% of all 505 runs done | time left ~9h 30m | est. finish Mon 2026-12-21 04:40
+[19:11:22] DONE L=20 skewgelu_1 init=gelu (sigma_w^2=2.110) seed9: acc=0.4911 grad-ratio init 2.93 (pred 1.98e-09) (41s)  152/180, left ~20m (est. Sun 19:32)
+    OVERALL  65.7% of all 505 runs done | time left ~9h 29m | est. finish Mon 2026-12-21 04:40
+[19:12:04] DONE L=20 skewgelu_1 init=own (sigma_w^2=2.481) seed9: acc=0.4627 grad-ratio init 82.7 (pred 77.2) (42s)  153/180, left ~19m (est. Sun 19:31)
+    OVERALL  65.9% of all 505 runs done | time left ~9h 28m | est. finish Mon 2026-12-21 04:40
+[19:13:40] DONE L=50 skewgelu_-1 init=balanced (sigma_w^2=1.799) seed9: acc=0.4924 grad-ratio init 1.07 (pred 1) (96s)  154/180, left ~19m (est. Sun 19:32)
+    OVERALL  66.1% of all 505 runs done | time left ~9h 28m | est. finish Mon 2026-12-21 04:42
+[19:13:42] DONE L=50 skewgelu_-1 init=gelu (sigma_w^2=2.150) seed9: acc=0.1000 grad-ratio init 622 (pred 336) (1s)  155/180, left ~18m (est. Sun 19:32)
+    OVERALL  66.3% of all 505 runs done | time left ~9h 27m | est. finish Mon 2026-12-21 04:41
+[19:15:17] DONE L=50 skewgelu_-1 init=own (sigma_w^2=1.809) seed9: acc=0.4867 grad-ratio init 1.38 (pred 1.29) (95s)  156/180, left ~17m (est. Sun 19:33)
+    OVERALL  66.5% of all 505 runs done | time left ~9h 27m | est. finish Mon 2026-12-21 04:42
+[19:16:40] DONE L=50 gelu init=balanced (sigma_w^2=2.150) seed9: acc=0.3056 grad-ratio init 103 (pred 1) (82s)  157/180, left ~17m (est. Sun 19:33)
+    OVERALL  66.7% of all 505 runs done | time left ~9h 27m | est. finish Mon 2026-12-21 04:43
+[19:18:02] DONE L=50 gelu init=gelu (sigma_w^2=2.150) seed9: acc=0.3056 grad-ratio init 103 (pred 1) (81s)  158/180, left ~16m (est. Sun 19:34)
+    OVERALL  66.9% of all 505 runs done | time left ~9h 26m | est. finish Mon 2026-12-21 04:44
+[19:18:05] DONE L=50 gelu init=own (sigma_w^2=2.194) seed9: acc=0.1000 grad-ratio init 279 (pred 166) (2s)  159/180, left ~15m (est. Sun 19:33)
+    OVERALL  67.1% of all 505 runs done | time left ~9h 25m | est. finish Mon 2026-12-21 04:43
+[19:18:06] DONE L=50 skewgelu_1 init=balanced (sigma_w^2=2.292) seed9: acc=0.1000 grad-ratio init 3.22e+03 (pred 1) (1s)  160/180, left ~14m (est. Sun 19:32)
+    OVERALL  67.3% of all 505 runs done | time left ~9h 24m | est. finish Mon 2026-12-21 04:42
+[19:19:35] DONE L=50 skewgelu_1 init=gelu (sigma_w^2=2.150) seed9: acc=0.1000 grad-ratio init 160 (pred 1.98e-34) (89s)  161/180, left ~14m (est. Sun 19:33)
+    OVERALL  67.5% of all 505 runs done | time left ~9h 23m | est. finish Mon 2026-12-21 04:43
+[19:19:37] DONE L=50 skewgelu_1 init=own (sigma_w^2=2.481) seed9: acc=0.1000 grad-ratio init 1.06e+05 (pred 9.64e+04) (1s)  162/180, left ~13m (est. Sun 19:32)
+    OVERALL  67.7% of all 505 runs done | time left ~9h 22m | est. finish Mon 2026-12-21 04:42
+[19:22:32] DONE L=100 skewgelu_-1 init=balanced (sigma_w^2=1.794) seed9: acc=0.3107 grad-ratio init 0.74 (pred 1) (175s)  163/180, left ~12m (est. Sun 19:35)
+    OVERALL  67.9% of all 505 runs done | time left ~9h 23m | est. finish Mon 2026-12-21 04:46
+[19:22:35] DONE L=100 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed9: acc=0.1000 grad-ratio init 2.14e+04 (pred 2.07e+04) (2s)  164/180, left ~11m (est. Sun 19:34)
+    OVERALL  68.1% of all 505 runs done | time left ~9h 22m | est. finish Mon 2026-12-21 04:44
+[19:25:31] DONE L=100 skewgelu_-1 init=own (sigma_w^2=1.809) seed9: acc=0.2733 grad-ratio init 1.99 (pred 2.19) (176s)  165/180, left ~11m (est. Sun 19:36)
+    OVERALL  68.3% of all 505 runs done | time left ~9h 23m | est. finish Mon 2026-12-21 04:48
+[19:25:34] DONE L=100 gelu init=balanced (sigma_w^2=2.155) seed9: acc=0.1000 grad-ratio init 3.51e+03 (pred 1) (2s)  166/180, left ~10m (est. Sun 19:36)
+    OVERALL  68.5% of all 505 runs done | time left ~9h 21m | est. finish Mon 2026-12-21 04:47
+[19:25:36] DONE L=100 gelu init=gelu (sigma_w^2=2.155) seed9: acc=0.1000 grad-ratio init 3.51e+03 (pred 1) (2s)  167/180, left ~9m (est. Sun 19:35)
+    OVERALL  68.7% of all 505 runs done | time left ~9h 20m | est. finish Mon 2026-12-21 04:46
+[19:25:39] DONE L=100 gelu init=own (sigma_w^2=2.194) seed9: acc=0.1000 grad-ratio init 1.91e+04 (pred 4.42e+04) (2s)  168/180, left ~8m (est. Sun 19:34)
+    OVERALL  68.9% of all 505 runs done | time left ~9h 19m | est. finish Mon 2026-12-21 04:44
+[19:25:42] DONE L=100 skewgelu_1 init=balanced (sigma_w^2=2.292) seed9: acc=0.1000 grad-ratio init 1.38e+06 (pred 1) (2s)  169/180, left ~8m (est. Sun 19:33)
+    OVERALL  69.1% of all 505 runs done | time left ~9h 17m | est. finish Mon 2026-12-21 04:43
+[19:25:44] DONE L=100 skewgelu_1 init=gelu (sigma_w^2=2.155) seed9: acc=0.1000 grad-ratio init 6.61e+03 (pred 8.99e-78) (2s)  170/180, left ~7m (est. Sun 19:33)
+    OVERALL  69.3% of all 505 runs done | time left ~9h 16m | est. finish Mon 2026-12-21 04:42
+[19:25:47] DONE L=100 skewgelu_1 init=own (sigma_w^2=2.481) seed9: acc=0.1000 grad-ratio init 2.22e+09 (pred 4.59e+09) (2s)  171/180, left ~6m (est. Sun 19:32)
+    OVERALL  69.5% of all 505 runs done | time left ~9h 15m | est. finish Mon 2026-12-21 04:40
+[19:31:25] DONE L=200 skewgelu_-1 init=balanced (sigma_w^2=1.789) seed9: acc=0.2234 grad-ratio init 1.18 (pred 1) (338s)  172/180, left ~6m (est. Sun 19:37)
+    OVERALL  69.7% of all 505 runs done | time left ~9h 18m | est. finish Mon 2026-12-21 04:49
+[19:31:30] DONE L=200 skewgelu_-1 init=gelu (sigma_w^2=2.155) seed9: acc=0.1000 grad-ratio init 3.48e+08 (pred 3.63e+07) (5s)  173/180, left ~5m (est. Sun 19:36)
+    OVERALL  69.9% of all 505 runs done | time left ~9h 16m | est. finish Mon 2026-12-21 04:48
+[19:31:36] DONE L=200 skewgelu_-1 init=own (sigma_w^2=1.809) seed9: acc=0.1000 grad-ratio init 6.92 (pred 7.39) (6s)  174/180, left ~4m (est. Sun 19:36)
+    OVERALL  70.1% of all 505 runs done | time left ~9h 15m | est. finish Mon 2026-12-21 04:47
+[19:31:41] DONE L=200 gelu init=balanced (sigma_w^2=2.155) seed9: acc=0.1000 grad-ratio init 4.77e+07 (pred 1) (4s)  175/180, left ~3m (est. Sun 19:35)
+    OVERALL  70.3% of all 505 runs done | time left ~9h 14m | est. finish Mon 2026-12-21 04:45
+[19:31:46] DONE L=200 gelu init=gelu (sigma_w^2=2.155) seed9: acc=0.1000 grad-ratio init 4.77e+07 (pred 1) (4s)  176/180, left ~2m (est. Sun 19:34)
+    OVERALL  70.5% of all 505 runs done | time left ~9h 13m | est. finish Mon 2026-12-21 04:44
+[19:31:50] DONE L=200 gelu init=own (sigma_w^2=2.194) seed9: acc=0.1000 grad-ratio init 1.35e+09 (pred 4.57e+08) (4s)  177/180, left ~2m (est. Sun 19:34)
+    OVERALL  70.7% of all 505 runs done | time left ~9h 11m | est. finish Mon 2026-12-21 04:43
+[19:31:55] DONE L=200 skewgelu_1 init=balanced (sigma_w^2=2.292) seed9: acc=0.1000 grad-ratio init 9.32e+12 (pred 1.01) (4s)  178/180, left ~1m (est. Sun 19:33)
+    OVERALL  70.9% of all 505 runs done | time left ~9h 10m | est. finish Mon 2026-12-21 04:42
+[19:32:00] DONE L=200 skewgelu_1 init=gelu (sigma_w^2=2.155) seed9: acc=0.1000 grad-ratio init 5.56e+07 (pred 7.83e-165) (4s)  179/180, left ~0m (est. Sun 19:32)
+    OVERALL  71.1% of all 505 runs done | time left ~9h 09m | est. finish Mon 2026-12-21 04:41
+[19:32:04] DONE L=200 skewgelu_1 init=own (sigma_w^2=2.481) seed9: acc=0.1000 grad-ratio init 4.81e+19 (pred 2.37e+12) (4s)  180/180, left ~0m (est. Sun 19:32)
+    OVERALL  71.3% of all 505 runs done | time left ~9h 08m | est. finish Mon 2026-12-21 04:40
+
+ depth  activation     init  n  acc_mean  acc_std  grad_ratio_med  grad_ratio_pred
+    20        gelu balanced 10   0.51943 0.004588    2.130528e+00     1.000000e+00
+    20        gelu     gelu 10   0.51943 0.004588    2.130528e+00     1.000000e+00
+    20        gelu      own 10   0.51593 0.007344    5.939627e+00     5.669076e+00
+    20 skewgelu_-1 balanced 10   0.52269 0.004568    1.032604e+00     1.000000e+00
+    20 skewgelu_-1     gelu 10   0.51528 0.007680    1.248320e+01     1.121725e+01
+    20 skewgelu_-1      own 10   0.52264 0.005480    1.044476e+00     1.011548e+00
+    20  skewgelu_1 balanced 10   0.45240 0.124158    1.419990e+01     1.000000e+00
+    20  skewgelu_1     gelu 10   0.45670 0.125464    2.158619e+00     1.977349e-09
+    20  skewgelu_1      own 10   0.45458 0.022673    7.945885e+01     7.719583e+01
+    50        gelu balanced 10   0.20411 0.117084    5.843810e+01     1.000000e+00
+    50        gelu     gelu 10   0.20411 0.117084    5.843810e+01     1.000000e+00
+    50        gelu      own 10   0.17919 0.105924    1.737629e+02     1.659961e+02
+    50 skewgelu_-1 balanced 10   0.48528 0.007949    9.855364e-01     1.000000e+00
+    50 skewgelu_-1     gelu 10   0.11049 0.033172    5.339222e+02     3.364705e+02
+    50 skewgelu_-1      own 10   0.48206 0.011685    1.274374e+00     1.294063e+00
+    50  skewgelu_1 balanced 10   0.10000 0.000000    2.033494e+03     1.000000e+00
+    50  skewgelu_1     gelu 10   0.10000 0.000000    8.679394e+01     1.978468e-34
+    50  skewgelu_1      own 10   0.10000 0.000000    6.468506e+04     9.644785e+04
+   100        gelu balanced 10   0.10000 0.000000    5.132355e+03     1.000000e+00
+   100        gelu     gelu 10   0.10000 0.000000    5.132355e+03     1.000000e+00
+   100        gelu      own 10   0.10000 0.000000    1.957187e+04     4.415734e+04
+   100 skewgelu_-1 balanced 10   0.21705 0.083344    9.318089e-01     1.000000e+00
+   100 skewgelu_-1     gelu 10   0.10000 0.000000    3.769636e+04     2.068296e+04
+   100 skewgelu_-1      own 10   0.24046 0.085321    1.985678e+00     2.191164e+00
+   100  skewgelu_1 balanced 10   0.10000 0.000000    2.168515e+06     1.000000e+00
+   100  skewgelu_1     gelu 10   0.10000 0.000000    4.925424e+03     8.990142e-78
+   100  skewgelu_1      own 10   0.10000 0.000000    3.636343e+09     4.586431e+09
+   200        gelu balanced 10   0.10000 0.000000    1.413050e+07     1.000000e+00
+   200        gelu     gelu 10   0.10000 0.000000    1.413050e+07     1.000000e+00
+   200        gelu      own 10   0.10000 0.000000    3.384619e+08     4.567988e+08
+   200 skewgelu_-1 balanced 10   0.18201 0.063400    8.502850e-01     1.000000e+00
+   200 skewgelu_-1     gelu 10   0.10000 0.000000    8.137982e+07     3.631791e+07
+   200 skewgelu_-1      own 10   0.12519 0.053224    6.779994e+00     7.390480e+00
+   200  skewgelu_1 balanced 10   0.10000 0.000000    2.593150e+12     1.012088e+00
+   200  skewgelu_1     gelu 10   0.10000 0.000000    1.254304e+07    7.832494e-165
+   200  skewgelu_1      own 10   0.10000 0.000000    7.913748e+18     2.367231e+12
+
+# 2026-12-20T19:32:05.545769
+# C:\Users\DrTha\AppData\Local\Programs\Python\Python312\python.exe -u C:\Users\DrTha\SkewGELU\scripts\skewgelu_depth.py --outdir C:\Users\DrTha\SkewGELU\results\results_depth --seeds 10 --activations skewgelu_-0.5 --inits balanced gelu own --data-root C:\Users\DrTha\SkewGELU\scripts\..\data
+device = cuda | outdir = C:\Users\DrTha\SkewGELU\results\results_depth | started 2026-12-20 19:32:08
+Files already downloaded and verified
+Files already downloaded and verified
+120 runs (0 done)
+[19:33:34] DONE L=20 skewgelu_-0.5 init=balanced (sigma_w^2=1.945) seed0: acc=0.5273 grad-ratio init 0.84 (pred 1) (83s)  1/120, left ~87m (est. Sun 21:01)
+    OVERALL  71.5% of all 505 runs done | time left ~9h 07m | est. finish Mon 2026-12-21 04:41
+[19:34:56] DONE L=20 skewgelu_-0.5 init=gelu (sigma_w^2=2.110) seed0: acc=0.5207 grad-ratio init 5.76 (pred 6.59) (82s)  2/120, left ~87m (est. Sun 21:02)
+    OVERALL  71.7% of all 505 runs done | time left ~9h 07m | est. finish Mon 2026-12-21 04:42
+[19:36:14] DONE L=20 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed0: acc=0.5272 grad-ratio init 0.88 (pred 1.05) (78s)  3/120, left ~86m (est. Sun 21:03)
+    OVERALL  71.9% of all 505 runs done | time left ~9h 07m | est. finish Mon 2026-12-21 04:43
+[19:39:14] DONE L=50 skewgelu_-0.5 init=balanced (sigma_w^2=1.997) seed0: acc=0.5115 grad-ratio init 1.41 (pred 1) (180s)  4/120, left ~86m (est. Sun 21:06)
+    OVERALL  72.1% of all 505 runs done | time left ~9h 07m | est. finish Mon 2026-12-21 04:46
+[19:39:39] DONE L=50 skewgelu_-0.5 init=gelu (sigma_w^2=2.150) seed0: acc=0.1000 grad-ratio init 221 (pred 195) (25s)  5/120, left ~86m (est. Sun 21:05)
+    OVERALL  72.3% of all 505 runs done | time left ~9h 06m | est. finish Mon 2026-12-21 04:46
+[19:42:29] DONE L=50 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed0: acc=0.5128 grad-ratio init 0.0334 (pred 0.0186) (169s)  6/120, left ~85m (est. Sun 21:08)
+    OVERALL  72.5% of all 505 runs done | time left ~9h 07m | est. finish Mon 2026-12-21 04:49
+[19:43:23] DONE L=100 skewgelu_-0.5 init=balanced (sigma_w^2=2.029) seed0: acc=0.1000 grad-ratio init 11.8 (pred 1) (54s)  7/120, left ~85m (est. Sun 21:08)
+    OVERALL  72.7% of all 505 runs done | time left ~9h 06m | est. finish Mon 2026-12-21 04:49
+[19:44:11] DONE L=100 skewgelu_-0.5 init=gelu (sigma_w^2=2.155) seed0: acc=0.1000 grad-ratio init 3.2e+04 (pred 1.76e+04) (47s)  8/120, left ~84m (est. Sun 21:08)
+    OVERALL  72.9% of all 505 runs done | time left ~9h 05m | est. finish Mon 2026-12-21 04:49
+[19:45:27] DONE L=100 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed0: acc=0.1000 grad-ratio init 1.3e-06 (pred 7.67e-07) (76s)  9/120, left ~83m (est. Sun 21:09)
+    OVERALL  73.1% of all 505 runs done | time left ~9h 05m | est. finish Mon 2026-12-21 04:50
+[19:47:03] DONE L=200 skewgelu_-0.5 init=balanced (sigma_w^2=2.041) seed0: acc=0.1000 grad-ratio init 6.52e+04 (pred 1) (95s)  10/120, left ~83m (est. Sun 21:10)
+    OVERALL  73.3% of all 505 runs done | time left ~9h 04m | est. finish Mon 2026-12-21 04:51
+[19:48:37] DONE L=200 skewgelu_-0.5 init=gelu (sigma_w^2=2.155) seed0: acc=0.1000 grad-ratio init 9.68e+07 (pred 3.08e+07) (94s)  11/120, left ~82m (est. Sun 21:11)
+    OVERALL  73.5% of all 505 runs done | time left ~9h 04m | est. finish Mon 2026-12-21 04:53
+[19:59:33] DONE L=200 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed0: acc=0.1000 grad-ratio init 1.11e-12 (pred 1.26e-15) (656s)  12/120, left ~85m (est. Sun 21:24)
+    OVERALL  73.7% of all 505 runs done | time left ~9h 09m | est. finish Mon 2026-12-21 05:08
+[20:00:53] DONE L=20 skewgelu_-0.5 init=balanced (sigma_w^2=1.945) seed1: acc=0.5169 grad-ratio init 0.967 (pred 1) (79s)  13/120, left ~84m (est. Sun 21:25)
+    OVERALL  73.9% of all 505 runs done | time left ~9h 08m | est. finish Mon 2026-12-21 05:09
+[20:02:09] DONE L=20 skewgelu_-0.5 init=gelu (sigma_w^2=2.110) seed1: acc=0.5067 grad-ratio init 7.42 (pred 6.59) (76s)  14/120, left ~83m (est. Sun 21:25)
+    OVERALL  74.1% of all 505 runs done | time left ~9h 08m | est. finish Mon 2026-12-21 05:10
+[20:03:27] DONE L=20 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed1: acc=0.5256 grad-ratio init 1.01 (pred 1.05) (77s)  15/120, left ~83m (est. Sun 21:26)
+    OVERALL  74.3% of all 505 runs done | time left ~9h 07m | est. finish Mon 2026-12-21 05:11
+[20:06:20] DONE L=50 skewgelu_-0.5 init=balanced (sigma_w^2=1.997) seed1: acc=0.5150 grad-ratio init 1.93 (pred 1) (173s)  16/120, left ~82m (est. Sun 21:29)
+    OVERALL  74.5% of all 505 runs done | time left ~9h 07m | est. finish Mon 2026-12-21 05:14
+[20:06:34] DONE L=50 skewgelu_-0.5 init=gelu (sigma_w^2=2.150) seed1: acc=0.1000 grad-ratio init 147 (pred 195) (14s)  17/120, left ~81m (est. Sun 21:28)
+    OVERALL  74.7% of all 505 runs done | time left ~9h 06m | est. finish Mon 2026-12-21 05:13
+[20:09:26] DONE L=50 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed1: acc=0.5126 grad-ratio init 0.135 (pred 0.0186) (171s)  18/120, left ~81m (est. Sun 21:31)
+    OVERALL  74.9% of all 505 runs done | time left ~9h 06m | est. finish Mon 2026-12-21 05:16
+[20:09:54] DONE L=100 skewgelu_-0.5 init=balanced (sigma_w^2=2.029) seed1: acc=0.1000 grad-ratio init 217 (pred 1) (27s)  19/120, left ~80m (est. Sun 21:30)
+    OVERALL  75.0% of all 505 runs done | time left ~9h 05m | est. finish Mon 2026-12-21 05:15
+[20:10:21] DONE L=100 skewgelu_-0.5 init=gelu (sigma_w^2=2.155) seed1: acc=0.1000 grad-ratio init 2.13e+04 (pred 1.76e+04) (27s)  20/120, left ~79m (est. Sun 21:30)
+    OVERALL  75.2% of all 505 runs done | time left ~9h 04m | est. finish Mon 2026-12-21 05:15
+[20:15:51] DONE L=100 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed1: acc=0.2804 grad-ratio init 0.000278 (pred 7.67e-07) (329s)  21/120, left ~80m (est. Sun 21:36)
+    OVERALL  75.4% of all 505 runs done | time left ~9h 06m | est. finish Mon 2026-12-21 05:21
+[20:16:47] DONE L=200 skewgelu_-0.5 init=balanced (sigma_w^2=2.041) seed1: acc=0.1000 grad-ratio init 7.65e+03 (pred 1) (55s)  22/120, left ~79m (est. Sun 21:36)
+    OVERALL  75.6% of all 505 runs done | time left ~9h 05m | est. finish Mon 2026-12-21 05:22
+[20:17:42] DONE L=200 skewgelu_-0.5 init=gelu (sigma_w^2=2.155) seed1: acc=0.1000 grad-ratio init 1.47e+07 (pred 3.08e+07) (55s)  23/120, left ~78m (est. Sun 21:36)
+    OVERALL  75.8% of all 505 runs done | time left ~9h 04m | est. finish Mon 2026-12-21 05:22
+[20:28:36] DONE L=200 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed1: acc=0.1000 grad-ratio init 1.08e-14 (pred 1.26e-15) (653s)  24/120, left ~80m (est. Sun 21:49)
+    OVERALL  76.0% of all 505 runs done | time left ~9h 08m | est. finish Mon 2026-12-21 05:36
+[20:29:53] DONE L=20 skewgelu_-0.5 init=balanced (sigma_w^2=1.945) seed2: acc=0.5123 grad-ratio init 0.592 (pred 1) (77s)  25/120, left ~79m (est. Sun 21:49)
+    OVERALL  76.2% of all 505 runs done | time left ~9h 07m | est. finish Mon 2026-12-21 05:37
+[20:31:12] DONE L=20 skewgelu_-0.5 init=gelu (sigma_w^2=2.110) seed2: acc=0.5159 grad-ratio init 4.68 (pred 6.59) (79s)  26/120, left ~79m (est. Sun 21:50)
+    OVERALL  76.4% of all 505 runs done | time left ~9h 06m | est. finish Mon 2026-12-21 05:37
+[20:32:30] DONE L=20 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed2: acc=0.5175 grad-ratio init 0.621 (pred 1.05) (78s)  27/120, left ~78m (est. Sun 21:50)
+    OVERALL  76.6% of all 505 runs done | time left ~9h 05m | est. finish Mon 2026-12-21 05:38
+[20:35:25] DONE L=50 skewgelu_-0.5 init=balanced (sigma_w^2=1.997) seed2: acc=0.5126 grad-ratio init 0.348 (pred 1) (174s)  28/120, left ~77m (est. Sun 21:53)
+    OVERALL  76.8% of all 505 runs done | time left ~9h 05m | est. finish Mon 2026-12-21 05:41
+[20:38:18] DONE L=50 skewgelu_-0.5 init=gelu (sigma_w^2=2.150) seed2: acc=0.4969 grad-ratio init 132 (pred 195) (172s)  29/120, left ~77m (est. Sun 21:55)
+    OVERALL  77.0% of all 505 runs done | time left ~9h 05m | est. finish Mon 2026-12-21 05:43
+[20:41:09] DONE L=50 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed2: acc=0.5067 grad-ratio init 0.00809 (pred 0.0186) (171s)  30/120, left ~77m (est. Sun 21:58)
+    OVERALL  77.2% of all 505 runs done | time left ~9h 05m | est. finish Mon 2026-12-21 05:46
+[20:41:37] DONE L=100 skewgelu_-0.5 init=balanced (sigma_w^2=2.029) seed2: acc=0.1000 grad-ratio init 292 (pred 1) (28s)  31/120, left ~76m (est. Sun 21:57)
+    OVERALL  77.4% of all 505 runs done | time left ~9h 04m | est. finish Mon 2026-12-21 05:45
+[20:42:05] DONE L=100 skewgelu_-0.5 init=gelu (sigma_w^2=2.155) seed2: acc=0.1000 grad-ratio init 1.88e+04 (pred 1.76e+04) (27s)  32/120, left ~75m (est. Sun 21:57)
+    OVERALL  77.6% of all 505 runs done | time left ~9h 03m | est. finish Mon 2026-12-21 05:45
+[20:47:35] DONE L=100 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed2: acc=0.2567 grad-ratio init 0.0161 (pred 7.67e-07) (330s)  33/120, left ~75m (est. Sun 22:03)
+    OVERALL  77.8% of all 505 runs done | time left ~9h 04m | est. finish Mon 2026-12-21 05:51
+[20:48:30] DONE L=200 skewgelu_-0.5 init=balanced (sigma_w^2=2.041) seed2: acc=0.1000 grad-ratio init 2.4e+04 (pred 1) (55s)  34/120, left ~74m (est. Sun 22:03)
+    OVERALL  78.0% of all 505 runs done | time left ~9h 03m | est. finish Mon 2026-12-21 05:51
+[20:49:25] DONE L=200 skewgelu_-0.5 init=gelu (sigma_w^2=2.155) seed2: acc=0.1000 grad-ratio init 1.46e+07 (pred 3.08e+07) (55s)  35/120, left ~73m (est. Sun 22:03)
+    OVERALL  78.2% of all 505 runs done | time left ~9h 02m | est. finish Mon 2026-12-21 05:51
+[21:00:07] DONE L=200 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed2: acc=0.1000 grad-ratio init 7.42e-14 (pred 1.26e-15) (642s)  36/120, left ~74m (est. Sun 22:15)
+    OVERALL  78.4% of all 505 runs done | time left ~9h 04m | est. finish Mon 2026-12-21 06:04
+[21:01:26] DONE L=20 skewgelu_-0.5 init=balanced (sigma_w^2=1.945) seed3: acc=0.5223 grad-ratio init 1.21 (pred 1) (78s)  37/120, left ~74m (est. Sun 22:15)
+    OVERALL  78.6% of all 505 runs done | time left ~9h 03m | est. finish Mon 2026-12-21 06:05
+[21:02:43] DONE L=20 skewgelu_-0.5 init=gelu (sigma_w^2=2.110) seed3: acc=0.5249 grad-ratio init 6.83 (pred 6.59) (77s)  38/120, left ~73m (est. Sun 22:16)
+    OVERALL  78.8% of all 505 runs done | time left ~9h 02m | est. finish Mon 2026-12-21 06:05
+[21:04:02] DONE L=20 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed3: acc=0.5273 grad-ratio init 1.25 (pred 1.05) (78s)  39/120, left ~72m (est. Sun 22:16)
+    OVERALL  79.0% of all 505 runs done | time left ~9h 02m | est. finish Mon 2026-12-21 06:06
+[21:06:54] DONE L=50 skewgelu_-0.5 init=balanced (sigma_w^2=1.997) seed3: acc=0.5177 grad-ratio init 3.44 (pred 1) (172s)  40/120, left ~72m (est. Sun 22:18)
+    OVERALL  79.2% of all 505 runs done | time left ~9h 01m | est. finish Mon 2026-12-21 06:08
+[21:07:08] DONE L=50 skewgelu_-0.5 init=gelu (sigma_w^2=2.150) seed3: acc=0.1000 grad-ratio init 136 (pred 195) (14s)  41/120, left ~71m (est. Sun 22:18)
+    OVERALL  79.4% of all 505 runs done | time left ~9h 00m | est. finish Mon 2026-12-21 06:07
+[21:09:58] DONE L=50 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed3: acc=0.5100 grad-ratio init 0.234 (pred 0.0186) (169s)  42/120, left ~70m (est. Sun 22:20)
+    OVERALL  79.6% of all 505 runs done | time left ~8h 59m | est. finish Mon 2026-12-21 06:09
+[21:10:26] DONE L=100 skewgelu_-0.5 init=balanced (sigma_w^2=2.029) seed3: acc=0.1000 grad-ratio init 185 (pred 1) (27s)  43/120, left ~69m (est. Sun 22:19)
+    OVERALL  79.8% of all 505 runs done | time left ~8h 58m | est. finish Mon 2026-12-21 06:09
+[21:10:54] DONE L=100 skewgelu_-0.5 init=gelu (sigma_w^2=2.155) seed3: acc=0.1000 grad-ratio init 1.92e+04 (pred 1.76e+04) (27s)  44/120, left ~68m (est. Sun 22:19)
+    OVERALL  80.0% of all 505 runs done | time left ~8h 57m | est. finish Mon 2026-12-21 06:08
+[21:16:23] DONE L=100 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed3: acc=0.4005 grad-ratio init 0.000106 (pred 7.67e-07) (328s)  45/120, left ~68m (est. Sun 22:24)
+    OVERALL  80.2% of all 505 runs done | time left ~8h 57m | est. finish Mon 2026-12-21 06:14
+[21:17:18] DONE L=200 skewgelu_-0.5 init=balanced (sigma_w^2=2.041) seed3: acc=0.1000 grad-ratio init 3.3e+04 (pred 1) (55s)  46/120, left ~67m (est. Sun 22:24)
+    OVERALL  80.4% of all 505 runs done | time left ~8h 56m | est. finish Mon 2026-12-21 06:14
+[21:18:13] DONE L=200 skewgelu_-0.5 init=gelu (sigma_w^2=2.155) seed3: acc=0.1000 grad-ratio init 4.15e+07 (pred 3.08e+07) (55s)  47/120, left ~66m (est. Sun 22:24)
+    OVERALL  80.6% of all 505 runs done | time left ~8h 55m | est. finish Mon 2026-12-21 06:13
+[21:28:57] DONE L=200 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed3: acc=0.1000 grad-ratio init 2.03e-11 (pred 1.26e-15) (643s)  48/120, left ~67m (est. Sun 22:36)
+    OVERALL  80.8% of all 505 runs done | time left ~8h 57m | est. finish Mon 2026-12-21 06:26
+[21:30:13] DONE L=20 skewgelu_-0.5 init=balanced (sigma_w^2=1.945) seed4: acc=0.5115 grad-ratio init 0.971 (pred 1) (77s)  49/120, left ~66m (est. Sun 22:36)
+    OVERALL  81.0% of all 505 runs done | time left ~8h 56m | est. finish Mon 2026-12-21 06:26
+[21:31:31] DONE L=20 skewgelu_-0.5 init=gelu (sigma_w^2=2.110) seed4: acc=0.5205 grad-ratio init 6.72 (pred 6.59) (77s)  50/120, left ~65m (est. Sun 22:37)
+    OVERALL  81.2% of all 505 runs done | time left ~8h 55m | est. finish Mon 2026-12-21 06:27
+[21:32:48] DONE L=20 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed4: acc=0.5234 grad-ratio init 1.02 (pred 1.05) (77s)  51/120, left ~64m (est. Sun 22:37)
+    OVERALL  81.4% of all 505 runs done | time left ~8h 54m | est. finish Mon 2026-12-21 06:27
+[21:35:38] DONE L=50 skewgelu_-0.5 init=balanced (sigma_w^2=1.997) seed4: acc=0.5147 grad-ratio init 0.967 (pred 1) (170s)  52/120, left ~64m (est. Sun 22:39)
+    OVERALL  81.6% of all 505 runs done | time left ~8h 53m | est. finish Mon 2026-12-21 06:29
+[21:38:27] DONE L=50 skewgelu_-0.5 init=gelu (sigma_w^2=2.150) seed4: acc=0.4908 grad-ratio init 187 (pred 195) (169s)  53/120, left ~63m (est. Sun 22:42)
+    OVERALL  81.8% of all 505 runs done | time left ~8h 53m | est. finish Mon 2026-12-21 06:31
+[21:41:17] DONE L=50 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed4: acc=0.5100 grad-ratio init 0.052 (pred 0.0186) (169s)  54/120, left ~62m (est. Sun 22:44)
+    OVERALL  82.0% of all 505 runs done | time left ~8h 52m | est. finish Mon 2026-12-21 06:33
+[21:41:45] DONE L=100 skewgelu_-0.5 init=balanced (sigma_w^2=2.029) seed4: acc=0.1000 grad-ratio init 39.3 (pred 1) (28s)  55/120, left ~61m (est. Sun 22:43)
+    OVERALL  82.2% of all 505 runs done | time left ~8h 51m | est. finish Mon 2026-12-21 06:33
+[21:42:12] DONE L=100 skewgelu_-0.5 init=gelu (sigma_w^2=2.155) seed4: acc=0.1000 grad-ratio init 1.12e+04 (pred 1.76e+04) (27s)  56/120, left ~60m (est. Sun 22:43)
+    OVERALL  82.4% of all 505 runs done | time left ~8h 50m | est. finish Mon 2026-12-21 06:32
+[21:47:36] DONE L=100 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed4: acc=0.4212 grad-ratio init 6.83e-06 (pred 7.67e-07) (323s)  57/120, left ~60m (est. Sun 22:48)
+    OVERALL  82.6% of all 505 runs done | time left ~8h 50m | est. finish Mon 2026-12-21 06:37
+[21:48:30] DONE L=200 skewgelu_-0.5 init=balanced (sigma_w^2=2.041) seed4: acc=0.1000 grad-ratio init 1.66e+05 (pred 1) (54s)  58/120, left ~59m (est. Sun 22:48)
+    OVERALL  82.8% of all 505 runs done | time left ~8h 48m | est. finish Mon 2026-12-21 06:37
+[21:49:25] DONE L=200 skewgelu_-0.5 init=gelu (sigma_w^2=2.155) seed4: acc=0.1000 grad-ratio init 5.23e+07 (pred 3.08e+07) (54s)  59/120, left ~58m (est. Sun 22:48)
+    OVERALL  83.0% of all 505 runs done | time left ~8h 47m | est. finish Mon 2026-12-21 06:37
+[21:59:58] DONE L=200 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed4: acc=0.1000 grad-ratio init 1.01e-12 (pred 1.26e-15) (633s)  60/120, left ~59m (est. Sun 22:59)
+    OVERALL  83.2% of all 505 runs done | time left ~8h 48m | est. finish Mon 2026-12-21 06:48
+[22:01:16] DONE L=20 skewgelu_-0.5 init=balanced (sigma_w^2=1.945) seed5: acc=0.5156 grad-ratio init 0.843 (pred 1) (78s)  61/120, left ~58m (est. Sun 22:59)
+    OVERALL  83.4% of all 505 runs done | time left ~8h 47m | est. finish Mon 2026-12-21 06:48
+[22:02:33] DONE L=20 skewgelu_-0.5 init=gelu (sigma_w^2=2.110) seed5: acc=0.5193 grad-ratio init 5.64 (pred 6.59) (76s)  62/120, left ~57m (est. Sun 22:59)
+    OVERALL  83.6% of all 505 runs done | time left ~8h 46m | est. finish Mon 2026-12-21 06:49
+[22:03:50] DONE L=20 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed5: acc=0.5253 grad-ratio init 0.881 (pred 1.05) (76s)  63/120, left ~56m (est. Sun 23:00)
+    OVERALL  83.8% of all 505 runs done | time left ~8h 45m | est. finish Mon 2026-12-21 06:49
+[22:06:40] DONE L=50 skewgelu_-0.5 init=balanced (sigma_w^2=1.997) seed5: acc=0.5035 grad-ratio init 1.89 (pred 1) (170s)  64/120, left ~55m (est. Sun 23:02)
+    OVERALL  84.0% of all 505 runs done | time left ~8h 44m | est. finish Mon 2026-12-21 06:51
+[22:06:54] DONE L=50 skewgelu_-0.5 init=gelu (sigma_w^2=2.150) seed5: acc=0.1000 grad-ratio init 299 (pred 195) (13s)  65/120, left ~54m (est. Sun 23:01)
+    OVERALL  84.2% of all 505 runs done | time left ~8h 43m | est. finish Mon 2026-12-21 06:50
+[22:09:42] DONE L=50 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed5: acc=0.5093 grad-ratio init 0.0609 (pred 0.0186) (167s)  66/120, left ~53m (est. Sun 23:03)
+    OVERALL  84.4% of all 505 runs done | time left ~8h 42m | est. finish Mon 2026-12-21 06:52
+[22:10:10] DONE L=100 skewgelu_-0.5 init=balanced (sigma_w^2=2.029) seed5: acc=0.1000 grad-ratio init 32.8 (pred 1) (28s)  67/120, left ~52m (est. Sun 23:02)
+    OVERALL  84.6% of all 505 runs done | time left ~8h 41m | est. finish Mon 2026-12-21 06:51
+[22:10:37] DONE L=100 skewgelu_-0.5 init=gelu (sigma_w^2=2.155) seed5: acc=0.1000 grad-ratio init 5.82e+03 (pred 1.76e+04) (27s)  68/120, left ~51m (est. Sun 23:02)
+    OVERALL  84.8% of all 505 runs done | time left ~8h 39m | est. finish Mon 2026-12-21 06:50
+[22:16:02] DONE L=100 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed5: acc=0.3044 grad-ratio init 4.6e-05 (pred 7.67e-07) (324s)  69/120, left ~51m (est. Sun 23:07)
+    OVERALL  85.0% of all 505 runs done | time left ~8h 39m | est. finish Mon 2026-12-21 06:55
+[22:16:57] DONE L=200 skewgelu_-0.5 init=balanced (sigma_w^2=2.041) seed5: acc=0.1000 grad-ratio init 2e+04 (pred 1) (54s)  70/120, left ~50m (est. Sun 23:06)
+    OVERALL  85.1% of all 505 runs done | time left ~8h 38m | est. finish Mon 2026-12-21 06:55
+[22:17:52] DONE L=200 skewgelu_-0.5 init=gelu (sigma_w^2=2.155) seed5: acc=0.1000 grad-ratio init 1.6e+07 (pred 3.08e+07) (54s)  71/120, left ~49m (est. Sun 23:06)
+    OVERALL  85.3% of all 505 runs done | time left ~8h 36m | est. finish Mon 2026-12-21 06:54
+[22:28:24] DONE L=200 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed5: acc=0.1000 grad-ratio init 3.64e-14 (pred 1.26e-15) (631s)  72/120, left ~49m (est. Sun 23:17)
+    OVERALL  85.5% of all 505 runs done | time left ~8h 37m | est. finish Mon 2026-12-21 07:05
+[22:29:41] DONE L=20 skewgelu_-0.5 init=balanced (sigma_w^2=1.945) seed6: acc=0.5316 grad-ratio init 0.912 (pred 1) (77s)  73/120, left ~48m (est. Sun 23:17)
+    OVERALL  85.7% of all 505 runs done | time left ~8h 36m | est. finish Mon 2026-12-21 07:05
+[22:30:58] DONE L=20 skewgelu_-0.5 init=gelu (sigma_w^2=2.110) seed6: acc=0.5255 grad-ratio init 6 (pred 6.59) (77s)  74/120, left ~47m (est. Sun 23:18)
+    OVERALL  85.9% of all 505 runs done | time left ~8h 35m | est. finish Mon 2026-12-21 07:05
+[22:32:17] DONE L=20 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed6: acc=0.5169 grad-ratio init 0.953 (pred 1.05) (78s)  75/120, left ~46m (est. Sun 23:18)
+    OVERALL  86.1% of all 505 runs done | time left ~8h 33m | est. finish Mon 2026-12-21 07:06
+[22:35:10] DONE L=50 skewgelu_-0.5 init=balanced (sigma_w^2=1.997) seed6: acc=0.5020 grad-ratio init 0.917 (pred 1) (172s)  76/120, left ~45m (est. Sun 23:20)
+    OVERALL  86.3% of all 505 runs done | time left ~8h 32m | est. finish Mon 2026-12-21 07:07
+[22:38:00] DONE L=50 skewgelu_-0.5 init=gelu (sigma_w^2=2.150) seed6: acc=0.4776 grad-ratio init 327 (pred 195) (170s)  77/120, left ~44m (est. Sun 23:22)
+    OVERALL  86.5% of all 505 runs done | time left ~8h 31m | est. finish Mon 2026-12-21 07:09
+[22:40:52] DONE L=50 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed6: acc=0.5035 grad-ratio init 0.0219 (pred 0.0186) (172s)  78/120, left ~43m (est. Sun 23:24)
+    OVERALL  86.7% of all 505 runs done | time left ~8h 30m | est. finish Mon 2026-12-21 07:11
+[22:41:20] DONE L=100 skewgelu_-0.5 init=balanced (sigma_w^2=2.029) seed6: acc=0.1000 grad-ratio init 11.6 (pred 1) (27s)  79/120, left ~42m (est. Sun 23:23)
+    OVERALL  86.9% of all 505 runs done | time left ~8h 29m | est. finish Mon 2026-12-21 07:10
+[22:41:48] DONE L=100 skewgelu_-0.5 init=gelu (sigma_w^2=2.155) seed6: acc=0.1000 grad-ratio init 1.86e+04 (pred 1.76e+04) (27s)  80/120, left ~41m (est. Sun 23:23)
+    OVERALL  87.1% of all 505 runs done | time left ~8h 28m | est. finish Mon 2026-12-21 07:09
+[22:43:11] DONE L=100 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed6: acc=0.1000 grad-ratio init 6.44e-07 (pred 7.67e-07) (83s)  81/120, left ~40m (est. Sun 23:23)
+    OVERALL  87.3% of all 505 runs done | time left ~8h 26m | est. finish Mon 2026-12-21 07:10
+[22:44:06] DONE L=200 skewgelu_-0.5 init=balanced (sigma_w^2=2.041) seed6: acc=0.1000 grad-ratio init 3.04e+04 (pred 1) (55s)  82/120, left ~39m (est. Sun 23:23)
+    OVERALL  87.5% of all 505 runs done | time left ~8h 25m | est. finish Mon 2026-12-21 07:09
+[22:45:01] DONE L=200 skewgelu_-0.5 init=gelu (sigma_w^2=2.155) seed6: acc=0.1000 grad-ratio init 3.26e+07 (pred 3.08e+07) (54s)  83/120, left ~38m (est. Sun 23:23)
+    OVERALL  87.7% of all 505 runs done | time left ~8h 24m | est. finish Mon 2026-12-21 07:09
+[22:55:47] DONE L=200 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed6: acc=0.1000 grad-ratio init 1.32e-14 (pred 1.26e-15) (646s)  84/120, left ~38m (est. Sun 23:33)
+    OVERALL  87.9% of all 505 runs done | time left ~8h 24m | est. finish Mon 2026-12-21 07:20
+[22:57:07] DONE L=20 skewgelu_-0.5 init=balanced (sigma_w^2=1.945) seed7: acc=0.5202 grad-ratio init 1.08 (pred 1) (79s)  85/120, left ~36m (est. Sun 23:34)
+    OVERALL  88.1% of all 505 runs done | time left ~8h 23m | est. finish Mon 2026-12-21 07:20
+[22:58:24] DONE L=20 skewgelu_-0.5 init=gelu (sigma_w^2=2.110) seed7: acc=0.5185 grad-ratio init 6.29 (pred 6.59) (77s)  86/120, left ~35m (est. Sun 23:34)
+    OVERALL  88.3% of all 505 runs done | time left ~8h 21m | est. finish Mon 2026-12-21 07:20
+[22:59:42] DONE L=20 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed7: acc=0.5200 grad-ratio init 1.12 (pred 1.05) (77s)  87/120, left ~34m (est. Sun 23:34)
+    OVERALL  88.5% of all 505 runs done | time left ~8h 20m | est. finish Mon 2026-12-21 07:20
+[23:02:35] DONE L=50 skewgelu_-0.5 init=balanced (sigma_w^2=1.997) seed7: acc=0.4973 grad-ratio init 0.434 (pred 1) (173s)  88/120, left ~33m (est. Sun 23:36)
+    OVERALL  88.7% of all 505 runs done | time left ~8h 19m | est. finish Mon 2026-12-21 07:22
+[23:02:51] DONE L=50 skewgelu_-0.5 init=gelu (sigma_w^2=2.150) seed7: acc=0.1000 grad-ratio init 206 (pred 195) (16s)  89/120, left ~32m (est. Sun 23:35)
+    OVERALL  88.9% of all 505 runs done | time left ~8h 18m | est. finish Mon 2026-12-21 07:20
+[23:05:43] DONE L=50 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed7: acc=0.5037 grad-ratio init 0.00939 (pred 0.0186) (171s)  90/120, left ~31m (est. Sun 23:37)
+    OVERALL  89.1% of all 505 runs done | time left ~8h 16m | est. finish Mon 2026-12-21 07:22
+[23:06:11] DONE L=100 skewgelu_-0.5 init=balanced (sigma_w^2=2.029) seed7: acc=0.1000 grad-ratio init 25 (pred 1) (27s)  91/120, left ~30m (est. Sun 23:37)
+    OVERALL  89.3% of all 505 runs done | time left ~8h 15m | est. finish Mon 2026-12-21 07:21
+[23:06:39] DONE L=100 skewgelu_-0.5 init=gelu (sigma_w^2=2.155) seed7: acc=0.1000 grad-ratio init 3.99e+04 (pred 1.76e+04) (27s)  92/120, left ~29m (est. Sun 23:36)
+    OVERALL  89.5% of all 505 runs done | time left ~8h 14m | est. finish Mon 2026-12-21 07:20
+[23:12:08] DONE L=100 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed7: acc=0.4171 grad-ratio init 3e-06 (pred 7.67e-07) (329s)  93/120, left ~28m (est. Sun 23:41)
+    OVERALL  89.7% of all 505 runs done | time left ~8h 13m | est. finish Mon 2026-12-21 07:25
+[23:13:03] DONE L=200 skewgelu_-0.5 init=balanced (sigma_w^2=2.041) seed7: acc=0.1000 grad-ratio init 2.71e+03 (pred 1) (55s)  94/120, left ~27m (est. Sun 23:40)
+    OVERALL  89.9% of all 505 runs done | time left ~8h 12m | est. finish Mon 2026-12-21 07:25
+[23:13:58] DONE L=200 skewgelu_-0.5 init=gelu (sigma_w^2=2.155) seed7: acc=0.1000 grad-ratio init 4.06e+07 (pred 3.08e+07) (55s)  95/120, left ~26m (est. Sun 23:40)
+    OVERALL  90.1% of all 505 runs done | time left ~8h 10m | est. finish Mon 2026-12-21 07:24
+[23:24:47] DONE L=200 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed7: acc=0.1000 grad-ratio init 1.34e-15 (pred 1.26e-15) (648s)  96/120, left ~26m (est. Sun 23:51)
+    OVERALL  90.3% of all 505 runs done | time left ~8h 10m | est. finish Mon 2026-12-21 07:34
+[23:26:06] DONE L=20 skewgelu_-0.5 init=balanced (sigma_w^2=1.945) seed8: acc=0.5257 grad-ratio init 1.09 (pred 1) (79s)  97/120, left ~25m (est. Sun 23:51)
+    OVERALL  90.5% of all 505 runs done | time left ~8h 08m | est. finish Mon 2026-12-21 07:34
+[23:27:25] DONE L=20 skewgelu_-0.5 init=gelu (sigma_w^2=2.110) seed8: acc=0.5256 grad-ratio init 7.05 (pred 6.59) (78s)  98/120, left ~24m (est. Sun 23:51)
+    OVERALL  90.7% of all 505 runs done | time left ~8h 07m | est. finish Mon 2026-12-21 07:34
+[23:28:44] DONE L=20 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed8: acc=0.5211 grad-ratio init 1.14 (pred 1.05) (79s)  99/120, left ~22m (est. Sun 23:51)
+    OVERALL  90.9% of all 505 runs done | time left ~8h 06m | est. finish Mon 2026-12-21 07:34
+[23:31:37] DONE L=50 skewgelu_-0.5 init=balanced (sigma_w^2=1.997) seed8: acc=0.5132 grad-ratio init 4.52 (pred 1) (172s)  100/120, left ~21m (est. Sun 23:53)
+    OVERALL  91.1% of all 505 runs done | time left ~8h 05m | est. finish Mon 2026-12-21 07:36
+[23:31:51] DONE L=50 skewgelu_-0.5 init=gelu (sigma_w^2=2.150) seed8: acc=0.1000 grad-ratio init 166 (pred 195) (14s)  101/120, left ~20m (est. Sun 23:52)
+    OVERALL  91.3% of all 505 runs done | time left ~8h 03m | est. finish Mon 2026-12-21 07:35
+[23:34:43] DONE L=50 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed8: acc=0.5133 grad-ratio init 0.591 (pred 0.0186) (172s)  102/120, left ~19m (est. Sun 23:54)
+    OVERALL  91.5% of all 505 runs done | time left ~8h 02m | est. finish Mon 2026-12-21 07:37
+[23:40:15] DONE L=100 skewgelu_-0.5 init=balanced (sigma_w^2=2.029) seed8: acc=0.4546 grad-ratio init 129 (pred 1) (331s)  103/120, left ~18m (est. Sun 23:59)
+    OVERALL  91.7% of all 505 runs done | time left ~8h 01m | est. finish Mon 2026-12-21 07:41
+[23:40:42] DONE L=100 skewgelu_-0.5 init=gelu (sigma_w^2=2.155) seed8: acc=0.1000 grad-ratio init 1.08e+04 (pred 1.76e+04) (27s)  104/120, left ~17m (est. Sun 23:58)
+    OVERALL  91.9% of all 505 runs done | time left ~7h 59m | est. finish Mon 2026-12-21 07:40
+[23:46:16] DONE L=100 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed8: acc=0.3155 grad-ratio init 0.0061 (pred 7.67e-07) (334s)  105/120, left ~16m (est. Mon 00:03)
+    OVERALL  92.1% of all 505 runs done | time left ~7h 58m | est. finish Mon 2026-12-21 07:45
+[23:47:12] DONE L=200 skewgelu_-0.5 init=balanced (sigma_w^2=2.041) seed8: acc=0.1000 grad-ratio init 3.05e+04 (pred 1) (55s)  106/120, left ~15m (est. Mon 00:02)
+    OVERALL  92.3% of all 505 runs done | time left ~7h 57m | est. finish Mon 2026-12-21 07:44
+[23:48:07] DONE L=200 skewgelu_-0.5 init=gelu (sigma_w^2=2.155) seed8: acc=0.1000 grad-ratio init 3.76e+07 (pred 3.08e+07) (54s)  107/120, left ~14m (est. Mon 00:02)
+    OVERALL  92.5% of all 505 runs done | time left ~7h 55m | est. finish Mon 2026-12-21 07:44
+[23:59:00] DONE L=200 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed8: acc=0.1000 grad-ratio init 3.46e-13 (pred 1.26e-15) (653s)  108/120, left ~13m (est. Mon 00:12)
+    OVERALL  92.7% of all 505 runs done | time left ~7h 55m | est. finish Mon 2026-12-21 07:54
+[00:00:19] DONE L=20 skewgelu_-0.5 init=balanced (sigma_w^2=1.945) seed9: acc=0.5219 grad-ratio init 1.03 (pred 1) (79s)  109/120, left ~12m (est. Mon 00:12)
+    OVERALL  92.9% of all 505 runs done | time left ~7h 53m | est. finish Mon 2026-12-21 07:53
+[00:01:37] DONE L=20 skewgelu_-0.5 init=gelu (sigma_w^2=2.110) seed9: acc=0.5202 grad-ratio init 6.56 (pred 6.59) (78s)  110/120, left ~11m (est. Mon 00:13)
+    OVERALL  93.1% of all 505 runs done | time left ~7h 52m | est. finish Mon 2026-12-21 07:53
+[00:02:56] DONE L=20 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed9: acc=0.5173 grad-ratio init 1.07 (pred 1.05) (78s)  111/120, left ~10m (est. Mon 00:13)
+    OVERALL  93.3% of all 505 runs done | time left ~7h 50m | est. finish Mon 2026-12-21 07:53
+[00:05:51] DONE L=50 skewgelu_-0.5 init=balanced (sigma_w^2=1.997) seed9: acc=0.5154 grad-ratio init 3.4 (pred 1) (175s)  112/120, left ~9m (est. Mon 00:15)
+    OVERALL  93.5% of all 505 runs done | time left ~7h 49m | est. finish Mon 2026-12-21 07:55
+[00:06:05] DONE L=50 skewgelu_-0.5 init=gelu (sigma_w^2=2.150) seed9: acc=0.1000 grad-ratio init 300 (pred 195) (14s)  113/120, left ~7m (est. Mon 00:14)
+    OVERALL  93.7% of all 505 runs done | time left ~7h 48m | est. finish Mon 2026-12-21 07:54
+[00:08:58] DONE L=50 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed9: acc=0.5126 grad-ratio init 0.175 (pred 0.0186) (173s)  114/120, left ~6m (est. Mon 00:15)
+    OVERALL  93.9% of all 505 runs done | time left ~7h 46m | est. finish Mon 2026-12-21 07:55
+[00:09:27] DONE L=100 skewgelu_-0.5 init=balanced (sigma_w^2=2.029) seed9: acc=0.1000 grad-ratio init 116 (pred 1) (28s)  115/120, left ~5m (est. Mon 00:15)
+    OVERALL  94.1% of all 505 runs done | time left ~7h 45m | est. finish Mon 2026-12-21 07:54
+[00:09:54] DONE L=100 skewgelu_-0.5 init=gelu (sigma_w^2=2.155) seed9: acc=0.1000 grad-ratio init 1.08e+04 (pred 1.76e+04) (27s)  116/120, left ~4m (est. Mon 00:14)
+    OVERALL  94.3% of all 505 runs done | time left ~7h 43m | est. finish Mon 2026-12-21 07:53
+[00:15:29] DONE L=100 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed9: acc=0.3530 grad-ratio init 2.25e-05 (pred 7.67e-07) (334s)  117/120, left ~3m (est. Mon 00:18)
+    OVERALL  94.5% of all 505 runs done | time left ~7h 42m | est. finish Mon 2026-12-21 07:58
+[00:16:24] DONE L=200 skewgelu_-0.5 init=balanced (sigma_w^2=2.041) seed9: acc=0.1000 grad-ratio init 3.76e+04 (pred 1) (55s)  118/120, left ~2m (est. Mon 00:18)
+    OVERALL  94.7% of all 505 runs done | time left ~7h 41m | est. finish Mon 2026-12-21 07:57
+[00:17:19] DONE L=200 skewgelu_-0.5 init=gelu (sigma_w^2=2.155) seed9: acc=0.1000 grad-ratio init 1.35e+08 (pred 3.08e+07) (55s)  119/120, left ~1m (est. Mon 00:18)
+    OVERALL  94.9% of all 505 runs done | time left ~7h 39m | est. finish Mon 2026-12-21 07:57
+[00:28:06] DONE L=200 skewgelu_-0.5 init=own (sigma_w^2=1.948) seed9: acc=0.1000 grad-ratio init 3.86e-15 (pred 1.26e-15) (647s)  120/120, left ~0m (est. Mon 00:28)
+    OVERALL  95.0% of all 505 runs done | time left ~7h 38m | est. finish Mon 2026-12-21 08:06
+
+ depth    activation     init  n  acc_mean  acc_std  grad_ratio_med  grad_ratio_pred
+    20          gelu balanced 10   0.51943 0.004588    2.130528e+00     1.000000e+00
+    20          gelu     gelu 10   0.51943 0.004588    2.130528e+00     1.000000e+00
+    20          gelu      own 10   0.51593 0.007344    5.939627e+00     5.669076e+00
+    20 skewgelu_-0.5 balanced 10   0.52053 0.006557    9.691112e-01     1.000000e+00
+    20 skewgelu_-0.5     gelu 10   0.51978 0.005601    6.425043e+00     6.587357e+00
+    20 skewgelu_-0.5      own 10   0.52216 0.004134    1.016471e+00     1.049333e+00
+    20   skewgelu_-1 balanced 10   0.52269 0.004568    1.032604e+00     1.000000e+00
+    20   skewgelu_-1     gelu 10   0.51528 0.007680    1.248320e+01     1.121725e+01
+    20   skewgelu_-1      own 10   0.52264 0.005480    1.044476e+00     1.011548e+00
+    20    skewgelu_1 balanced 10   0.45240 0.124158    1.419990e+01     1.000000e+00
+    20    skewgelu_1     gelu 10   0.45670 0.125464    2.158619e+00     1.977349e-09
+    20    skewgelu_1      own 10   0.45458 0.022673    7.945885e+01     7.719583e+01
+    50          gelu balanced 10   0.20411 0.117084    5.843810e+01     1.000000e+00
+    50          gelu     gelu 10   0.20411 0.117084    5.843810e+01     1.000000e+00
+    50          gelu      own 10   0.17919 0.105924    1.737629e+02     1.659961e+02
+    50 skewgelu_-0.5 balanced 10   0.51029 0.006843    1.650677e+00     1.000000e+00
+    50 skewgelu_-0.5     gelu 10   0.21653 0.187689    1.963576e+02     1.950282e+02
+    50 skewgelu_-0.5      own 10   0.50945 0.003690    5.648556e-02     1.860995e-02
+    50   skewgelu_-1 balanced 10   0.48528 0.007949    9.855364e-01     1.000000e+00
+    50   skewgelu_-1     gelu 10   0.11049 0.033172    5.339222e+02     3.364705e+02
+    50   skewgelu_-1      own 10   0.48206 0.011685    1.274374e+00     1.294063e+00
+    50    skewgelu_1 balanced 10   0.10000 0.000000    2.033494e+03     1.000000e+00
+    50    skewgelu_1     gelu 10   0.10000 0.000000    8.679394e+01     1.978468e-34
+    50    skewgelu_1      own 10   0.10000 0.000000    6.468506e+04     9.644785e+04
+   100          gelu balanced 10   0.10000 0.000000    5.132355e+03     1.000000e+00
+   100          gelu     gelu 10   0.10000 0.000000    5.132355e+03     1.000000e+00
+   100          gelu      own 10   0.10000 0.000000    1.957187e+04     4.415734e+04
+   100 skewgelu_-0.5 balanced 10   0.13546 0.112134    7.783229e+01     1.000000e+00
+   100 skewgelu_-0.5     gelu 10   0.10000 0.000000    1.869637e+04     1.756947e+04
+   100 skewgelu_-0.5      own 10   0.29488 0.117174    3.427052e-05     7.669185e-07
+   100   skewgelu_-1 balanced 10   0.21705 0.083344    9.318089e-01     1.000000e+00
+   100   skewgelu_-1     gelu 10   0.10000 0.000000    3.769636e+04     2.068296e+04
+   100   skewgelu_-1      own 10   0.24046 0.085321    1.985678e+00     2.191164e+00
+   100    skewgelu_1 balanced 10   0.10000 0.000000    2.168515e+06     1.000000e+00
+   100    skewgelu_1     gelu 10   0.10000 0.000000    4.925424e+03     8.990142e-78
+   100    skewgelu_1      own 10   0.10000 0.000000    3.636343e+09     4.586431e+09
+   200          gelu balanced 10   0.10000 0.000000    1.413050e+07     1.000000e+00
+   200          gelu     gelu 10   0.10000 0.000000    1.413050e+07     1.000000e+00
+   200          gelu      own 10   0.10000 0.000000    3.384619e+08     4.567988e+08
+   200 skewgelu_-0.5 balanced 10   0.10000 0.000000    3.046642e+04     1.000000e+00
+   200 skewgelu_-0.5     gelu 10   0.10000 0.000000    3.907209e+07     3.084906e+07
+   200 skewgelu_-0.5      own 10   0.10000 0.000000    5.530453e-14     1.257689e-15
+   200   skewgelu_-1 balanced 10   0.18201 0.063400    8.502850e-01     1.000000e+00
+   200   skewgelu_-1     gelu 10   0.10000 0.000000    8.137982e+07     3.631791e+07
+   200   skewgelu_-1      own 10   0.12519 0.053224    6.779994e+00     7.390480e+00
+   200    skewgelu_1 balanced 10   0.10000 0.000000    2.593150e+12     1.012088e+00
+   200    skewgelu_1     gelu 10   0.10000 0.000000    1.254304e+07    7.832494e-165
+   200    skewgelu_1      own 10   0.10000 0.000000    7.913748e+18     2.367231e+12
+
+# 2026-12-21T00:28:07.512035
+# C:\Users\DrTha\AppData\Local\Programs\Python\Python312\python.exe -u C:\Users\DrTha\SkewGELU\scripts\skewgelu_cnn_plain.py --outdir C:\Users\DrTha\SkewGELU\results\results_cnn_plain --seeds 5 --epochs 30 --data-root C:\Users\DrTha\SkewGELU\scripts\..\data
+device = cuda | outdir = C:\Users\DrTha\SkewGELU\results\results_cnn_plain | started 2026-12-21 00:28:11
+25 runs (0 done); configs: gelu:gelu(2.19) skewgelu_-1:own(1.81) skewgelu_-1:gelu(2.19) skewgelu_1:own(2.48) skewgelu_1:gelu(2.19)
+Files already downloaded and verified
+Files already downloaded and verified
+      [00:30:28] gelu sigma_w^2=2.19 seed0 epoch 10/30  test_acc 0.4673
+      [00:32:42] gelu sigma_w^2=2.19 seed0 epoch 20/30  test_acc 0.5490
+[2026-12-21 00:34:57] DONE gelu init=gelu (sigma_w^2=2.19) seed0: final=0.5676 best=0.5680 grad-ratio init 3.01 (6m 46s)
+    OVERALL  95.2% of all 505 runs done | time left ~2h 42m | est. finish Mon 2026-12-21 03:17
+    progress : 1/25 runs (4.0%)   time left: ~2h 42m 34s (est. finish Mon 2026-12-21 03:17)
+Files already downloaded and verified
+Files already downloaded and verified
+      [00:37:29] skewgelu_-1 sigma_w^2=1.81 seed0 epoch 10/30  test_acc 0.5080
+      [00:40:00] skewgelu_-1 sigma_w^2=1.81 seed0 epoch 20/30  test_acc 0.5784
+[2026-12-21 00:42:30] DONE skewgelu_-1 init=own (sigma_w^2=1.81) seed0: final=0.5979 best=0.5979 grad-ratio init 1.46 (7m 33s)
+    OVERALL  95.4% of all 505 runs done | time left ~2h 44m | est. finish Mon 2026-12-21 03:27
+    progress : 2/25 runs (8.0%)   time left: ~2h 44m 43s (est. finish Mon 2026-12-21 03:27)
+Files already downloaded and verified
+Files already downloaded and verified
+      [00:45:02] skewgelu_-1 sigma_w^2=2.19 seed0 epoch 10/30  test_acc 0.4784
+      [00:47:33] skewgelu_-1 sigma_w^2=2.19 seed0 epoch 20/30  test_acc 0.5584
+[2026-12-21 00:50:04] DONE skewgelu_-1 init=gelu (sigma_w^2=2.19) seed0: final=0.5745 best=0.5758 grad-ratio init 4.27 (7m 34s)
+    OVERALL  95.6% of all 505 runs done | time left ~2h 40m | est. finish Mon 2026-12-21 03:30
+    progress : 3/25 runs (12.0%)   time left: ~2h 40m 29s (est. finish Mon 2026-12-21 03:30)
+Files already downloaded and verified
+Files already downloaded and verified
+      [00:52:30] skewgelu_1 sigma_w^2=2.48 seed0 epoch 10/30  test_acc 0.3470
+      [00:54:56] skewgelu_1 sigma_w^2=2.48 seed0 epoch 20/30  test_acc 0.4599
+[2026-12-21 00:57:21] DONE skewgelu_1 init=own (sigma_w^2=2.48) seed0: final=0.4942 best=0.4942 grad-ratio init 6.44 (7m 17s)
+    OVERALL  95.8% of all 505 runs done | time left ~2h 33m | est. finish Mon 2026-12-21 03:30
+    progress : 4/25 runs (16.0%)   time left: ~2h 33m 9s (est. finish Mon 2026-12-21 03:30)
+Files already downloaded and verified
+Files already downloaded and verified
+      [00:59:48] skewgelu_1 sigma_w^2=2.19 seed0 epoch 10/30  test_acc 0.3792
+      [01:02:13] skewgelu_1 sigma_w^2=2.19 seed0 epoch 20/30  test_acc 0.4723
+[2026-12-21 01:04:38] DONE skewgelu_1 init=gelu (sigma_w^2=2.19) seed0: final=0.5014 best=0.5014 grad-ratio init 2.75 (7m 17s)
+    OVERALL  96.0% of all 505 runs done | time left ~2h 25m | est. finish Mon 2026-12-21 03:30
+    progress : 5/25 runs (20.0%)   time left: ~2h 25m 49s (est. finish Mon 2026-12-21 03:30)
+Files already downloaded and verified
+Files already downloaded and verified
+      [01:06:53] gelu sigma_w^2=2.19 seed1 epoch 10/30  test_acc 0.4732
+      [01:09:06] gelu sigma_w^2=2.19 seed1 epoch 20/30  test_acc 0.5420
+[2026-12-21 01:11:20] DONE gelu init=gelu (sigma_w^2=2.19) seed1: final=0.5675 best=0.5675 grad-ratio init 2.99 (6m 42s)
+    OVERALL  96.2% of all 505 runs done | time left ~2h 16m | est. finish Mon 2026-12-21 03:27
+    progress : 6/25 runs (24.0%)   time left: ~2h 16m 39s (est. finish Mon 2026-12-21 03:27)
+Files already downloaded and verified
+Files already downloaded and verified
+      [01:13:52] skewgelu_-1 sigma_w^2=1.81 seed1 epoch 10/30  test_acc 0.5062
+      [01:16:23] skewgelu_-1 sigma_w^2=1.81 seed1 epoch 20/30  test_acc 0.5735
+[2026-12-21 01:18:54] DONE skewgelu_-1 init=own (sigma_w^2=1.81) seed1: final=0.5953 best=0.5953 grad-ratio init 1.66 (7m 34s)
+    OVERALL  96.4% of all 505 runs done | time left ~2h 10m | est. finish Mon 2026-12-21 03:29
+    progress : 7/25 runs (28.0%)   time left: ~2h 10m 25s (est. finish Mon 2026-12-21 03:29)
+Files already downloaded and verified
+Files already downloaded and verified
+      [01:21:26] skewgelu_-1 sigma_w^2=2.19 seed1 epoch 10/30  test_acc 0.4905
+      [01:23:56] skewgelu_-1 sigma_w^2=2.19 seed1 epoch 20/30  test_acc 0.5545
+[2026-12-21 01:26:27] DONE skewgelu_-1 init=gelu (sigma_w^2=2.19) seed1: final=0.5708 best=0.5715 grad-ratio init 4.82 (7m 33s)
+    OVERALL  96.6% of all 505 runs done | time left ~2h 03m | est. finish Mon 2026-12-21 03:30
+    progress : 8/25 runs (32.0%)   time left: ~2h 3m 50s (est. finish Mon 2026-12-21 03:30)
+Files already downloaded and verified
+Files already downloaded and verified
+      [01:28:54] skewgelu_1 sigma_w^2=2.48 seed1 epoch 10/30  test_acc 0.3798
+      [01:31:19] skewgelu_1 sigma_w^2=2.48 seed1 epoch 20/30  test_acc 0.4822
+[2026-12-21 01:33:44] DONE skewgelu_1 init=own (sigma_w^2=2.48) seed1: final=0.5105 best=0.5105 grad-ratio init 6.01 (7m 17s)
+    OVERALL  96.8% of all 505 runs done | time left ~1h 56m | est. finish Mon 2026-12-21 03:30
+    progress : 9/25 runs (36.0%)   time left: ~1h 56m 33s (est. finish Mon 2026-12-21 03:30)
+Files already downloaded and verified
+Files already downloaded and verified
+      [01:36:11] skewgelu_1 sigma_w^2=2.19 seed1 epoch 10/30  test_acc 0.3780
+      [01:38:36] skewgelu_1 sigma_w^2=2.19 seed1 epoch 20/30  test_acc 0.4833
+[2026-12-21 01:41:01] DONE skewgelu_1 init=gelu (sigma_w^2=2.19) seed1: final=0.5115 best=0.5126 grad-ratio init 2.47 (7m 17s)
+    OVERALL  97.0% of all 505 runs done | time left ~1h 49m | est. finish Mon 2026-12-21 03:30
+    progress : 10/25 runs (40.0%)   time left: ~1h 49m 15s (est. finish Mon 2026-12-21 03:30)
+Files already downloaded and verified
+Files already downloaded and verified
+      [01:43:16] gelu sigma_w^2=2.19 seed2 epoch 10/30  test_acc 0.4665
+      [01:45:29] gelu sigma_w^2=2.19 seed2 epoch 20/30  test_acc 0.5464
+[2026-12-21 01:47:42] DONE gelu init=gelu (sigma_w^2=2.19) seed2: final=0.5670 best=0.5683 grad-ratio init 2.55 (6m 41s)
+    OVERALL  97.2% of all 505 runs done | time left ~1h 41m | est. finish Mon 2026-12-21 03:28
+    progress : 11/25 runs (44.0%)   time left: ~1h 41m 13s (est. finish Mon 2026-12-21 03:28)
+Files already downloaded and verified
+Files already downloaded and verified
+      [01:50:15] skewgelu_-1 sigma_w^2=1.81 seed2 epoch 10/30  test_acc 0.5138
+      [01:52:45] skewgelu_-1 sigma_w^2=1.81 seed2 epoch 20/30  test_acc 0.5752
+[2026-12-21 01:55:16] DONE skewgelu_-1 init=own (sigma_w^2=1.81) seed2: final=0.5992 best=0.6005 grad-ratio init 1.43 (7m 33s)
+    OVERALL  97.4% of all 505 runs done | time left ~1h 34m | est. finish Mon 2026-12-21 03:29
+    progress : 12/25 runs (48.0%)   time left: ~1h 34m 20s (est. finish Mon 2026-12-21 03:29)
+Files already downloaded and verified
+Files already downloaded and verified
+      [01:57:48] skewgelu_-1 sigma_w^2=2.19 seed2 epoch 10/30  test_acc 0.4867
+      [02:00:18] skewgelu_-1 sigma_w^2=2.19 seed2 epoch 20/30  test_acc 0.5497
+[2026-12-21 02:02:49] DONE skewgelu_-1 init=gelu (sigma_w^2=2.19) seed2: final=0.5762 best=0.5762 grad-ratio init 4.05 (7m 33s)
+    OVERALL  97.6% of all 505 runs done | time left ~1h 27m | est. finish Mon 2026-12-21 03:30
+    progress : 13/25 runs (52.0%)   time left: ~1h 27m 21s (est. finish Mon 2026-12-21 03:30)
+Files already downloaded and verified
+Files already downloaded and verified
+      [02:05:15] skewgelu_1 sigma_w^2=2.48 seed2 epoch 10/30  test_acc 0.3457
+      [02:07:41] skewgelu_1 sigma_w^2=2.48 seed2 epoch 20/30  test_acc 0.4499
+[2026-12-21 02:10:06] DONE skewgelu_1 init=own (sigma_w^2=2.48) seed2: final=0.4863 best=0.4867 grad-ratio init 5.18 (7m 17s)
+    OVERALL  97.8% of all 505 runs done | time left ~1h 20m | est. finish Mon 2026-12-21 03:30
+    progress : 14/25 runs (56.0%)   time left: ~1h 20m 5s (est. finish Mon 2026-12-21 03:30)
+Files already downloaded and verified
+Files already downloaded and verified
+      [02:12:32] skewgelu_1 sigma_w^2=2.19 seed2 epoch 10/30  test_acc 0.3759
+      [02:14:57] skewgelu_1 sigma_w^2=2.19 seed2 epoch 20/30  test_acc 0.4847
+[2026-12-21 02:17:22] DONE skewgelu_1 init=gelu (sigma_w^2=2.19) seed2: final=0.5166 best=0.5178 grad-ratio init 2.14 (7m 16s)
+    OVERALL  98.0% of all 505 runs done | time left ~1h 12m | est. finish Mon 2026-12-21 03:30
+    progress : 15/25 runs (60.0%)   time left: ~1h 12m 48s (est. finish Mon 2026-12-21 03:30)
+Files already downloaded and verified
+Files already downloaded and verified
+      [02:19:37] gelu sigma_w^2=2.19 seed3 epoch 10/30  test_acc 0.4697
+      [02:21:50] gelu sigma_w^2=2.19 seed3 epoch 20/30  test_acc 0.5483
+[2026-12-21 02:24:04] DONE gelu init=gelu (sigma_w^2=2.19) seed3: final=0.5643 best=0.5658 grad-ratio init 2.36 (6m 41s)
+    OVERALL  98.2% of all 505 runs done | time left ~1h 05m | est. finish Mon 2026-12-21 03:29
+    progress : 16/25 runs (64.0%)   time left: ~1h 5m 11s (est. finish Mon 2026-12-21 03:29)
+Files already downloaded and verified
+Files already downloaded and verified
+      [02:26:36] skewgelu_-1 sigma_w^2=1.81 seed3 epoch 10/30  test_acc 0.4979
+      [02:29:06] skewgelu_-1 sigma_w^2=1.81 seed3 epoch 20/30  test_acc 0.5808
+[2026-12-21 02:31:37] DONE skewgelu_-1 init=own (sigma_w^2=1.81) seed3: final=0.5931 best=0.5935 grad-ratio init 1.3 (7m 33s)
+    OVERALL  98.4% of all 505 runs done | time left ~58m | est. finish Mon 2026-12-21 03:29
+    progress : 17/25 runs (68.0%)   time left: ~58m 5s (est. finish Mon 2026-12-21 03:29)
+Files already downloaded and verified
+Files already downloaded and verified
+      [02:34:08] skewgelu_-1 sigma_w^2=2.19 seed3 epoch 10/30  test_acc 0.4660
+      [02:36:39] skewgelu_-1 sigma_w^2=2.19 seed3 epoch 20/30  test_acc 0.5493
+[2026-12-21 02:39:09] DONE skewgelu_-1 init=gelu (sigma_w^2=2.19) seed3: final=0.5732 best=0.5732 grad-ratio init 3.68 (7m 32s)
+    OVERALL  98.6% of all 505 runs done | time left ~50m | est. finish Mon 2026-12-21 03:30
+    progress : 18/25 runs (72.0%)   time left: ~50m 56s (est. finish Mon 2026-12-21 03:30)
+Files already downloaded and verified
+Files already downloaded and verified
+      [02:41:36] skewgelu_1 sigma_w^2=2.48 seed3 epoch 10/30  test_acc 0.3650
+      [02:44:01] skewgelu_1 sigma_w^2=2.48 seed3 epoch 20/30  test_acc 0.4530
+[2026-12-21 02:46:26] DONE skewgelu_1 init=own (sigma_w^2=2.48) seed3: final=0.4793 best=0.4799 grad-ratio init 4.75 (7m 17s)
+    OVERALL  98.8% of all 505 runs done | time left ~43m | est. finish Mon 2026-12-21 03:30
+    progress : 19/25 runs (76.0%)   time left: ~43m 40s (est. finish Mon 2026-12-21 03:30)
+Files already downloaded and verified
+Files already downloaded and verified
+      [02:48:52] skewgelu_1 sigma_w^2=2.19 seed3 epoch 10/30  test_acc 0.3748
+      [02:51:17] skewgelu_1 sigma_w^2=2.19 seed3 epoch 20/30  test_acc 0.4787
+[2026-12-21 02:53:42] DONE skewgelu_1 init=gelu (sigma_w^2=2.19) seed3: final=0.5137 best=0.5137 grad-ratio init 2.03 (7m 16s)
+    OVERALL  99.0% of all 505 runs done | time left ~36m | est. finish Mon 2026-12-21 03:30
+    progress : 20/25 runs (80.0%)   time left: ~36m 23s (est. finish Mon 2026-12-21 03:30)
+Files already downloaded and verified
+Files already downloaded and verified
+      [02:55:56] gelu sigma_w^2=2.19 seed4 epoch 10/30  test_acc 0.4717
+      [02:58:10] gelu sigma_w^2=2.19 seed4 epoch 20/30  test_acc 0.5478
+[2026-12-21 03:00:22] DONE gelu init=gelu (sigma_w^2=2.19) seed4: final=0.5619 best=0.5629 grad-ratio init 2.07 (6m 41s)
+    OVERALL  99.2% of all 505 runs done | time left ~28m | est. finish Mon 2026-12-21 03:29
+    progress : 21/25 runs (84.0%)   time left: ~28m 59s (est. finish Mon 2026-12-21 03:29)
+Files already downloaded and verified
+Files already downloaded and verified
+      [03:02:54] skewgelu_-1 sigma_w^2=1.81 seed4 epoch 10/30  test_acc 0.5095
+      [03:05:25] skewgelu_-1 sigma_w^2=1.81 seed4 epoch 20/30  test_acc 0.5814
+[2026-12-21 03:07:55] DONE skewgelu_-1 init=own (sigma_w^2=1.81) seed4: final=0.6012 best=0.6027 grad-ratio init 1.26 (7m 33s)
+    OVERALL  99.4% of all 505 runs done | time left ~21m | est. finish Mon 2026-12-21 03:29
+    progress : 22/25 runs (88.0%)   time left: ~21m 47s (est. finish Mon 2026-12-21 03:29)
+Files already downloaded and verified
+Files already downloaded and verified
+      [03:10:27] skewgelu_-1 sigma_w^2=2.19 seed4 epoch 10/30  test_acc 0.4745
+      [03:12:57] skewgelu_-1 sigma_w^2=2.19 seed4 epoch 20/30  test_acc 0.5585
+[2026-12-21 03:15:28] DONE skewgelu_-1 init=gelu (sigma_w^2=2.19) seed4: final=0.5822 best=0.5829 grad-ratio init 3.67 (7m 33s)
+    OVERALL  99.6% of all 505 runs done | time left ~14m | est. finish Mon 2026-12-21 03:30
+    progress : 23/25 runs (92.0%)   time left: ~14m 33s (est. finish Mon 2026-12-21 03:30)
+Files already downloaded and verified
+Files already downloaded and verified
+      [03:17:55] skewgelu_1 sigma_w^2=2.48 seed4 epoch 10/30  test_acc 0.3754
+      [03:20:19] skewgelu_1 sigma_w^2=2.48 seed4 epoch 20/30  test_acc 0.4745
+[2026-12-21 03:22:44] DONE skewgelu_1 init=own (sigma_w^2=2.48) seed4: final=0.5015 best=0.5015 grad-ratio init 4.16 (7m 16s)
+    OVERALL  99.8% of all 505 runs done | time left ~7m | est. finish Mon 2026-12-21 03:30
+    progress : 24/25 runs (96.0%)   time left: ~7m 16s (est. finish Mon 2026-12-21 03:30)
+Files already downloaded and verified
+Files already downloaded and verified
+      [03:25:11] skewgelu_1 sigma_w^2=2.19 seed4 epoch 10/30  test_acc 0.3921
+      [03:27:36] skewgelu_1 sigma_w^2=2.19 seed4 epoch 20/30  test_acc 0.4891
+[2026-12-21 03:30:00] DONE skewgelu_1 init=gelu (sigma_w^2=2.19) seed4: final=0.5185 best=0.5197 grad-ratio init 1.62 (7m 16s)
+    OVERALL 100.0% of all 505 runs done | time left ~0m | est. finish Mon 2026-12-21 03:30
+    progress : 25/25 runs (100.0%)   time left: ~0s (est. finish Mon 2026-12-21 03:30)
+
+ activation init  n  sigma_w2  acc_mean  acc_std  grad_ratio_med
+       gelu gelu  5  2.193700   0.56566 0.002497        2.550839
+skewgelu_-1 gelu  5  2.193700   0.57538 0.004292        4.051637
+skewgelu_-1  own  5  1.809399   0.59734 0.003194        1.431493
+ skewgelu_1 gelu  5  2.193700   0.51234 0.006677        2.143398
+ skewgelu_1  own  5  2.480697   0.49436 0.012281        5.180661
+
+All done at 2026-12-21 03:30:00. Results in: C:\Users\DrTha\SkewGELU\results\results_cnn_plain/
