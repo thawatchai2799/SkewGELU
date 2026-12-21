@@ -51,6 +51,9 @@ scripts/
   skewgelu_depth.py         Section 5.3: depth sweep, mismatched versus balanced initialisation
   skewgelu_cnn.py           Sections 5.2 and 5.4: compact CNN on CIFAR-100 with per-layer statistics and paired tests
   skewgelu_cnn_plain.py     Section 5.5: the compact CNN without BatchNorm, trained from the predicted weight scale
+  skewgelu_eoc.py           Section 4.3: the edge-of-chaos curve of every member from the Gaussian averages (CPU, a minute)
+  skewgelu_variance_spread.py  Section 5.3: spread of the per-sample variance across depth, CIFAR-10 batch against
+                            Gaussian inputs (CPU, about 10 minutes; --replot redraws the figure from the saved CSVs)
   run_all.py                the main programme in one resumable command
   run_extra.py              the additional runs (Gaussian-input depth check, seeds 5-9 and alpha = -1/2 of the
                             depth sweep, plain CNN) in one resumable command with progress and ETA
@@ -58,8 +61,8 @@ scripts/
   make_figures.py           the data-free figures of the manuscript (Figures 1-3)
 figures/                 Figures 1-3 (PNG 600 dpi and PDF)
 results/                 raw per-seed results of every run of the paper (results_cnn, results_depth,
-                         results_depth_gauss, results_cnn_plain, results_meanfield), the tables and
-                         figures of Section 5 (tables/, figures/), stats_skewgelu_output.txt and the run logs
+                         results_depth_gauss, results_cnn_plain, results_meanfield, results_variance_spread), the tables and
+                         figures of Sections 4 and 5 (tables/, figures/), stats_skewgelu_output.txt and the run logs
 requirements.txt
 ```
 
@@ -79,7 +82,10 @@ python run_all.py --smoke         # 3-minute CPU check of every stage with fake 
 python run_all.py                 # the main programme (about 16 GPU-hours, see below)
 python run_extra.py               # the additional runs (about 10 GPU-hours)
 python stats_skewgelu.py             # tables and figures from ../results
-python skewgelu_meanfield.py --replot --outdir ../results/results_meanfield   # redraw Figure 4 from the saved CSVs
+python skewgelu_meanfield.py --replot --outdir ../results/results_meanfield   # redraw the mean-field figure from the saved CSVs
+python skewgelu_eoc.py               # edge-of-chaos curves and figure (CPU, about a minute)
+python skewgelu_variance_spread.py --data-root ./data   # per-sample variance spread (CPU, about 10 minutes; downloads CIFAR-10)
+python skewgelu_variance_spread.py --replot             # redraw its figure from the saved CSVs
 ```
 
 `run_all.py` runs, in order, `verify` (a minute), `meanfield` (minutes on a GPU), `depth` (a few
@@ -97,13 +103,16 @@ epoch); stages can be skipped (`--skip cnn`) or given extra arguments (`--cnn-ar
 |---|---|
 | Figures 1-3 | `figures/fig1_units.*`, `fig2_odd_even.*`, `fig3_constants.*` (`scripts/make_figures.py`) |
 | Tables 2 and 3 | checked row by row by `scripts/verify_skewgelu.py` |
-| Figure 4 (Section 5.1) | `results/figures/fig4_meanfield.*`, `results/results_meanfield/` |
+| Figure 4 (Section 4.3) | `results/figures/fig4_eoc.*`, `results/tables/eoc_curves.csv`, `eoc_landmarks.csv` (`scripts/skewgelu_eoc.py`) |
+| Figure 5 (Section 5.1) | `results/figures/fig4_meanfield.*`, `results/results_meanfield/` |
 | Table 4 (Section 5.2) | `results/tables/table3_layer_stats.csv` |
 | Table 5 (Section 5.3) | `results/tables/table4_depth.csv`; Gaussian-input runs: `table4_depth_gauss.csv` |
-| Table 6 and Figure 5 (Section 5.4) | `results/tables/table5_cnn.csv`, `table5_alpha_final.csv`, `results/figures/fig5_alpha_trajectory_cifar100.*` |
+| Figure 6 (Section 5.3) | `results/results_variance_spread/fig6_variance_spread.*`, `spread_by_layer.csv`, `per_sample_last.csv` (`scripts/skewgelu_variance_spread.py`) |
+| Table 6 and Figure 7 (Section 5.4) | `results/tables/table5_cnn.csv`, `table5_alpha_final.csv`, `results/figures/fig5_alpha_trajectory_cifar100.*` |
 | Table 7 (Section 5.5) | `results/tables/table6_cnn_plain.csv`, `table6_cnn_plain_tests.csv` |
 
-The CSV file names keep the numbering of an earlier draft; the headings of `results/stats_skewgelu_output.txt`
+The CSV and figure file names keep the numbering of an earlier draft (`fig4_meanfield` is Figure 5 and
+`fig5_alpha_trajectory` is Figure 7 of the manuscript); the headings of `results/stats_skewgelu_output.txt`
 follow the manuscript. The log `results/run_all_log.txt` is the log of the runs as they were made and prints the
 theorem and table numbers of that earlier draft.
 
