@@ -64,7 +64,7 @@ def plot(curves, outdir):
         ax[0].plot([q1.sigma_b2], [q1.sigma_w2], marker="o", ms=3.2, color=cols[a], mfc="white", mew=1.0)
         ax[1].plot(st.sigma_b2, st.q_star, color=cols[a], lw=1.1, label=lab)
     ax[0].axhline(2.0, color=GREY, lw=0.5, ls="--"); ax[0].text(1.3e-3, 2.012, "ReLU value 2", fontsize=6.5, color=GREY)
-    ax[0].set_xscale("log"); ax[0].set_xlim(1e-3, 30); ax[0].set_ylim(1.70, 2.35)
+    ax[0].set_xscale("log"); ax[0].set_xlim(1e-3, 30); ax[0].set_ylim(1.70, 2.55)
     ax[0].set_xlabel(r"bias variance $\sigma_b^2$"); ax[0].set_ylabel(r"$\sigma_w^2$ on the edge of chaos")
     ax[0].set_title("(a) edge of chaos (circles: $q^*$ = 1)", fontsize=9); ax[0].legend(fontsize=6.5, frameon=False, loc="upper right")
     ax[1].set_xscale("log"); ax[1].set_yscale("log"); ax[1].set_xlim(1e-3, 30); ax[1].set_ylim(1e-2, 1e3)
